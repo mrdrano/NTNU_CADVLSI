@@ -1,0 +1,20 @@
+
+State Machine - |HW3_top|Controller_HW3:u_controller|state
+Name state.RSTATE8 state.RSTATE7 state.RSTATE6 state.RSTATE5 state.RSTATE4 state.RSTATE3 state.RSTATE2 state.RSTATE1 state.WSTATE8 state.WSTATE7 state.WSTATE6 state.WSTATE5 state.WSTATE4 state.WSTATE3 state.WSTATE2 state.WSTATE1 state.IDLE 
+state.IDLE 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
+state.WSTATE1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 
+state.WSTATE2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 
+state.WSTATE3 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 
+state.WSTATE4 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 
+state.WSTATE5 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 
+state.WSTATE6 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 
+state.WSTATE7 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 
+state.WSTATE8 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 
+state.RSTATE1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 
+state.RSTATE2 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 
+state.RSTATE3 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 
+state.RSTATE4 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 
+state.RSTATE5 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.RSTATE6 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.RSTATE7 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.RSTATE8 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 

@@ -1,0 +1,157 @@
+Version 9.0 Build 235 06/17/2009 Service Pack 2 SJ Web Edition
+7
+3331
+OFF
+OFF
+OFF
+ON
+ON
+ON
+FV_OFF
+Level2
+0
+0
+VRSM_ON
+VHSM_ON
+0
+-- Start Library Paths --
+-- End Library Paths --
+-- Start VHDL Libraries --
+-- End VHDL Libraries --
+# entity
+RNG_64
+# storage
+db|Lab4_verilog1.(0).cnf
+db|Lab4_verilog1.(0).cnf
+# logic_option {
+AUTO_RAM_RECOGNITION
+ON
+}
+# case_sensitive
+# source_file
+RNG_64.v
+f220c24d236d9848194dbcea690a3e0
+8
+# internal_option {
+HDL_INITIAL_FANOUT_LIMIT
+OFF
+AUTO_RESOURCE_SHARING
+OFF
+AUTO_RAM_RECOGNITION
+ON
+AUTO_ROM_RECOGNITION
+ON
+IGNORE_VERILOG_INITIAL_CONSTRUCTS
+OFF
+VERILOG_CONSTANT_LOOP_LIMIT
+5000
+VERILOG_NON_CONSTANT_LOOP_LIMIT
+250
+}
+# hierarchies {
+|
+}
+# macro_sequence
+
+# end
+# entity
+CA
+# storage
+db|Lab4_verilog1.(1).cnf
+db|Lab4_verilog1.(1).cnf
+# logic_option {
+AUTO_RAM_RECOGNITION
+ON
+}
+# case_sensitive
+# source_file
+CA.v
+aa95c614b6c432e6dbbd41313e7f3c1
+8
+# internal_option {
+HDL_INITIAL_FANOUT_LIMIT
+OFF
+AUTO_RESOURCE_SHARING
+OFF
+AUTO_RAM_RECOGNITION
+ON
+AUTO_ROM_RECOGNITION
+ON
+IGNORE_VERILOG_INITIAL_CONSTRUCTS
+OFF
+VERILOG_CONSTANT_LOOP_LIMIT
+5000
+VERILOG_NON_CONSTANT_LOOP_LIMIT
+250
+}
+# hierarchies {
+CA:CA_GEN[0].u_ca
+CA:CA_GEN[1].u_ca
+CA:CA_GEN[2].u_ca
+CA:CA_GEN[3].u_ca
+CA:CA_GEN[4].u_ca
+CA:CA_GEN[5].u_ca
+CA:CA_GEN[6].u_ca
+CA:CA_GEN[7].u_ca
+CA:CA_GEN[8].u_ca
+CA:CA_GEN[9].u_ca
+CA:CA_GEN[10].u_ca
+CA:CA_GEN[11].u_ca
+CA:CA_GEN[12].u_ca
+CA:CA_GEN[13].u_ca
+CA:CA_GEN[14].u_ca
+CA:CA_GEN[15].u_ca
+CA:CA_GEN[16].u_ca
+CA:CA_GEN[17].u_ca
+CA:CA_GEN[18].u_ca
+CA:CA_GEN[19].u_ca
+CA:CA_GEN[20].u_ca
+CA:CA_GEN[21].u_ca
+CA:CA_GEN[22].u_ca
+CA:CA_GEN[23].u_ca
+CA:CA_GEN[24].u_ca
+CA:CA_GEN[25].u_ca
+CA:CA_GEN[26].u_ca
+CA:CA_GEN[27].u_ca
+CA:CA_GEN[28].u_ca
+CA:CA_GEN[29].u_ca
+CA:CA_GEN[30].u_ca
+CA:CA_GEN[31].u_ca
+CA:CA_GEN[32].u_ca
+CA:CA_GEN[33].u_ca
+CA:CA_GEN[34].u_ca
+CA:CA_GEN[35].u_ca
+CA:CA_GEN[36].u_ca
+CA:CA_GEN[37].u_ca
+CA:CA_GEN[38].u_ca
+CA:CA_GEN[39].u_ca
+CA:CA_GEN[40].u_ca
+CA:CA_GEN[41].u_ca
+CA:CA_GEN[42].u_ca
+CA:CA_GEN[43].u_ca
+CA:CA_GEN[44].u_ca
+CA:CA_GEN[45].u_ca
+CA:CA_GEN[46].u_ca
+CA:CA_GEN[47].u_ca
+CA:CA_GEN[48].u_ca
+CA:CA_GEN[49].u_ca
+CA:CA_GEN[50].u_ca
+CA:CA_GEN[51].u_ca
+CA:CA_GEN[52].u_ca
+CA:CA_GEN[53].u_ca
+CA:CA_GEN[54].u_ca
+CA:CA_GEN[55].u_ca
+CA:CA_GEN[56].u_ca
+CA:CA_GEN[57].u_ca
+CA:CA_GEN[58].u_ca
+CA:CA_GEN[59].u_ca
+CA:CA_GEN[60].u_ca
+CA:CA_GEN[61].u_ca
+CA:CA_GEN[62].u_ca
+CA:CA_GEN[63].u_ca
+}
+# macro_sequence
+
+# end
+# complete
+

@@ -1,0 +1,93 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\altera\90sp2\quartus\Lab4_1\simulation\modelsim
+Eca
+Z1 w1780577669
+Z2 DPx4 ieee 14 std_logic_1164 0 22 GH1=`jDDBJ=`LM;:Ak`kf2
+Z3 dC:\altera\90sp2\quartus\Lab4_1\simulation\modelsim
+Z4 8C:/altera/90sp2/quartus/Lab4_1/CA.vhd
+Z5 FC:/altera/90sp2/quartus/Lab4_1/CA.vhd
+l0
+L4
+VI^jO<bA<Yh3RYbUb2T2180
+Z6 OV;C;6.6d;45
+31
+Z7 o-93 -work work -O0
+Z8 tExplicit 1
+!s100 k;KWgaaZ`oHYVRb=Wi1=71
+Abehavior
+R2
+DEx4 work 2 ca 0 22 I^jO<bA<Yh3RYbUb2T2180
+l16
+L14
+V=ckj8W1B^k3QMTLXK6BcZ3
+R6
+31
+Z9 Mx1 4 ieee 14 std_logic_1164
+R7
+R8
+!s100 G0[fWne6TA5>RROBN;MDI2
+Erng_64
+Z10 w1780577661
+R2
+R3
+Z11 8C:/altera/90sp2/quartus/Lab4_1/RNG_64.vhd
+Z12 FC:/altera/90sp2/quartus/Lab4_1/RNG_64.vhd
+l0
+L4
+V<a^34C8eWIC2E8?OXgznC1
+R6
+31
+R7
+R8
+!s100 7feNR5DL;lYg;gW<I1jHi3
+Astructure
+R2
+Z13 DEx4 work 6 rng_64 0 22 <a^34C8eWIC2E8?OXgznC1
+l30
+L13
+VYN>A5hPNJN^Sc[o@B;]H82
+R6
+31
+R9
+R7
+R8
+!s100 :iGNJ]ioJbC41Z>4GeQnN2
+Etb_rng_64
+Z14 w1780577706
+Z15 DPx4 ieee 11 numeric_std 0 22 =NSdli^?T5OD8;4F<blj<3
+Z16 DPx4 ieee 16 std_logic_textio 0 22 8ONYdGiICLK<GeVc1o<IF0
+R2
+Z17 DPx3 std 6 textio 0 22 m2KQDRRhmF833<<DjYdL70
+R3
+Z18 8C:/altera/90sp2/quartus/Lab4_1/tb_RNG_64.vhd
+Z19 FC:/altera/90sp2/quartus/Lab4_1/tb_RNG_64.vhd
+l0
+L7
+V1Id9[RhQC1amXoATS8@5^3
+!s100 2H126W=mERc?2l_ZKb>Pc0
+R6
+31
+R7
+R8
+Aarch_test
+R13
+R15
+R16
+R2
+R17
+DEx4 work 9 tb_rng_64 0 22 1Id9[RhQC1amXoATS8@5^3
+l17
+L10
+Vf5J6H>YbGi9DFozXJP4Ta0
+!s100 T?d>Bod;4g6?I;`M^JC]41
+R6
+31
+Mx4 3 std 6 textio
+Z20 Mx3 4 ieee 14 std_logic_1164
+Mx2 4 ieee 16 std_logic_textio
+Mx1 4 ieee 11 numeric_std
+R7
+R8

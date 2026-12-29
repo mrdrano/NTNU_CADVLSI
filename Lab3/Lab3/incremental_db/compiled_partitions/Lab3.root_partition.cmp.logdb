@@ -1,0 +1,10 @@
+v1
+REGISTER_PACKING,REG_PACK_TYPE_FINISHED,ADATA,0,Data_Output[0],Data_Output[0],
+RAM_PACKING,0,M512,18,18,SimpleDual,0,6,11110010,RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0,
+RAM_PACKING,0,M512,18,18,SimpleDual,0,3,11110010,RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a1,
+RAM_PACKING,0,M512,18,18,SimpleDual,0,10,11110010,RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a2,
+RAM_PACKING,0,M512,18,18,SimpleDual,0,1,11110010,RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a3,
+RAM_PACKING,0,M512,18,18,SimpleDual,0,0,11110010,RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a4,
+RAM_PACKING,0,M512,18,18,SimpleDual,0,15,11110010,RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a5,
+RAM_PACKING,0,M512,18,18,SimpleDual,0,16,11110010,RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a6,
+RAM_PACKING,0,M512,18,18,SimpleDual,0,13,11110010,RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a7,

@@ -1,0 +1,656 @@
+// Copyright (C) 1991-2009 Altera Corporation
+// Your use of Altera Corporation's design tools, logic functions 
+// and other software and tools, and its AMPP partner logic 
+// functions, and any output files from any of the foregoing 
+// (including device programming or simulation files), and any 
+// associated documentation or information are expressly subject 
+// to the terms and conditions of the Altera Program License 
+// Subscription Agreement, Altera MegaCore Function License 
+// Agreement, or other applicable license agreement, including, 
+// without limitation, that your use is for the sole purpose of 
+// programming logic devices manufactured by Altera and sold by 
+// Altera or its authorized distributors.  Please refer to the 
+// applicable agreement for further details.
+
+
+// 
+// Device: Altera EP2S15F484C3 Package FBGA484
+// 
+
+// 
+// This SDF file should be used for ModelSim-Altera (Verilog) only
+// 
+
+(DELAYFILE
+  (SDFVERSION "2.1")
+  (DESIGN "Lab1")
+  (DATE "05/13/2026 16:39:50")
+  (VENDOR "Altera")
+  (PROGRAM "Quartus II")
+  (VERSION "Version 9.0 Build 235 06/17/2009 Service Pack 2 SJ Web Edition")
+  (DIVIDER .)
+  (TIMESCALE 1 ps)
+
+  (CELL
+    (CELLTYPE "stratixii_lcell_comb")
+    (INSTANCE Add0\~1)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (2727:2727:2727) (2727:2727:2727))
+        (PORT dataf (2546:2546:2546) (2546:2546:2546))
+        (IOPATH datab sumout (354:354:354) (354:354:354))
+        (IOPATH datab cout (299:299:299) (299:299:299))
+        (IOPATH dataf sumout (222:222:222) (222:222:222))
+        (IOPATH dataf cout (187:187:187) (187:187:187))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_lcell_comb")
+    (INSTANCE Equal0\~0)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (2690:2690:2690) (2690:2690:2690))
+        (PORT datab (2698:2698:2698) (2698:2698:2698))
+        (PORT datac (2767:2767:2767) (2767:2767:2767))
+        (PORT datae (2876:2876:2876) (2876:2876:2876))
+        (PORT dataf (2563:2563:2563) (2563:2563:2563))
+        (IOPATH dataa combout (170:170:170) (170:170:170))
+        (IOPATH datab combout (167:167:167) (167:167:167))
+        (IOPATH datac combout (120:120:120) (120:120:120))
+        (IOPATH datae combout (77:77:77) (77:77:77))
+        (IOPATH dataf combout (18:18:18) (18:18:18))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_asynch_io")
+    (INSTANCE A\[0\]\~I.inst1)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH padio combout (478:478:478) (478:478:478))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_asynch_io")
+    (INSTANCE A\[4\]\~I.inst1)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH padio combout (458:458:458) (458:458:458))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_asynch_io")
+    (INSTANCE A\[3\]\~I.inst1)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH padio combout (488:488:488) (488:488:488))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_asynch_io")
+    (INSTANCE A\[9\]\~I.inst1)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH padio combout (430:430:430) (430:430:430))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_asynch_io")
+    (INSTANCE A\[15\]\~I.inst1)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH padio combout (464:464:464) (464:464:464))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_asynch_io")
+    (INSTANCE A\[12\]\~I.inst1)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH padio combout (460:460:460) (460:460:460))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_asynch_io")
+    (INSTANCE A\[10\]\~I.inst1)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH padio combout (454:454:454) (454:454:454))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_asynch_io")
+    (INSTANCE A\[6\]\~I.inst1)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH padio combout (464:464:464) (464:464:464))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_asynch_io")
+    (INSTANCE A\[5\]\~I.inst1)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH padio combout (470:470:470) (470:470:470))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_asynch_io")
+    (INSTANCE A\[2\]\~I.inst1)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH padio combout (444:444:444) (444:444:444))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_asynch_io")
+    (INSTANCE A\[16\]\~I.inst1)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH padio combout (454:454:454) (454:454:454))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_asynch_io")
+    (INSTANCE A\[1\]\~I.inst1)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH padio combout (470:470:470) (470:470:470))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_lcell_comb")
+    (INSTANCE Equal0\~1)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (2827:2827:2827) (2827:2827:2827))
+        (PORT datab (2754:2754:2754) (2754:2754:2754))
+        (PORT datac (2977:2977:2977) (2977:2977:2977))
+        (PORT datad (2584:2584:2584) (2584:2584:2584))
+        (PORT datae (2465:2465:2465) (2465:2465:2465))
+        (PORT dataf (2537:2537:2537) (2537:2537:2537))
+        (IOPATH dataa combout (170:170:170) (170:170:170))
+        (IOPATH datab combout (167:167:167) (167:167:167))
+        (IOPATH datac combout (120:120:120) (120:120:120))
+        (IOPATH datad combout (126:126:126) (126:126:126))
+        (IOPATH datae combout (77:77:77) (77:77:77))
+        (IOPATH dataf combout (18:18:18) (18:18:18))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_asynch_io")
+    (INSTANCE A\[8\]\~I.inst1)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH padio combout (468:468:468) (468:468:468))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_asynch_io")
+    (INSTANCE A\[13\]\~I.inst1)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH padio combout (434:434:434) (434:434:434))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_asynch_io")
+    (INSTANCE A\[11\]\~I.inst1)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH padio combout (498:498:498) (498:498:498))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_asynch_io")
+    (INSTANCE A\[14\]\~I.inst1)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH padio combout (478:478:478) (478:478:478))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_asynch_io")
+    (INSTANCE A\[7\]\~I.inst1)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH padio combout (468:468:468) (468:468:468))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_lcell_comb")
+    (INSTANCE Equal0\~2)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (2609:2609:2609) (2609:2609:2609))
+        (PORT datab (2760:2760:2760) (2760:2760:2760))
+        (PORT datac (2573:2573:2573) (2573:2573:2573))
+        (PORT datad (2686:2686:2686) (2686:2686:2686))
+        (PORT datae (2581:2581:2581) (2581:2581:2581))
+        (PORT dataf (2546:2546:2546) (2546:2546:2546))
+        (IOPATH dataa combout (170:170:170) (170:170:170))
+        (IOPATH datab combout (167:167:167) (167:167:167))
+        (IOPATH datac combout (120:120:120) (120:120:120))
+        (IOPATH datad combout (126:126:126) (126:126:126))
+        (IOPATH datae combout (77:77:77) (77:77:77))
+        (IOPATH dataf combout (18:18:18) (18:18:18))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_asynch_io")
+    (INSTANCE D\[1\]\~I.inst1)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH padio combout (454:454:454) (454:454:454))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_asynch_io")
+    (INSTANCE D\[0\]\~I.inst1)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH padio combout (488:488:488) (488:488:488))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_lcell_comb")
+    (INSTANCE Y\~13)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (152:152:152) (152:152:152))
+        (PORT datab (144:144:144) (144:144:144))
+        (PORT datac (202:202:202) (202:202:202))
+        (PORT datad (2697:2697:2697) (2697:2697:2697))
+        (PORT dataf (2655:2655:2655) (2655:2655:2655))
+        (IOPATH dataa combout (161:161:161) (161:161:161))
+        (IOPATH datab combout (158:158:158) (158:158:158))
+        (IOPATH datac combout (94:94:94) (94:94:94))
+        (IOPATH datad combout (110:110:110) (110:110:110))
+        (IOPATH dataf combout (18:18:18) (18:18:18))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_asynch_io")
+    (INSTANCE B\[0\]\~I.inst1)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH padio combout (488:488:488) (488:488:488))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_asynch_io")
+    (INSTANCE C\[0\]\~I.inst1)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH padio combout (454:454:454) (454:454:454))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_lcell_comb")
+    (INSTANCE Y\~12)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (152:152:152) (152:152:152))
+        (PORT datab (144:144:144) (144:144:144))
+        (PORT datac (2717:2717:2717) (2717:2717:2717))
+        (PORT datad (184:184:184) (184:184:184))
+        (PORT dataf (2656:2656:2656) (2656:2656:2656))
+        (IOPATH dataa combout (161:161:161) (161:161:161))
+        (IOPATH datab combout (158:158:158) (158:158:158))
+        (IOPATH datac combout (94:94:94) (94:94:94))
+        (IOPATH datad combout (110:110:110) (110:110:110))
+        (IOPATH dataf combout (18:18:18) (18:18:18))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_asynch_io")
+    (INSTANCE B\[3\]\~I.inst1)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH padio combout (468:468:468) (468:468:468))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_asynch_io")
+    (INSTANCE B\[2\]\~I.inst1)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH padio combout (454:454:454) (454:454:454))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_asynch_io")
+    (INSTANCE B\[1\]\~I.inst1)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH padio combout (434:434:434) (434:434:434))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_asynch_io")
+    (INSTANCE C\[1\]\~I.inst1)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH padio combout (468:468:468) (468:468:468))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_lcell_comb")
+    (INSTANCE LessThan0\~0)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (2716:2716:2716) (2716:2716:2716))
+        (PORT datac (2671:2671:2671) (2671:2671:2671))
+        (PORT datad (2660:2660:2660) (2660:2660:2660))
+        (PORT dataf (2542:2542:2542) (2542:2542:2542))
+        (IOPATH datab combout (158:158:158) (158:158:158))
+        (IOPATH datac combout (94:94:94) (94:94:94))
+        (IOPATH datad combout (110:110:110) (110:110:110))
+        (IOPATH dataf combout (18:18:18) (18:18:18))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_asynch_io")
+    (INSTANCE C\[2\]\~I.inst1)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH padio combout (498:498:498) (498:498:498))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_lcell_comb")
+    (INSTANCE LessThan0\~1)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (2584:2584:2584) (2584:2584:2584))
+        (PORT datab (2971:2971:2971) (2971:2971:2971))
+        (PORT datac (2614:2614:2614) (2614:2614:2614))
+        (PORT datad (171:171:171) (171:171:171))
+        (PORT dataf (2672:2672:2672) (2672:2672:2672))
+        (IOPATH dataa combout (161:161:161) (161:161:161))
+        (IOPATH datab combout (158:158:158) (158:158:158))
+        (IOPATH datac combout (94:94:94) (94:94:94))
+        (IOPATH datad combout (110:110:110) (110:110:110))
+        (IOPATH dataf combout (18:18:18) (18:18:18))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_lcell_comb")
+    (INSTANCE Y\~14)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (191:191:191) (191:191:191))
+        (PORT datab (2716:2716:2716) (2716:2716:2716))
+        (PORT datac (145:145:145) (145:145:145))
+        (PORT datad (2653:2653:2653) (2653:2653:2653))
+        (PORT dataf (2542:2542:2542) (2542:2542:2542))
+        (IOPATH dataa combout (161:161:161) (161:161:161))
+        (IOPATH datab combout (158:158:158) (158:158:158))
+        (IOPATH datac combout (94:94:94) (94:94:94))
+        (IOPATH datad combout (110:110:110) (110:110:110))
+        (IOPATH dataf combout (18:18:18) (18:18:18))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_lcell_comb")
+    (INSTANCE Y\~15)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (460:460:460) (460:460:460))
+        (PORT datab (2726:2726:2726) (2726:2726:2726))
+        (PORT datac (2565:2565:2565) (2565:2565:2565))
+        (PORT datad (364:364:364) (364:364:364))
+        (PORT datae (133:133:133) (133:133:133))
+        (PORT dataf (2955:2955:2955) (2955:2955:2955))
+        (IOPATH dataa combout (170:170:170) (170:170:170))
+        (IOPATH datab combout (167:167:167) (167:167:167))
+        (IOPATH datac combout (120:120:120) (120:120:120))
+        (IOPATH datad combout (126:126:126) (126:126:126))
+        (IOPATH datae combout (77:77:77) (77:77:77))
+        (IOPATH dataf combout (18:18:18) (18:18:18))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_lcell_comb")
+    (INSTANCE Add0\~5)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (2694:2694:2694) (2694:2694:2694))
+        (PORT dataf (2643:2643:2643) (2643:2643:2643))
+        (IOPATH dataa sumout (372:372:372) (372:372:372))
+        (IOPATH dataa cout (317:317:317) (317:317:317))
+        (IOPATH dataf sumout (222:222:222) (222:222:222))
+        (IOPATH dataf cout (187:187:187) (187:187:187))
+        (IOPATH cin sumout (82:82:82) (82:82:82))
+        (IOPATH cin cout (24:24:24) (24:24:24))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_lcell_comb")
+    (INSTANCE Y\~16)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (2679:2679:2679) (2679:2679:2679))
+        (PORT datab (151:151:151) (151:151:151))
+        (PORT datac (251:251:251) (251:251:251))
+        (PORT datad (2661:2661:2661) (2661:2661:2661))
+        (PORT dataf (2645:2645:2645) (2645:2645:2645))
+        (IOPATH dataa combout (161:161:161) (161:161:161))
+        (IOPATH datab combout (158:158:158) (158:158:158))
+        (IOPATH datac combout (94:94:94) (94:94:94))
+        (IOPATH datad combout (110:110:110) (110:110:110))
+        (IOPATH dataf combout (18:18:18) (18:18:18))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_lcell_comb")
+    (INSTANCE Y\~17)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (2690:2690:2690) (2690:2690:2690))
+        (PORT datab (2720:2720:2720) (2720:2720:2720))
+        (PORT datac (143:143:143) (143:143:143))
+        (PORT datad (337:337:337) (337:337:337))
+        (PORT datae (427:427:427) (427:427:427))
+        (PORT dataf (2646:2646:2646) (2646:2646:2646))
+        (IOPATH dataa combout (170:170:170) (170:170:170))
+        (IOPATH datab combout (167:167:167) (167:167:167))
+        (IOPATH datac combout (120:120:120) (120:120:120))
+        (IOPATH datad combout (126:126:126) (126:126:126))
+        (IOPATH datae combout (77:77:77) (77:77:77))
+        (IOPATH dataf combout (18:18:18) (18:18:18))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_lcell_comb")
+    (INSTANCE Add0\~9)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (2634:2634:2634) (2634:2634:2634))
+        (PORT dataf (2668:2668:2668) (2668:2668:2668))
+        (IOPATH datab sumout (354:354:354) (354:354:354))
+        (IOPATH datab cout (299:299:299) (299:299:299))
+        (IOPATH dataf sumout (222:222:222) (222:222:222))
+        (IOPATH dataf cout (187:187:187) (187:187:187))
+        (IOPATH cin sumout (82:82:82) (82:82:82))
+        (IOPATH cin cout (24:24:24) (24:24:24))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_lcell_comb")
+    (INSTANCE Y\~18)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (2679:2679:2679) (2679:2679:2679))
+        (PORT datab (151:151:151) (151:151:151))
+        (PORT datac (2624:2624:2624) (2624:2624:2624))
+        (PORT datad (193:193:193) (193:193:193))
+        (PORT dataf (2670:2670:2670) (2670:2670:2670))
+        (IOPATH dataa combout (161:161:161) (161:161:161))
+        (IOPATH datab combout (158:158:158) (158:158:158))
+        (IOPATH datac combout (94:94:94) (94:94:94))
+        (IOPATH datad combout (110:110:110) (110:110:110))
+        (IOPATH dataf combout (18:18:18) (18:18:18))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_lcell_comb")
+    (INSTANCE Y\~19)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (2636:2636:2636) (2636:2636:2636))
+        (PORT datab (331:331:331) (331:331:331))
+        (PORT datac (2797:2797:2797) (2797:2797:2797))
+        (PORT datad (207:207:207) (207:207:207))
+        (PORT datae (128:128:128) (128:128:128))
+        (PORT dataf (2648:2648:2648) (2648:2648:2648))
+        (IOPATH dataa combout (170:170:170) (170:170:170))
+        (IOPATH datab combout (167:167:167) (167:167:167))
+        (IOPATH datac combout (120:120:120) (120:120:120))
+        (IOPATH datad combout (126:126:126) (126:126:126))
+        (IOPATH datae combout (77:77:77) (77:77:77))
+        (IOPATH dataf combout (18:18:18) (18:18:18))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_lcell_comb")
+    (INSTANCE Add0\~13)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (2590:2590:2590) (2590:2590:2590))
+        (PORT dataf (2956:2956:2956) (2956:2956:2956))
+        (IOPATH dataa sumout (372:372:372) (372:372:372))
+        (IOPATH dataf sumout (222:222:222) (222:222:222))
+        (IOPATH cin sumout (82:82:82) (82:82:82))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_lcell_comb")
+    (INSTANCE Y\~20)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (2584:2584:2584) (2584:2584:2584))
+        (PORT datab (2971:2971:2971) (2971:2971:2971))
+        (PORT datac (168:168:168) (168:168:168))
+        (PORT datad (2652:2652:2652) (2652:2652:2652))
+        (PORT dataf (124:124:124) (124:124:124))
+        (IOPATH dataa combout (161:161:161) (161:161:161))
+        (IOPATH datab combout (158:158:158) (158:158:158))
+        (IOPATH datac combout (94:94:94) (94:94:94))
+        (IOPATH datad combout (110:110:110) (110:110:110))
+        (IOPATH dataf combout (18:18:18) (18:18:18))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_asynch_io")
+    (INSTANCE C\[3\]\~I.inst1)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH padio combout (498:498:498) (498:498:498))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_lcell_comb")
+    (INSTANCE Y\~21)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (153:153:153) (153:153:153))
+        (PORT datab (2632:2632:2632) (2632:2632:2632))
+        (PORT datac (451:451:451) (451:451:451))
+        (PORT datad (2975:2975:2975) (2975:2975:2975))
+        (PORT datae (2559:2559:2559) (2559:2559:2559))
+        (PORT dataf (342:342:342) (342:342:342))
+        (IOPATH dataa combout (170:170:170) (170:170:170))
+        (IOPATH datab combout (167:167:167) (167:167:167))
+        (IOPATH datac combout (120:120:120) (120:120:120))
+        (IOPATH datad combout (126:126:126) (126:126:126))
+        (IOPATH datae combout (77:77:77) (77:77:77))
+        (IOPATH dataf combout (18:18:18) (18:18:18))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_asynch_io")
+    (INSTANCE Y\[0\]\~I.inst1)
+    (DELAY
+      (ABSOLUTE
+        (PORT datain (1227:1227:1227) (1227:1227:1227))
+        (IOPATH datain padio (1055:1055:1055) (1055:1055:1055))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_asynch_io")
+    (INSTANCE Y\[1\]\~I.inst1)
+    (DELAY
+      (ABSOLUTE
+        (PORT datain (922:922:922) (922:922:922))
+        (IOPATH datain padio (1121:1121:1121) (1121:1121:1121))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_asynch_io")
+    (INSTANCE Y\[2\]\~I.inst1)
+    (DELAY
+      (ABSOLUTE
+        (PORT datain (671:671:671) (671:671:671))
+        (IOPATH datain padio (1096:1096:1096) (1096:1096:1096))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "stratixii_asynch_io")
+    (INSTANCE Y\[3\]\~I.inst1)
+    (DELAY
+      (ABSOLUTE
+        (PORT datain (1039:1039:1039) (1039:1039:1039))
+        (IOPATH datain padio (1185:1185:1185) (1185:1185:1185))
+      )
+    )
+  )
+)

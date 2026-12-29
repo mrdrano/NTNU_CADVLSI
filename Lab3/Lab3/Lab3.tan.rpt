@@ -1,0 +1,560 @@
+Classic Timing Analyzer report for Lab3
+Fri May 22 13:54:27 2026
+Quartus II Version 9.0 Build 235 06/17/2009 Service Pack 2 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Timing Analyzer Summary
+  3. Timing Analyzer Settings
+  4. Clock Settings Summary
+  5. Parallel Compilation
+  6. Clock Setup: 'clk'
+  7. tsu
+  8. tco
+  9. th
+ 10. Timing Analyzer Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2009 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Timing Analyzer Summary                                                                                                                                                                                                                                                                                                                   ;
++------------------------------+-------+---------------+----------------------------------+-----------------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------------------------+------------+----------+--------------+
+; Type                         ; Slack ; Required Time ; Actual Time                      ; From                                                                                                ; To                                                                                                 ; From Clock ; To Clock ; Failed Paths ;
++------------------------------+-------+---------------+----------------------------------+-----------------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------------------------+------------+----------+--------------+
+; Worst-case tsu               ; N/A   ; None          ; 5.157 ns                         ; ID[16]                                                                                              ; Controller_HW3:u_controller|state.IDLE                                                             ; --         ; clk      ; 0            ;
+; Worst-case tco               ; N/A   ; None          ; 8.671 ns                         ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg2 ; Data_Output[0]                                                                                     ; clk        ; --       ; 0            ;
+; Worst-case th                ; N/A   ; None          ; -0.242 ns                        ; ID[0]                                                                                               ; Controller_HW3:u_controller|state.WSTATE1                                                          ; --         ; clk      ; 0            ;
+; Clock Setup: 'clk'           ; N/A   ; None          ; 468.82 MHz ( period = 2.133 ns ) ; Controller_HW3:u_controller|state.WSTATE8                                                           ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg7 ; clk        ; clk      ; 0            ;
+; Total number of failed paths ;       ;               ;                                  ;                                                                                                     ;                                                                                                    ;            ;          ; 0            ;
++------------------------------+-------+---------------+----------------------------------+-----------------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------------------------+------------+----------+--------------+
+
+
++--------------------------------------------------------------------------------------------------------------------+
+; Timing Analyzer Settings                                                                                           ;
++---------------------------------------------------------------------+--------------------+------+----+-------------+
+; Option                                                              ; Setting            ; From ; To ; Entity Name ;
++---------------------------------------------------------------------+--------------------+------+----+-------------+
+; Device Name                                                         ; EP2S15F484C3       ;      ;    ;             ;
+; Timing Models                                                       ; Final              ;      ;    ;             ;
+; Default hold multicycle                                             ; Same as Multicycle ;      ;    ;             ;
+; Cut paths between unrelated clock domains                           ; On                 ;      ;    ;             ;
+; Cut off read during write signal paths                              ; On                 ;      ;    ;             ;
+; Cut off feedback from I/O pins                                      ; On                 ;      ;    ;             ;
+; Report Combined Fast/Slow Timing                                    ; Off                ;      ;    ;             ;
+; Ignore Clock Settings                                               ; Off                ;      ;    ;             ;
+; Analyze latches as synchronous elements                             ; On                 ;      ;    ;             ;
+; Enable Recovery/Removal analysis                                    ; Off                ;      ;    ;             ;
+; Enable Clock Latency                                                ; Off                ;      ;    ;             ;
+; Use TimeQuest Timing Analyzer                                       ; Off                ;      ;    ;             ;
+; Number of source nodes to report per destination node               ; 10                 ;      ;    ;             ;
+; Number of destination nodes to report                               ; 10                 ;      ;    ;             ;
+; Number of paths to report                                           ; 200                ;      ;    ;             ;
+; Report Minimum Timing Checks                                        ; Off                ;      ;    ;             ;
+; Use Fast Timing Models                                              ; Off                ;      ;    ;             ;
+; Report IO Paths Separately                                          ; Off                ;      ;    ;             ;
+; Perform Multicorner Analysis                                        ; On                 ;      ;    ;             ;
+; Reports the worst-case path for each clock domain and analysis      ; Off                ;      ;    ;             ;
+; Removes common clock path pessimism (CCPP) during slack computation ; Off                ;      ;    ;             ;
+; Output I/O Timing Endpoint                                          ; Near End           ;      ;    ;             ;
++---------------------------------------------------------------------+--------------------+------+----+-------------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Clock Settings Summary                                                                                                                                                             ;
++-----------------+--------------------+----------+------------------+---------------+--------------+----------+-----------------------+---------------------+--------+--------------+
+; Clock Node Name ; Clock Setting Name ; Type     ; Fmax Requirement ; Early Latency ; Late Latency ; Based on ; Multiply Base Fmax by ; Divide Base Fmax by ; Offset ; Phase offset ;
++-----------------+--------------------+----------+------------------+---------------+--------------+----------+-----------------------+---------------------+--------+--------------+
+; clk             ;                    ; User Pin ; None             ; 0.000 ns      ; 0.000 ns     ; --       ; N/A                   ; N/A                 ; N/A    ;              ;
++-----------------+--------------------+----------+------------------+---------------+--------------+----------+-----------------------+---------------------+--------+--------------+
+
+
+Parallel compilation was disabled, but you have multiple processors available. Enable parallel compilation to reduce compilation time.
++-------------------------------------+
+; Parallel Compilation                ;
++----------------------------+--------+
+; Processors                 ; Number ;
++----------------------------+--------+
+; Number detected on machine ; 4      ;
+; Maximum allowed            ; 1      ;
++----------------------------+--------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Clock Setup: 'clk'                                                                                                                                                                                                                                                                                                                                                            ;
++-------+------------------------------------------------+----------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------+------------+----------+-----------------------------+---------------------------+-------------------------+
+; Slack ; Actual fmax (period)                           ; From                                                                                               ; To                                                                                                  ; From Clock ; To Clock ; Required Setup Relationship ; Required Longest P2P Time ; Actual Longest P2P Time ;
++-------+------------------------------------------------+----------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------+------------+----------+-----------------------------+---------------------------+-------------------------+
+; N/A   ; 468.82 MHz ( period = 2.133 ns )               ; Controller_HW3:u_controller|state.WSTATE8                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_we_reg       ; clk        ; clk      ; None                        ; None                      ; 1.859 ns                ;
+; N/A   ; 468.82 MHz ( period = 2.133 ns )               ; Controller_HW3:u_controller|state.WSTATE8                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg0  ; clk        ; clk      ; None                        ; None                      ; 1.860 ns                ;
+; N/A   ; 468.82 MHz ( period = 2.133 ns )               ; Controller_HW3:u_controller|state.WSTATE8                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_address_reg0 ; clk        ; clk      ; None                        ; None                      ; 1.859 ns                ;
+; N/A   ; 468.82 MHz ( period = 2.133 ns )               ; Controller_HW3:u_controller|state.WSTATE8                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_address_reg1 ; clk        ; clk      ; None                        ; None                      ; 1.859 ns                ;
+; N/A   ; 468.82 MHz ( period = 2.133 ns )               ; Controller_HW3:u_controller|state.WSTATE8                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_address_reg2 ; clk        ; clk      ; None                        ; None                      ; 1.859 ns                ;
+; N/A   ; 468.82 MHz ( period = 2.133 ns )               ; Controller_HW3:u_controller|state.WSTATE8                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg1  ; clk        ; clk      ; None                        ; None                      ; 1.860 ns                ;
+; N/A   ; 468.82 MHz ( period = 2.133 ns )               ; Controller_HW3:u_controller|state.WSTATE8                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg2  ; clk        ; clk      ; None                        ; None                      ; 1.860 ns                ;
+; N/A   ; 468.82 MHz ( period = 2.133 ns )               ; Controller_HW3:u_controller|state.WSTATE8                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg3  ; clk        ; clk      ; None                        ; None                      ; 1.860 ns                ;
+; N/A   ; 468.82 MHz ( period = 2.133 ns )               ; Controller_HW3:u_controller|state.WSTATE8                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg4  ; clk        ; clk      ; None                        ; None                      ; 1.860 ns                ;
+; N/A   ; 468.82 MHz ( period = 2.133 ns )               ; Controller_HW3:u_controller|state.WSTATE8                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg5  ; clk        ; clk      ; None                        ; None                      ; 1.860 ns                ;
+; N/A   ; 468.82 MHz ( period = 2.133 ns )               ; Controller_HW3:u_controller|state.WSTATE8                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg6  ; clk        ; clk      ; None                        ; None                      ; 1.860 ns                ;
+; N/A   ; 468.82 MHz ( period = 2.133 ns )               ; Controller_HW3:u_controller|state.WSTATE8                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg7  ; clk        ; clk      ; None                        ; None                      ; 1.860 ns                ;
+; N/A   ; 479.16 MHz ( period = 2.087 ns )               ; Controller_HW3:u_controller|state.WSTATE6                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_we_reg       ; clk        ; clk      ; None                        ; None                      ; 1.813 ns                ;
+; N/A   ; 479.16 MHz ( period = 2.087 ns )               ; Controller_HW3:u_controller|state.WSTATE6                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg0  ; clk        ; clk      ; None                        ; None                      ; 1.814 ns                ;
+; N/A   ; 479.16 MHz ( period = 2.087 ns )               ; Controller_HW3:u_controller|state.WSTATE6                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_address_reg0 ; clk        ; clk      ; None                        ; None                      ; 1.813 ns                ;
+; N/A   ; 479.16 MHz ( period = 2.087 ns )               ; Controller_HW3:u_controller|state.WSTATE6                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_address_reg1 ; clk        ; clk      ; None                        ; None                      ; 1.813 ns                ;
+; N/A   ; 479.16 MHz ( period = 2.087 ns )               ; Controller_HW3:u_controller|state.WSTATE6                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_address_reg2 ; clk        ; clk      ; None                        ; None                      ; 1.813 ns                ;
+; N/A   ; 479.16 MHz ( period = 2.087 ns )               ; Controller_HW3:u_controller|state.WSTATE6                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg1  ; clk        ; clk      ; None                        ; None                      ; 1.814 ns                ;
+; N/A   ; 479.16 MHz ( period = 2.087 ns )               ; Controller_HW3:u_controller|state.WSTATE6                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg2  ; clk        ; clk      ; None                        ; None                      ; 1.814 ns                ;
+; N/A   ; 479.16 MHz ( period = 2.087 ns )               ; Controller_HW3:u_controller|state.WSTATE6                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg3  ; clk        ; clk      ; None                        ; None                      ; 1.814 ns                ;
+; N/A   ; 479.16 MHz ( period = 2.087 ns )               ; Controller_HW3:u_controller|state.WSTATE6                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg4  ; clk        ; clk      ; None                        ; None                      ; 1.814 ns                ;
+; N/A   ; 479.16 MHz ( period = 2.087 ns )               ; Controller_HW3:u_controller|state.WSTATE6                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg5  ; clk        ; clk      ; None                        ; None                      ; 1.814 ns                ;
+; N/A   ; 479.16 MHz ( period = 2.087 ns )               ; Controller_HW3:u_controller|state.WSTATE6                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg6  ; clk        ; clk      ; None                        ; None                      ; 1.814 ns                ;
+; N/A   ; 479.16 MHz ( period = 2.087 ns )               ; Controller_HW3:u_controller|state.WSTATE6                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg7  ; clk        ; clk      ; None                        ; None                      ; 1.814 ns                ;
+; N/A   ; 498.26 MHz ( period = 2.007 ns )               ; Controller_HW3:u_controller|state.WSTATE2                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_we_reg       ; clk        ; clk      ; None                        ; None                      ; 1.733 ns                ;
+; N/A   ; 498.26 MHz ( period = 2.007 ns )               ; Controller_HW3:u_controller|state.WSTATE2                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg0  ; clk        ; clk      ; None                        ; None                      ; 1.734 ns                ;
+; N/A   ; 498.26 MHz ( period = 2.007 ns )               ; Controller_HW3:u_controller|state.WSTATE2                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_address_reg0 ; clk        ; clk      ; None                        ; None                      ; 1.733 ns                ;
+; N/A   ; 498.26 MHz ( period = 2.007 ns )               ; Controller_HW3:u_controller|state.WSTATE2                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_address_reg1 ; clk        ; clk      ; None                        ; None                      ; 1.733 ns                ;
+; N/A   ; 498.26 MHz ( period = 2.007 ns )               ; Controller_HW3:u_controller|state.WSTATE2                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_address_reg2 ; clk        ; clk      ; None                        ; None                      ; 1.733 ns                ;
+; N/A   ; 498.26 MHz ( period = 2.007 ns )               ; Controller_HW3:u_controller|state.WSTATE2                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg1  ; clk        ; clk      ; None                        ; None                      ; 1.734 ns                ;
+; N/A   ; 498.26 MHz ( period = 2.007 ns )               ; Controller_HW3:u_controller|state.WSTATE2                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg2  ; clk        ; clk      ; None                        ; None                      ; 1.734 ns                ;
+; N/A   ; 498.26 MHz ( period = 2.007 ns )               ; Controller_HW3:u_controller|state.WSTATE2                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg3  ; clk        ; clk      ; None                        ; None                      ; 1.734 ns                ;
+; N/A   ; 498.26 MHz ( period = 2.007 ns )               ; Controller_HW3:u_controller|state.WSTATE2                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg4  ; clk        ; clk      ; None                        ; None                      ; 1.734 ns                ;
+; N/A   ; 498.26 MHz ( period = 2.007 ns )               ; Controller_HW3:u_controller|state.WSTATE2                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg5  ; clk        ; clk      ; None                        ; None                      ; 1.734 ns                ;
+; N/A   ; 498.26 MHz ( period = 2.007 ns )               ; Controller_HW3:u_controller|state.WSTATE2                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg6  ; clk        ; clk      ; None                        ; None                      ; 1.734 ns                ;
+; N/A   ; 498.26 MHz ( period = 2.007 ns )               ; Controller_HW3:u_controller|state.WSTATE2                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg7  ; clk        ; clk      ; None                        ; None                      ; 1.734 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.RSTATE8                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg0 ; clk        ; clk      ; None                        ; None                      ; 1.703 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.RSTATE8                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg1 ; clk        ; clk      ; None                        ; None                      ; 1.703 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.RSTATE8                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg2 ; clk        ; clk      ; None                        ; None                      ; 1.703 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.RSTATE6                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg0 ; clk        ; clk      ; None                        ; None                      ; 1.679 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.RSTATE6                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg1 ; clk        ; clk      ; None                        ; None                      ; 1.679 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.RSTATE6                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg2 ; clk        ; clk      ; None                        ; None                      ; 1.679 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg0 ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_memory_reg0  ; clk        ; clk      ; None                        ; None                      ; 1.720 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg1 ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a1~porta_memory_reg0  ; clk        ; clk      ; None                        ; None                      ; 1.720 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg2 ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a2~porta_memory_reg0  ; clk        ; clk      ; None                        ; None                      ; 1.720 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg3 ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a3~porta_memory_reg0  ; clk        ; clk      ; None                        ; None                      ; 1.720 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg4 ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a4~porta_memory_reg0  ; clk        ; clk      ; None                        ; None                      ; 1.720 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg5 ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a5~porta_memory_reg0  ; clk        ; clk      ; None                        ; None                      ; 1.720 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg6 ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a6~porta_memory_reg0  ; clk        ; clk      ; None                        ; None                      ; 1.720 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg7 ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a7~porta_memory_reg0  ; clk        ; clk      ; None                        ; None                      ; 1.720 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE3                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_we_reg       ; clk        ; clk      ; None                        ; None                      ; 1.592 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE3                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg0  ; clk        ; clk      ; None                        ; None                      ; 1.593 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE3                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_address_reg0 ; clk        ; clk      ; None                        ; None                      ; 1.592 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE3                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_address_reg1 ; clk        ; clk      ; None                        ; None                      ; 1.592 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE3                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_address_reg2 ; clk        ; clk      ; None                        ; None                      ; 1.592 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE3                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg1  ; clk        ; clk      ; None                        ; None                      ; 1.593 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE3                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg2  ; clk        ; clk      ; None                        ; None                      ; 1.593 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE3                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg3  ; clk        ; clk      ; None                        ; None                      ; 1.593 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE3                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg4  ; clk        ; clk      ; None                        ; None                      ; 1.593 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE3                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg5  ; clk        ; clk      ; None                        ; None                      ; 1.593 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE3                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg6  ; clk        ; clk      ; None                        ; None                      ; 1.593 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE3                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg7  ; clk        ; clk      ; None                        ; None                      ; 1.593 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE7                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_we_reg       ; clk        ; clk      ; None                        ; None                      ; 1.583 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE7                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg0  ; clk        ; clk      ; None                        ; None                      ; 1.584 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE7                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_address_reg0 ; clk        ; clk      ; None                        ; None                      ; 1.583 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE7                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_address_reg1 ; clk        ; clk      ; None                        ; None                      ; 1.583 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE7                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_address_reg2 ; clk        ; clk      ; None                        ; None                      ; 1.583 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE7                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg1  ; clk        ; clk      ; None                        ; None                      ; 1.584 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE7                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg2  ; clk        ; clk      ; None                        ; None                      ; 1.584 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE7                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg3  ; clk        ; clk      ; None                        ; None                      ; 1.584 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE7                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg4  ; clk        ; clk      ; None                        ; None                      ; 1.584 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE7                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg5  ; clk        ; clk      ; None                        ; None                      ; 1.584 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE7                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg6  ; clk        ; clk      ; None                        ; None                      ; 1.584 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE7                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg7  ; clk        ; clk      ; None                        ; None                      ; 1.584 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE1                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_we_reg       ; clk        ; clk      ; None                        ; None                      ; 1.564 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE1                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg0  ; clk        ; clk      ; None                        ; None                      ; 1.565 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE1                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_address_reg0 ; clk        ; clk      ; None                        ; None                      ; 1.564 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE1                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_address_reg1 ; clk        ; clk      ; None                        ; None                      ; 1.564 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE1                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_address_reg2 ; clk        ; clk      ; None                        ; None                      ; 1.564 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE1                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg1  ; clk        ; clk      ; None                        ; None                      ; 1.565 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE1                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg2  ; clk        ; clk      ; None                        ; None                      ; 1.565 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE1                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg3  ; clk        ; clk      ; None                        ; None                      ; 1.565 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE1                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg4  ; clk        ; clk      ; None                        ; None                      ; 1.565 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE1                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg5  ; clk        ; clk      ; None                        ; None                      ; 1.565 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE1                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg6  ; clk        ; clk      ; None                        ; None                      ; 1.565 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE1                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg7  ; clk        ; clk      ; None                        ; None                      ; 1.565 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.RSTATE2                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg0 ; clk        ; clk      ; None                        ; None                      ; 1.511 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.RSTATE2                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg1 ; clk        ; clk      ; None                        ; None                      ; 1.511 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.RSTATE2                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg2 ; clk        ; clk      ; None                        ; None                      ; 1.511 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE4                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_we_reg       ; clk        ; clk      ; None                        ; None                      ; 1.486 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE4                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg0  ; clk        ; clk      ; None                        ; None                      ; 1.487 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE4                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_address_reg0 ; clk        ; clk      ; None                        ; None                      ; 1.486 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE4                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_address_reg1 ; clk        ; clk      ; None                        ; None                      ; 1.486 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE4                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_address_reg2 ; clk        ; clk      ; None                        ; None                      ; 1.486 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE4                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg1  ; clk        ; clk      ; None                        ; None                      ; 1.487 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE4                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg2  ; clk        ; clk      ; None                        ; None                      ; 1.487 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE4                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg3  ; clk        ; clk      ; None                        ; None                      ; 1.487 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE4                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg4  ; clk        ; clk      ; None                        ; None                      ; 1.487 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE4                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg5  ; clk        ; clk      ; None                        ; None                      ; 1.487 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE4                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg6  ; clk        ; clk      ; None                        ; None                      ; 1.487 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE4                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg7  ; clk        ; clk      ; None                        ; None                      ; 1.487 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE5                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_we_reg       ; clk        ; clk      ; None                        ; None                      ; 1.471 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE5                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg0  ; clk        ; clk      ; None                        ; None                      ; 1.472 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE5                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_address_reg0 ; clk        ; clk      ; None                        ; None                      ; 1.471 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE5                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_address_reg1 ; clk        ; clk      ; None                        ; None                      ; 1.471 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE5                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_address_reg2 ; clk        ; clk      ; None                        ; None                      ; 1.471 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE5                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg1  ; clk        ; clk      ; None                        ; None                      ; 1.472 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE5                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg2  ; clk        ; clk      ; None                        ; None                      ; 1.472 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE5                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg3  ; clk        ; clk      ; None                        ; None                      ; 1.472 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE5                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg4  ; clk        ; clk      ; None                        ; None                      ; 1.472 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE5                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg5  ; clk        ; clk      ; None                        ; None                      ; 1.472 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE5                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg6  ; clk        ; clk      ; None                        ; None                      ; 1.472 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE5                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg7  ; clk        ; clk      ; None                        ; None                      ; 1.472 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.RSTATE3                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg0 ; clk        ; clk      ; None                        ; None                      ; 1.462 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.RSTATE3                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg1 ; clk        ; clk      ; None                        ; None                      ; 1.462 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.RSTATE3                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg2 ; clk        ; clk      ; None                        ; None                      ; 1.462 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.RSTATE5                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg0 ; clk        ; clk      ; None                        ; None                      ; 1.448 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.RSTATE5                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg1 ; clk        ; clk      ; None                        ; None                      ; 1.448 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.RSTATE5                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg2 ; clk        ; clk      ; None                        ; None                      ; 1.448 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.RSTATE4                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg0 ; clk        ; clk      ; None                        ; None                      ; 1.428 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.RSTATE4                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg1 ; clk        ; clk      ; None                        ; None                      ; 1.428 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.RSTATE4                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg2 ; clk        ; clk      ; None                        ; None                      ; 1.428 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.RSTATE1                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg0 ; clk        ; clk      ; None                        ; None                      ; 1.306 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.RSTATE1                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg1 ; clk        ; clk      ; None                        ; None                      ; 1.306 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.RSTATE1                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg2 ; clk        ; clk      ; None                        ; None                      ; 1.306 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.RSTATE7                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg0 ; clk        ; clk      ; None                        ; None                      ; 1.294 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.RSTATE7                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg1 ; clk        ; clk      ; None                        ; None                      ; 1.294 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.RSTATE7                                                          ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg2 ; clk        ; clk      ; None                        ; None                      ; 1.294 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE8                                                          ; Controller_HW3:u_controller|state.IDLE                                                              ; clk        ; clk      ; None                        ; None                      ; 0.963 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.IDLE                                                             ; Controller_HW3:u_controller|state.WSTATE1                                                           ; clk        ; clk      ; None                        ; None                      ; 0.890 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.RSTATE8                                                          ; Controller_HW3:u_controller|state.IDLE                                                              ; clk        ; clk      ; None                        ; None                      ; 0.861 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE2                                                          ; Controller_HW3:u_controller|state.WSTATE3                                                           ; clk        ; clk      ; None                        ; None                      ; 0.824 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.RSTATE3                                                          ; Controller_HW3:u_controller|state.RSTATE4                                                           ; clk        ; clk      ; None                        ; None                      ; 0.824 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.RSTATE6                                                          ; Controller_HW3:u_controller|state.RSTATE7                                                           ; clk        ; clk      ; None                        ; None                      ; 0.819 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE1                                                          ; Controller_HW3:u_controller|state.WSTATE2                                                           ; clk        ; clk      ; None                        ; None                      ; 0.815 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.RSTATE5                                                          ; Controller_HW3:u_controller|state.RSTATE6                                                           ; clk        ; clk      ; None                        ; None                      ; 0.780 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.RSTATE7                                                          ; Controller_HW3:u_controller|state.RSTATE8                                                           ; clk        ; clk      ; None                        ; None                      ; 0.773 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.RSTATE1                                                          ; Controller_HW3:u_controller|state.RSTATE2                                                           ; clk        ; clk      ; None                        ; None                      ; 0.671 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE7                                                          ; Controller_HW3:u_controller|state.WSTATE8                                                           ; clk        ; clk      ; None                        ; None                      ; 0.622 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE6                                                          ; Controller_HW3:u_controller|state.WSTATE7                                                           ; clk        ; clk      ; None                        ; None                      ; 0.614 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.IDLE                                                             ; Controller_HW3:u_controller|state.RSTATE1                                                           ; clk        ; clk      ; None                        ; None                      ; 0.573 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE4                                                          ; Controller_HW3:u_controller|state.WSTATE5                                                           ; clk        ; clk      ; None                        ; None                      ; 0.545 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE5                                                          ; Controller_HW3:u_controller|state.WSTATE6                                                           ; clk        ; clk      ; None                        ; None                      ; 0.537 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.WSTATE3                                                          ; Controller_HW3:u_controller|state.WSTATE4                                                           ; clk        ; clk      ; None                        ; None                      ; 0.534 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.RSTATE4                                                          ; Controller_HW3:u_controller|state.RSTATE5                                                           ; clk        ; clk      ; None                        ; None                      ; 0.529 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.RSTATE2                                                          ; Controller_HW3:u_controller|state.RSTATE3                                                           ; clk        ; clk      ; None                        ; None                      ; 0.516 ns                ;
+; N/A   ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; Controller_HW3:u_controller|state.IDLE                                                             ; Controller_HW3:u_controller|state.IDLE                                                              ; clk        ; clk      ; None                        ; None                      ; 0.396 ns                ;
++-------+------------------------------------------------+----------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------+------------+----------+-----------------------------+---------------------------+-------------------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; tsu                                                                                                                                                               ;
++-------+--------------+------------+---------------+----------------------------------------------------------------------------------------------------+----------+
+; Slack ; Required tsu ; Actual tsu ; From          ; To                                                                                                 ; To Clock ;
++-------+--------------+------------+---------------+----------------------------------------------------------------------------------------------------+----------+
+; N/A   ; None         ; 5.157 ns   ; ID[16]        ; Controller_HW3:u_controller|state.IDLE                                                             ; clk      ;
+; N/A   ; None         ; 5.122 ns   ; ID[6]         ; Controller_HW3:u_controller|state.IDLE                                                             ; clk      ;
+; N/A   ; None         ; 4.942 ns   ; ID[16]        ; Controller_HW3:u_controller|state.RSTATE1                                                          ; clk      ;
+; N/A   ; None         ; 4.907 ns   ; ID[6]         ; Controller_HW3:u_controller|state.RSTATE1                                                          ; clk      ;
+; N/A   ; None         ; 4.858 ns   ; ID[5]         ; Controller_HW3:u_controller|state.IDLE                                                             ; clk      ;
+; N/A   ; None         ; 4.825 ns   ; ID[13]        ; Controller_HW3:u_controller|state.IDLE                                                             ; clk      ;
+; N/A   ; None         ; 4.780 ns   ; ID[14]        ; Controller_HW3:u_controller|state.IDLE                                                             ; clk      ;
+; N/A   ; None         ; 4.716 ns   ; ID[7]         ; Controller_HW3:u_controller|state.IDLE                                                             ; clk      ;
+; N/A   ; None         ; 4.643 ns   ; ID[5]         ; Controller_HW3:u_controller|state.RSTATE1                                                          ; clk      ;
+; N/A   ; None         ; 4.610 ns   ; ID[13]        ; Controller_HW3:u_controller|state.RSTATE1                                                          ; clk      ;
+; N/A   ; None         ; 4.567 ns   ; ID[9]         ; Controller_HW3:u_controller|state.IDLE                                                             ; clk      ;
+; N/A   ; None         ; 4.565 ns   ; ID[14]        ; Controller_HW3:u_controller|state.RSTATE1                                                          ; clk      ;
+; N/A   ; None         ; 4.551 ns   ; ID[12]        ; Controller_HW3:u_controller|state.IDLE                                                             ; clk      ;
+; N/A   ; None         ; 4.501 ns   ; ID[7]         ; Controller_HW3:u_controller|state.RSTATE1                                                          ; clk      ;
+; N/A   ; None         ; 4.442 ns   ; ID[16]        ; Controller_HW3:u_controller|state.WSTATE1                                                          ; clk      ;
+; N/A   ; None         ; 4.434 ns   ; ID[2]         ; Controller_HW3:u_controller|state.IDLE                                                             ; clk      ;
+; N/A   ; None         ; 4.420 ns   ; ID[8]         ; Controller_HW3:u_controller|state.IDLE                                                             ; clk      ;
+; N/A   ; None         ; 4.418 ns   ; ID[11]        ; Controller_HW3:u_controller|state.IDLE                                                             ; clk      ;
+; N/A   ; None         ; 4.407 ns   ; ID[6]         ; Controller_HW3:u_controller|state.WSTATE1                                                          ; clk      ;
+; N/A   ; None         ; 4.352 ns   ; ID[9]         ; Controller_HW3:u_controller|state.RSTATE1                                                          ; clk      ;
+; N/A   ; None         ; 4.346 ns   ; ID[4]         ; Controller_HW3:u_controller|state.IDLE                                                             ; clk      ;
+; N/A   ; None         ; 4.336 ns   ; ID[12]        ; Controller_HW3:u_controller|state.RSTATE1                                                          ; clk      ;
+; N/A   ; None         ; 4.333 ns   ; ID[3]         ; Controller_HW3:u_controller|state.IDLE                                                             ; clk      ;
+; N/A   ; None         ; 4.312 ns   ; ID[15]        ; Controller_HW3:u_controller|state.IDLE                                                             ; clk      ;
+; N/A   ; None         ; 4.276 ns   ; ID[10]        ; Controller_HW3:u_controller|state.IDLE                                                             ; clk      ;
+; N/A   ; None         ; 4.219 ns   ; ID[2]         ; Controller_HW3:u_controller|state.RSTATE1                                                          ; clk      ;
+; N/A   ; None         ; 4.205 ns   ; ID[8]         ; Controller_HW3:u_controller|state.RSTATE1                                                          ; clk      ;
+; N/A   ; None         ; 4.203 ns   ; ID[11]        ; Controller_HW3:u_controller|state.RSTATE1                                                          ; clk      ;
+; N/A   ; None         ; 4.143 ns   ; ID[5]         ; Controller_HW3:u_controller|state.WSTATE1                                                          ; clk      ;
+; N/A   ; None         ; 4.131 ns   ; ID[4]         ; Controller_HW3:u_controller|state.RSTATE1                                                          ; clk      ;
+; N/A   ; None         ; 4.118 ns   ; ID[3]         ; Controller_HW3:u_controller|state.RSTATE1                                                          ; clk      ;
+; N/A   ; None         ; 4.110 ns   ; ID[13]        ; Controller_HW3:u_controller|state.WSTATE1                                                          ; clk      ;
+; N/A   ; None         ; 4.097 ns   ; ID[15]        ; Controller_HW3:u_controller|state.RSTATE1                                                          ; clk      ;
+; N/A   ; None         ; 4.094 ns   ; ID[1]         ; Controller_HW3:u_controller|state.IDLE                                                             ; clk      ;
+; N/A   ; None         ; 4.065 ns   ; ID[14]        ; Controller_HW3:u_controller|state.WSTATE1                                                          ; clk      ;
+; N/A   ; None         ; 4.061 ns   ; ID[10]        ; Controller_HW3:u_controller|state.RSTATE1                                                          ; clk      ;
+; N/A   ; None         ; 4.001 ns   ; ID[7]         ; Controller_HW3:u_controller|state.WSTATE1                                                          ; clk      ;
+; N/A   ; None         ; 3.879 ns   ; ID[1]         ; Controller_HW3:u_controller|state.RSTATE1                                                          ; clk      ;
+; N/A   ; None         ; 3.852 ns   ; ID[9]         ; Controller_HW3:u_controller|state.WSTATE1                                                          ; clk      ;
+; N/A   ; None         ; 3.836 ns   ; ID[12]        ; Controller_HW3:u_controller|state.WSTATE1                                                          ; clk      ;
+; N/A   ; None         ; 3.751 ns   ; Write         ; Controller_HW3:u_controller|state.RSTATE1                                                          ; clk      ;
+; N/A   ; None         ; 3.719 ns   ; ID[2]         ; Controller_HW3:u_controller|state.WSTATE1                                                          ; clk      ;
+; N/A   ; None         ; 3.705 ns   ; ID[8]         ; Controller_HW3:u_controller|state.WSTATE1                                                          ; clk      ;
+; N/A   ; None         ; 3.703 ns   ; ID[11]        ; Controller_HW3:u_controller|state.WSTATE1                                                          ; clk      ;
+; N/A   ; None         ; 3.633 ns   ; Write         ; Controller_HW3:u_controller|state.IDLE                                                             ; clk      ;
+; N/A   ; None         ; 3.631 ns   ; ID[4]         ; Controller_HW3:u_controller|state.WSTATE1                                                          ; clk      ;
+; N/A   ; None         ; 3.618 ns   ; ID[3]         ; Controller_HW3:u_controller|state.WSTATE1                                                          ; clk      ;
+; N/A   ; None         ; 3.597 ns   ; ID[15]        ; Controller_HW3:u_controller|state.WSTATE1                                                          ; clk      ;
+; N/A   ; None         ; 3.561 ns   ; ID[10]        ; Controller_HW3:u_controller|state.WSTATE1                                                          ; clk      ;
+; N/A   ; None         ; 3.379 ns   ; ID[1]         ; Controller_HW3:u_controller|state.WSTATE1                                                          ; clk      ;
+; N/A   ; None         ; 3.365 ns   ; Write         ; Controller_HW3:u_controller|state.WSTATE1                                                          ; clk      ;
+; N/A   ; None         ; 3.229 ns   ; Data_Input[2] ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg2 ; clk      ;
+; N/A   ; None         ; 3.206 ns   ; Data_Input[5] ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg5 ; clk      ;
+; N/A   ; None         ; 3.184 ns   ; Data_Input[6] ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg6 ; clk      ;
+; N/A   ; None         ; 3.083 ns   ; Read          ; Controller_HW3:u_controller|state.IDLE                                                             ; clk      ;
+; N/A   ; None         ; 3.060 ns   ; Data_Input[3] ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg3 ; clk      ;
+; N/A   ; None         ; 2.957 ns   ; Data_Input[0] ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg0 ; clk      ;
+; N/A   ; None         ; 2.947 ns   ; Data_Input[1] ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg1 ; clk      ;
+; N/A   ; None         ; 2.942 ns   ; Read          ; Controller_HW3:u_controller|state.RSTATE1                                                          ; clk      ;
+; N/A   ; None         ; 2.916 ns   ; Data_Input[4] ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg4 ; clk      ;
+; N/A   ; None         ; 2.846 ns   ; Data_Input[7] ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg7 ; clk      ;
+; N/A   ; None         ; 1.196 ns   ; ID[0]         ; Controller_HW3:u_controller|state.IDLE                                                             ; clk      ;
+; N/A   ; None         ; 0.981 ns   ; ID[0]         ; Controller_HW3:u_controller|state.RSTATE1                                                          ; clk      ;
+; N/A   ; None         ; 0.481 ns   ; ID[0]         ; Controller_HW3:u_controller|state.WSTATE1                                                          ; clk      ;
++-------+--------------+------------+---------------+----------------------------------------------------------------------------------------------------+----------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; tco                                                                                                                                                                   ;
++-------+--------------+------------+-----------------------------------------------------------------------------------------------------+----------------+------------+
+; Slack ; Required tco ; Actual tco ; From                                                                                                ; To             ; From Clock ;
++-------+--------------+------------+-----------------------------------------------------------------------------------------------------+----------------+------------+
+; N/A   ; None         ; 8.671 ns   ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg0 ; Data_Output[0] ; clk        ;
+; N/A   ; None         ; 8.671 ns   ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg1 ; Data_Output[0] ; clk        ;
+; N/A   ; None         ; 8.671 ns   ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg2 ; Data_Output[0] ; clk        ;
+; N/A   ; None         ; 7.778 ns   ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg0 ; Data_Output[2] ; clk        ;
+; N/A   ; None         ; 7.778 ns   ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg1 ; Data_Output[2] ; clk        ;
+; N/A   ; None         ; 7.778 ns   ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg2 ; Data_Output[2] ; clk        ;
+; N/A   ; None         ; 7.760 ns   ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg0 ; Data_Output[1] ; clk        ;
+; N/A   ; None         ; 7.760 ns   ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg1 ; Data_Output[1] ; clk        ;
+; N/A   ; None         ; 7.760 ns   ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg2 ; Data_Output[1] ; clk        ;
+; N/A   ; None         ; 7.748 ns   ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg0 ; Data_Output[5] ; clk        ;
+; N/A   ; None         ; 7.748 ns   ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg1 ; Data_Output[5] ; clk        ;
+; N/A   ; None         ; 7.748 ns   ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg2 ; Data_Output[5] ; clk        ;
+; N/A   ; None         ; 7.637 ns   ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg0 ; Data_Output[7] ; clk        ;
+; N/A   ; None         ; 7.637 ns   ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg1 ; Data_Output[7] ; clk        ;
+; N/A   ; None         ; 7.637 ns   ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg2 ; Data_Output[7] ; clk        ;
+; N/A   ; None         ; 7.636 ns   ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg0 ; Data_Output[3] ; clk        ;
+; N/A   ; None         ; 7.636 ns   ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg1 ; Data_Output[3] ; clk        ;
+; N/A   ; None         ; 7.636 ns   ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg2 ; Data_Output[3] ; clk        ;
+; N/A   ; None         ; 7.612 ns   ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg0 ; Data_Output[6] ; clk        ;
+; N/A   ; None         ; 7.612 ns   ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg1 ; Data_Output[6] ; clk        ;
+; N/A   ; None         ; 7.612 ns   ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg2 ; Data_Output[6] ; clk        ;
+; N/A   ; None         ; 7.541 ns   ; Controller_HW3:u_controller|state.RSTATE8                                                           ; R_Addr_dbg[0]  ; clk        ;
+; N/A   ; None         ; 7.517 ns   ; Controller_HW3:u_controller|state.RSTATE6                                                           ; R_Addr_dbg[0]  ; clk        ;
+; N/A   ; None         ; 7.469 ns   ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg0 ; Data_Output[4] ; clk        ;
+; N/A   ; None         ; 7.469 ns   ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg1 ; Data_Output[4] ; clk        ;
+; N/A   ; None         ; 7.469 ns   ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg2 ; Data_Output[4] ; clk        ;
+; N/A   ; None         ; 7.439 ns   ; Controller_HW3:u_controller|state.RSTATE8                                                           ; R_En_dbg       ; clk        ;
+; N/A   ; None         ; 7.415 ns   ; Controller_HW3:u_controller|state.RSTATE6                                                           ; R_En_dbg       ; clk        ;
+; N/A   ; None         ; 7.349 ns   ; Controller_HW3:u_controller|state.RSTATE2                                                           ; R_Addr_dbg[0]  ; clk        ;
+; N/A   ; None         ; 7.266 ns   ; Controller_HW3:u_controller|state.RSTATE4                                                           ; R_Addr_dbg[0]  ; clk        ;
+; N/A   ; None         ; 7.252 ns   ; Controller_HW3:u_controller|state.WSTATE7                                                           ; W_Addr_dbg[2]  ; clk        ;
+; N/A   ; None         ; 7.247 ns   ; Controller_HW3:u_controller|state.RSTATE2                                                           ; R_En_dbg       ; clk        ;
+; N/A   ; None         ; 7.212 ns   ; Controller_HW3:u_controller|state.WSTATE8                                                           ; W_Addr_dbg[2]  ; clk        ;
+; N/A   ; None         ; 7.198 ns   ; Controller_HW3:u_controller|state.RSTATE3                                                           ; R_En_dbg       ; clk        ;
+; N/A   ; None         ; 7.184 ns   ; Controller_HW3:u_controller|state.RSTATE5                                                           ; R_En_dbg       ; clk        ;
+; N/A   ; None         ; 7.164 ns   ; Controller_HW3:u_controller|state.RSTATE4                                                           ; R_En_dbg       ; clk        ;
+; N/A   ; None         ; 7.157 ns   ; Controller_HW3:u_controller|state.WSTATE8                                                           ; W_En_dbg       ; clk        ;
+; N/A   ; None         ; 7.111 ns   ; Controller_HW3:u_controller|state.WSTATE6                                                           ; W_En_dbg       ; clk        ;
+; N/A   ; None         ; 7.072 ns   ; Controller_HW3:u_controller|state.WSTATE5                                                           ; W_Addr_dbg[2]  ; clk        ;
+; N/A   ; None         ; 7.042 ns   ; Controller_HW3:u_controller|state.RSTATE1                                                           ; R_En_dbg       ; clk        ;
+; N/A   ; None         ; 7.031 ns   ; Controller_HW3:u_controller|state.WSTATE2                                                           ; W_En_dbg       ; clk        ;
+; N/A   ; None         ; 7.030 ns   ; Controller_HW3:u_controller|state.RSTATE7                                                           ; R_En_dbg       ; clk        ;
+; N/A   ; None         ; 6.977 ns   ; Controller_HW3:u_controller|state.WSTATE6                                                           ; W_Addr_dbg[2]  ; clk        ;
+; N/A   ; None         ; 6.905 ns   ; Controller_HW3:u_controller|state.RSTATE5                                                           ; R_Addr_dbg[2]  ; clk        ;
+; N/A   ; None         ; 6.896 ns   ; Controller_HW3:u_controller|state.WSTATE8                                                           ; W_Addr_dbg[0]  ; clk        ;
+; N/A   ; None         ; 6.890 ns   ; Controller_HW3:u_controller|state.WSTATE3                                                           ; W_En_dbg       ; clk        ;
+; N/A   ; None         ; 6.881 ns   ; Controller_HW3:u_controller|state.WSTATE7                                                           ; W_En_dbg       ; clk        ;
+; N/A   ; None         ; 6.865 ns   ; Controller_HW3:u_controller|state.WSTATE1                                                           ; W_En_dbg       ; clk        ;
+; N/A   ; None         ; 6.850 ns   ; Controller_HW3:u_controller|state.WSTATE6                                                           ; W_Addr_dbg[0]  ; clk        ;
+; N/A   ; None         ; 6.843 ns   ; Controller_HW3:u_controller|state.RSTATE8                                                           ; R_Addr_dbg[1]  ; clk        ;
+; N/A   ; None         ; 6.838 ns   ; Controller_HW3:u_controller|state.RSTATE3                                                           ; R_Addr_dbg[1]  ; clk        ;
+; N/A   ; None         ; 6.792 ns   ; Controller_HW3:u_controller|state.RSTATE6                                                           ; R_Addr_dbg[2]  ; clk        ;
+; N/A   ; None         ; 6.784 ns   ; Controller_HW3:u_controller|state.WSTATE4                                                           ; W_En_dbg       ; clk        ;
+; N/A   ; None         ; 6.770 ns   ; Controller_HW3:u_controller|state.WSTATE2                                                           ; W_Addr_dbg[0]  ; clk        ;
+; N/A   ; None         ; 6.769 ns   ; Controller_HW3:u_controller|state.WSTATE5                                                           ; W_En_dbg       ; clk        ;
+; N/A   ; None         ; 6.765 ns   ; Controller_HW3:u_controller|state.RSTATE7                                                           ; R_Addr_dbg[2]  ; clk        ;
+; N/A   ; None         ; 6.751 ns   ; Controller_HW3:u_controller|state.RSTATE8                                                           ; R_Addr_dbg[2]  ; clk        ;
+; N/A   ; None         ; 6.724 ns   ; Controller_HW3:u_controller|state.RSTATE7                                                           ; R_Addr_dbg[1]  ; clk        ;
+; N/A   ; None         ; 6.619 ns   ; Controller_HW3:u_controller|state.WSTATE3                                                           ; W_Addr_dbg[1]  ; clk        ;
+; N/A   ; None         ; 6.593 ns   ; Controller_HW3:u_controller|state.WSTATE8                                                           ; W_Addr_dbg[1]  ; clk        ;
+; N/A   ; None         ; 6.533 ns   ; Controller_HW3:u_controller|state.RSTATE4                                                           ; R_Addr_dbg[1]  ; clk        ;
+; N/A   ; None         ; 6.523 ns   ; Controller_HW3:u_controller|state.WSTATE4                                                           ; W_Addr_dbg[0]  ; clk        ;
+; N/A   ; None         ; 6.512 ns   ; Controller_HW3:u_controller|state.WSTATE7                                                           ; W_Addr_dbg[1]  ; clk        ;
+; N/A   ; None         ; 6.435 ns   ; Controller_HW3:u_controller|state.WSTATE4                                                           ; W_Addr_dbg[1]  ; clk        ;
++-------+--------------+------------+-----------------------------------------------------------------------------------------------------+----------------+------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; th                                                                                                                                                                      ;
++---------------+-------------+-----------+---------------+----------------------------------------------------------------------------------------------------+----------+
+; Minimum Slack ; Required th ; Actual th ; From          ; To                                                                                                 ; To Clock ;
++---------------+-------------+-----------+---------------+----------------------------------------------------------------------------------------------------+----------+
+; N/A           ; None        ; -0.242 ns ; ID[0]         ; Controller_HW3:u_controller|state.WSTATE1                                                          ; clk      ;
+; N/A           ; None        ; -0.742 ns ; ID[0]         ; Controller_HW3:u_controller|state.RSTATE1                                                          ; clk      ;
+; N/A           ; None        ; -0.957 ns ; ID[0]         ; Controller_HW3:u_controller|state.IDLE                                                             ; clk      ;
+; N/A           ; None        ; -2.621 ns ; Data_Input[7] ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg7 ; clk      ;
+; N/A           ; None        ; -2.691 ns ; Data_Input[4] ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg4 ; clk      ;
+; N/A           ; None        ; -2.703 ns ; Read          ; Controller_HW3:u_controller|state.RSTATE1                                                          ; clk      ;
+; N/A           ; None        ; -2.722 ns ; Data_Input[1] ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg1 ; clk      ;
+; N/A           ; None        ; -2.732 ns ; Data_Input[0] ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg0 ; clk      ;
+; N/A           ; None        ; -2.835 ns ; Data_Input[3] ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg3 ; clk      ;
+; N/A           ; None        ; -2.844 ns ; Read          ; Controller_HW3:u_controller|state.IDLE                                                             ; clk      ;
+; N/A           ; None        ; -2.959 ns ; Data_Input[6] ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg6 ; clk      ;
+; N/A           ; None        ; -2.981 ns ; Data_Input[5] ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg5 ; clk      ;
+; N/A           ; None        ; -3.004 ns ; Data_Input[2] ; RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_datain_reg2 ; clk      ;
+; N/A           ; None        ; -3.126 ns ; Write         ; Controller_HW3:u_controller|state.WSTATE1                                                          ; clk      ;
+; N/A           ; None        ; -3.140 ns ; ID[1]         ; Controller_HW3:u_controller|state.WSTATE1                                                          ; clk      ;
+; N/A           ; None        ; -3.322 ns ; ID[10]        ; Controller_HW3:u_controller|state.WSTATE1                                                          ; clk      ;
+; N/A           ; None        ; -3.358 ns ; ID[15]        ; Controller_HW3:u_controller|state.WSTATE1                                                          ; clk      ;
+; N/A           ; None        ; -3.379 ns ; ID[3]         ; Controller_HW3:u_controller|state.WSTATE1                                                          ; clk      ;
+; N/A           ; None        ; -3.392 ns ; ID[4]         ; Controller_HW3:u_controller|state.WSTATE1                                                          ; clk      ;
+; N/A           ; None        ; -3.394 ns ; Write         ; Controller_HW3:u_controller|state.IDLE                                                             ; clk      ;
+; N/A           ; None        ; -3.464 ns ; ID[11]        ; Controller_HW3:u_controller|state.WSTATE1                                                          ; clk      ;
+; N/A           ; None        ; -3.466 ns ; ID[8]         ; Controller_HW3:u_controller|state.WSTATE1                                                          ; clk      ;
+; N/A           ; None        ; -3.480 ns ; ID[2]         ; Controller_HW3:u_controller|state.WSTATE1                                                          ; clk      ;
+; N/A           ; None        ; -3.512 ns ; Write         ; Controller_HW3:u_controller|state.RSTATE1                                                          ; clk      ;
+; N/A           ; None        ; -3.597 ns ; ID[12]        ; Controller_HW3:u_controller|state.WSTATE1                                                          ; clk      ;
+; N/A           ; None        ; -3.613 ns ; ID[9]         ; Controller_HW3:u_controller|state.WSTATE1                                                          ; clk      ;
+; N/A           ; None        ; -3.640 ns ; ID[1]         ; Controller_HW3:u_controller|state.RSTATE1                                                          ; clk      ;
+; N/A           ; None        ; -3.762 ns ; ID[7]         ; Controller_HW3:u_controller|state.WSTATE1                                                          ; clk      ;
+; N/A           ; None        ; -3.822 ns ; ID[10]        ; Controller_HW3:u_controller|state.RSTATE1                                                          ; clk      ;
+; N/A           ; None        ; -3.826 ns ; ID[14]        ; Controller_HW3:u_controller|state.WSTATE1                                                          ; clk      ;
+; N/A           ; None        ; -3.855 ns ; ID[1]         ; Controller_HW3:u_controller|state.IDLE                                                             ; clk      ;
+; N/A           ; None        ; -3.858 ns ; ID[15]        ; Controller_HW3:u_controller|state.RSTATE1                                                          ; clk      ;
+; N/A           ; None        ; -3.871 ns ; ID[13]        ; Controller_HW3:u_controller|state.WSTATE1                                                          ; clk      ;
+; N/A           ; None        ; -3.879 ns ; ID[3]         ; Controller_HW3:u_controller|state.RSTATE1                                                          ; clk      ;
+; N/A           ; None        ; -3.892 ns ; ID[4]         ; Controller_HW3:u_controller|state.RSTATE1                                                          ; clk      ;
+; N/A           ; None        ; -3.904 ns ; ID[5]         ; Controller_HW3:u_controller|state.WSTATE1                                                          ; clk      ;
+; N/A           ; None        ; -3.964 ns ; ID[11]        ; Controller_HW3:u_controller|state.RSTATE1                                                          ; clk      ;
+; N/A           ; None        ; -3.966 ns ; ID[8]         ; Controller_HW3:u_controller|state.RSTATE1                                                          ; clk      ;
+; N/A           ; None        ; -3.980 ns ; ID[2]         ; Controller_HW3:u_controller|state.RSTATE1                                                          ; clk      ;
+; N/A           ; None        ; -4.037 ns ; ID[10]        ; Controller_HW3:u_controller|state.IDLE                                                             ; clk      ;
+; N/A           ; None        ; -4.073 ns ; ID[15]        ; Controller_HW3:u_controller|state.IDLE                                                             ; clk      ;
+; N/A           ; None        ; -4.094 ns ; ID[3]         ; Controller_HW3:u_controller|state.IDLE                                                             ; clk      ;
+; N/A           ; None        ; -4.097 ns ; ID[12]        ; Controller_HW3:u_controller|state.RSTATE1                                                          ; clk      ;
+; N/A           ; None        ; -4.107 ns ; ID[4]         ; Controller_HW3:u_controller|state.IDLE                                                             ; clk      ;
+; N/A           ; None        ; -4.113 ns ; ID[9]         ; Controller_HW3:u_controller|state.RSTATE1                                                          ; clk      ;
+; N/A           ; None        ; -4.168 ns ; ID[6]         ; Controller_HW3:u_controller|state.WSTATE1                                                          ; clk      ;
+; N/A           ; None        ; -4.179 ns ; ID[11]        ; Controller_HW3:u_controller|state.IDLE                                                             ; clk      ;
+; N/A           ; None        ; -4.181 ns ; ID[8]         ; Controller_HW3:u_controller|state.IDLE                                                             ; clk      ;
+; N/A           ; None        ; -4.195 ns ; ID[2]         ; Controller_HW3:u_controller|state.IDLE                                                             ; clk      ;
+; N/A           ; None        ; -4.203 ns ; ID[16]        ; Controller_HW3:u_controller|state.WSTATE1                                                          ; clk      ;
+; N/A           ; None        ; -4.262 ns ; ID[7]         ; Controller_HW3:u_controller|state.RSTATE1                                                          ; clk      ;
+; N/A           ; None        ; -4.312 ns ; ID[12]        ; Controller_HW3:u_controller|state.IDLE                                                             ; clk      ;
+; N/A           ; None        ; -4.326 ns ; ID[14]        ; Controller_HW3:u_controller|state.RSTATE1                                                          ; clk      ;
+; N/A           ; None        ; -4.328 ns ; ID[9]         ; Controller_HW3:u_controller|state.IDLE                                                             ; clk      ;
+; N/A           ; None        ; -4.371 ns ; ID[13]        ; Controller_HW3:u_controller|state.RSTATE1                                                          ; clk      ;
+; N/A           ; None        ; -4.404 ns ; ID[5]         ; Controller_HW3:u_controller|state.RSTATE1                                                          ; clk      ;
+; N/A           ; None        ; -4.477 ns ; ID[7]         ; Controller_HW3:u_controller|state.IDLE                                                             ; clk      ;
+; N/A           ; None        ; -4.541 ns ; ID[14]        ; Controller_HW3:u_controller|state.IDLE                                                             ; clk      ;
+; N/A           ; None        ; -4.586 ns ; ID[13]        ; Controller_HW3:u_controller|state.IDLE                                                             ; clk      ;
+; N/A           ; None        ; -4.619 ns ; ID[5]         ; Controller_HW3:u_controller|state.IDLE                                                             ; clk      ;
+; N/A           ; None        ; -4.668 ns ; ID[6]         ; Controller_HW3:u_controller|state.RSTATE1                                                          ; clk      ;
+; N/A           ; None        ; -4.703 ns ; ID[16]        ; Controller_HW3:u_controller|state.RSTATE1                                                          ; clk      ;
+; N/A           ; None        ; -4.883 ns ; ID[6]         ; Controller_HW3:u_controller|state.IDLE                                                             ; clk      ;
+; N/A           ; None        ; -4.918 ns ; ID[16]        ; Controller_HW3:u_controller|state.IDLE                                                             ; clk      ;
++---------------+-------------+-----------+---------------+----------------------------------------------------------------------------------------------------+----------+
+
+
++--------------------------+
+; Timing Analyzer Messages ;
++--------------------------+
+Info: *******************************************************************
+Info: Running Quartus II Classic Timing Analyzer
+    Info: Version 9.0 Build 235 06/17/2009 Service Pack 2 SJ Web Edition
+    Info: Processing started: Fri May 22 13:54:25 2026
+Info: Command: quartus_tan --read_settings_files=off --write_settings_files=off Lab3 -c Lab3 --timing_analysis_only
+Warning: Found pins functioning as undefined clocks and/or memory enables
+    Info: Assuming node "clk" is an undefined clock
+Info: Clock "clk" has Internal fmax of 468.82 MHz between source register "Controller_HW3:u_controller|state.WSTATE8" and destination memory "RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_we_reg" (period= 2.133 ns)
+    Info: + Longest register to memory delay is 1.859 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.000 ns) = 0.000 ns; Loc. = LCFF_X23_Y15_N23; Fanout = 4; REG Node = 'Controller_HW3:u_controller|state.WSTATE8'
+        Info: 2: + IC(0.508 ns) + CELL(0.154 ns) = 0.662 ns; Loc. = LCCOMB_X23_Y15_N0; Fanout = 3; COMB Node = 'Controller_HW3:u_controller|WideOr7~1'
+        Info: 3: + IC(0.212 ns) + CELL(0.053 ns) = 0.927 ns; Loc. = LCCOMB_X23_Y15_N20; Fanout = 14; COMB Node = 'Controller_HW3:u_controller|WideOr7'
+        Info: 4: + IC(0.492 ns) + CELL(0.440 ns) = 1.859 ns; Loc. = M512_X24_Y15; Fanout = 0; MEM Node = 'RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_we_reg'
+        Info: Total cell delay = 0.647 ns ( 34.80 % )
+        Info: Total interconnect delay = 1.212 ns ( 65.20 % )
+    Info: - Smallest clock skew is -0.158 ns
+        Info: + Shortest clock path from clock "clk" to destination memory is 2.322 ns
+            Info: 1: + IC(0.000 ns) + CELL(0.854 ns) = 0.854 ns; Loc. = PIN_N20; Fanout = 1; CLK Node = 'clk'
+            Info: 2: + IC(0.343 ns) + CELL(0.000 ns) = 1.197 ns; Loc. = CLKCTRL_G3; Fanout = 40; COMB Node = 'clk~clkctrl'
+            Info: 3: + IC(0.667 ns) + CELL(0.458 ns) = 2.322 ns; Loc. = M512_X24_Y15; Fanout = 0; MEM Node = 'RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~porta_we_reg'
+            Info: Total cell delay = 1.312 ns ( 56.50 % )
+            Info: Total interconnect delay = 1.010 ns ( 43.50 % )
+        Info: - Longest clock path from clock "clk" to source register is 2.480 ns
+            Info: 1: + IC(0.000 ns) + CELL(0.854 ns) = 0.854 ns; Loc. = PIN_N20; Fanout = 1; CLK Node = 'clk'
+            Info: 2: + IC(0.343 ns) + CELL(0.000 ns) = 1.197 ns; Loc. = CLKCTRL_G3; Fanout = 40; COMB Node = 'clk~clkctrl'
+            Info: 3: + IC(0.665 ns) + CELL(0.618 ns) = 2.480 ns; Loc. = LCFF_X23_Y15_N23; Fanout = 4; REG Node = 'Controller_HW3:u_controller|state.WSTATE8'
+            Info: Total cell delay = 1.472 ns ( 59.35 % )
+            Info: Total interconnect delay = 1.008 ns ( 40.65 % )
+    Info: + Micro clock to output delay of source is 0.094 ns
+    Info: + Micro setup delay of destination is 0.022 ns
+Info: tsu for register "Controller_HW3:u_controller|state.IDLE" (data pin = "ID[16]", clock pin = "clk") is 5.157 ns
+    Info: + Longest pin to register delay is 7.547 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.780 ns) = 0.780 ns; Loc. = PIN_N16; Fanout = 1; PIN Node = 'ID[16]'
+        Info: 2: + IC(4.691 ns) + CELL(0.357 ns) = 5.828 ns; Loc. = LCCOMB_X25_Y15_N24; Fanout = 1; COMB Node = 'Controller_HW3:u_controller|Equal0~1'
+        Info: 3: + IC(0.246 ns) + CELL(0.346 ns) = 6.420 ns; Loc. = LCCOMB_X25_Y15_N16; Fanout = 3; COMB Node = 'Controller_HW3:u_controller|Equal0~3'
+        Info: 4: + IC(0.594 ns) + CELL(0.378 ns) = 7.392 ns; Loc. = LCCOMB_X23_Y15_N12; Fanout = 1; COMB Node = 'Controller_HW3:u_controller|Selector0~0'
+        Info: 5: + IC(0.000 ns) + CELL(0.155 ns) = 7.547 ns; Loc. = LCFF_X23_Y15_N13; Fanout = 3; REG Node = 'Controller_HW3:u_controller|state.IDLE'
+        Info: Total cell delay = 2.016 ns ( 26.71 % )
+        Info: Total interconnect delay = 5.531 ns ( 73.29 % )
+    Info: + Micro setup delay of destination is 0.090 ns
+    Info: - Shortest clock path from clock "clk" to destination register is 2.480 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.854 ns) = 0.854 ns; Loc. = PIN_N20; Fanout = 1; CLK Node = 'clk'
+        Info: 2: + IC(0.343 ns) + CELL(0.000 ns) = 1.197 ns; Loc. = CLKCTRL_G3; Fanout = 40; COMB Node = 'clk~clkctrl'
+        Info: 3: + IC(0.665 ns) + CELL(0.618 ns) = 2.480 ns; Loc. = LCFF_X23_Y15_N13; Fanout = 3; REG Node = 'Controller_HW3:u_controller|state.IDLE'
+        Info: Total cell delay = 1.472 ns ( 59.35 % )
+        Info: Total interconnect delay = 1.008 ns ( 40.65 % )
+Info: tco from clock "clk" to destination pin "Data_Output[0]" through memory "RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg0" is 8.671 ns
+    Info: + Longest clock path from clock "clk" to source memory is 2.335 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.854 ns) = 0.854 ns; Loc. = PIN_N20; Fanout = 1; CLK Node = 'clk'
+        Info: 2: + IC(0.343 ns) + CELL(0.000 ns) = 1.197 ns; Loc. = CLKCTRL_G3; Fanout = 40; COMB Node = 'clk~clkctrl'
+        Info: 3: + IC(0.667 ns) + CELL(0.471 ns) = 2.335 ns; Loc. = M512_X24_Y15; Fanout = 8; MEM Node = 'RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg0'
+        Info: Total cell delay = 1.325 ns ( 56.75 % )
+        Info: Total interconnect delay = 1.010 ns ( 43.25 % )
+    Info: + Micro clock to output delay of source is 0.140 ns
+    Info: + Longest memory to pin delay is 6.196 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.000 ns) = 0.000 ns; Loc. = M512_X24_Y15; Fanout = 8; MEM Node = 'RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0~portb_address_reg0'
+        Info: 2: + IC(0.000 ns) + CELL(1.793 ns) = 1.793 ns; Loc. = M512_X24_Y15; Fanout = 1; MEM Node = 'RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0'
+        Info: 3: + IC(2.259 ns) + CELL(2.144 ns) = 6.196 ns; Loc. = PIN_P21; Fanout = 0; PIN Node = 'Data_Output[0]'
+        Info: Total cell delay = 3.937 ns ( 63.54 % )
+        Info: Total interconnect delay = 2.259 ns ( 36.46 % )
+Info: th for register "Controller_HW3:u_controller|state.WSTATE1" (data pin = "ID[0]", clock pin = "clk") is -0.242 ns
+    Info: + Longest clock path from clock "clk" to destination register is 2.483 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.854 ns) = 0.854 ns; Loc. = PIN_N20; Fanout = 1; CLK Node = 'clk'
+        Info: 2: + IC(0.343 ns) + CELL(0.000 ns) = 1.197 ns; Loc. = CLKCTRL_G3; Fanout = 40; COMB Node = 'clk~clkctrl'
+        Info: 3: + IC(0.668 ns) + CELL(0.618 ns) = 2.483 ns; Loc. = LCFF_X25_Y15_N19; Fanout = 2; REG Node = 'Controller_HW3:u_controller|state.WSTATE1'
+        Info: Total cell delay = 1.472 ns ( 59.28 % )
+        Info: Total interconnect delay = 1.011 ns ( 40.72 % )
+    Info: + Micro hold delay of destination is 0.149 ns
+    Info: - Shortest pin to register delay is 2.874 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.864 ns) = 0.864 ns; Loc. = PIN_M2; Fanout = 1; PIN Node = 'ID[0]'
+        Info: 2: + IC(1.289 ns) + CELL(0.053 ns) = 2.206 ns; Loc. = LCCOMB_X25_Y15_N4; Fanout = 1; COMB Node = 'Controller_HW3:u_controller|Equal0~0'
+        Info: 3: + IC(0.200 ns) + CELL(0.053 ns) = 2.459 ns; Loc. = LCCOMB_X25_Y15_N16; Fanout = 3; COMB Node = 'Controller_HW3:u_controller|Equal0~3'
+        Info: 4: + IC(0.207 ns) + CELL(0.053 ns) = 2.719 ns; Loc. = LCCOMB_X25_Y15_N18; Fanout = 1; COMB Node = 'Controller_HW3:u_controller|next_state.WSTATE1~0'
+        Info: 5: + IC(0.000 ns) + CELL(0.155 ns) = 2.874 ns; Loc. = LCFF_X25_Y15_N19; Fanout = 2; REG Node = 'Controller_HW3:u_controller|state.WSTATE1'
+        Info: Total cell delay = 1.178 ns ( 40.99 % )
+        Info: Total interconnect delay = 1.696 ns ( 59.01 % )
+Info: Quartus II Classic Timing Analyzer was successful. 0 errors, 1 warning
+    Info: Peak virtual memory: 218 megabytes
+    Info: Processing ended: Fri May 22 13:54:27 2026
+    Info: Elapsed time: 00:00:02
+    Info: Total CPU time (on all processors): 00:00:01
+
+

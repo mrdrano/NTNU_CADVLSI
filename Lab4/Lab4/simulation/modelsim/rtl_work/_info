@@ -1,0 +1,173 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\altera\90sp2\quartus\Lab4\simulation\modelsim
+Eca
+Z1 w1780576092
+Z2 DPx4 ieee 14 std_logic_1164 0 22 GH1=`jDDBJ=`LM;:Ak`kf2
+Z3 dC:\altera\90sp2\quartus\Lab4\simulation\modelsim
+Z4 8C:/altera/90sp2/quartus/Lab4/CA.vhd
+Z5 FC:/altera/90sp2/quartus/Lab4/CA.vhd
+l0
+L4
+VI^jO<bA<Yh3RYbUb2T2180
+Z6 OV;C;6.6d;45
+31
+Z7 o-93 -work work -O0
+Z8 tExplicit 1
+!s100 k;KWgaaZ`oHYVRb=Wi1=71
+Abehavior
+R2
+DEx4 work 2 ca 0 22 I^jO<bA<Yh3RYbUb2T2180
+l16
+L14
+V=ckj8W1B^k3QMTLXK6BcZ3
+R6
+31
+Z9 Mx1 4 ieee 14 std_logic_1164
+R7
+R8
+!s100 G0[fWne6TA5>RROBN;MDI2
+Edie_register
+Z10 w1780576297
+R2
+R3
+Z11 8C:/altera/90sp2/quartus/Lab4/Die_Register.vhd
+Z12 FC:/altera/90sp2/quartus/Lab4/Die_Register.vhd
+l0
+L4
+VSO4B5[K3nZCbN?I3?4@V^0
+R6
+31
+R7
+R8
+!s100 GT[XQKGS5nREgYCBGejMn1
+Abehavioral
+R2
+Z13 DEx4 work 12 die_register 0 22 SO4B5[K3nZCbN?I3?4@V^0
+l15
+L13
+V`^_0oTeA_A8A^i=^nibeX2
+R6
+31
+R9
+R7
+R8
+!s100 U9=_]5`:AiI080mIlzYYD3
+Ehw4_top
+Z14 w1780576318
+R2
+R3
+Z15 8C:/altera/90sp2/quartus/Lab4/HW4_top.vhd
+Z16 FC:/altera/90sp2/quartus/Lab4/HW4_top.vhd
+l0
+L4
+Vk?k;EBWaFhVjf>HmUBWcc2
+R6
+31
+R7
+R8
+!s100 d3<VZ>WVilfZi19`zOjjH1
+Astructural
+R13
+Z17 DPx4 ieee 11 numeric_std 0 22 =NSdli^?T5OD8;4F<blj<3
+Z18 DEx4 work 14 modulo_circuit 0 22 NfzkgjNXMQc@;V^Kh5nHA0
+Z19 DEx4 work 6 rng_64 0 22 <a^34C8eWIC2E8?OXgznC1
+R2
+Z20 DEx4 work 7 hw4_top 0 22 k?k;EBWaFhVjf>HmUBWcc2
+l21
+L18
+VG[>4]iQOPC2Hb3b^`]15j0
+R6
+31
+Z21 Mx2 4 ieee 14 std_logic_1164
+Z22 Mx1 4 ieee 11 numeric_std
+R7
+R8
+!s100 fAcK9LIgAC:SmfKeL=7`O0
+Emodulo_circuit
+Z23 w1780576278
+R17
+R2
+R3
+Z24 8C:/altera/90sp2/quartus/Lab4/Modulo_Circuit.vhd
+Z25 FC:/altera/90sp2/quartus/Lab4/Modulo_Circuit.vhd
+l0
+L5
+VNfzkgjNXMQc@;V^Kh5nHA0
+R6
+31
+R7
+R8
+!s100 ^idojjFo1d<:O3=VJD;nQ3
+Abehavioral
+R17
+R2
+R18
+l13
+L12
+VYXJnKk@63d0aWXCn[^R8o1
+R6
+31
+R21
+R22
+R7
+R8
+!s100 CH5cZ`Of4Pz8_hTnGL9hH3
+Erng_64
+Z26 w1780576084
+R2
+R3
+Z27 8C:/altera/90sp2/quartus/Lab4/RNG_64.vhd
+Z28 FC:/altera/90sp2/quartus/Lab4/RNG_64.vhd
+l0
+L4
+V<a^34C8eWIC2E8?OXgznC1
+R6
+31
+R7
+R8
+!s100 7feNR5DL;lYg;gW<I1jHi3
+Astructure
+R2
+R19
+l30
+L13
+VYN>A5hPNJN^Sc[o@B;]H82
+R6
+31
+R9
+R7
+R8
+!s100 :iGNJ]ioJbC41Z>4GeQnN2
+Etb_hw4_top
+Z29 w1780576544
+R17
+R2
+R3
+Z30 8C:/altera/90sp2/quartus/Lab4/tb_HW4_top.vhd
+Z31 FC:/altera/90sp2/quartus/Lab4/tb_HW4_top.vhd
+l0
+L5
+VR4Z>j7a@n5=M6BFRmTbaX0
+!s100 k;KY5T2T5zQE51[Je4UVU3
+R6
+31
+R7
+R8
+Abehavioral
+R20
+R17
+R2
+DEx4 work 10 tb_hw4_top 0 22 R4Z>j7a@n5=M6BFRmTbaX0
+l18
+L8
+VWI1JD;4nm:ZX_HP`c5>GZ3
+!s100 ^FOze4RL^XEnKK819iB?U2
+R6
+31
+R21
+R22
+R7
+R8

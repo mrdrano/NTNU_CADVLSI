@@ -1,0 +1,46 @@
+# Reading C:/altera/10.1sp1/modelsim_ase/tcl/vsim/pref.tcl 
+# do Lab4_verilog1_run_msim_rtl_verilog.do 
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Copying C:\altera\10.1sp1\modelsim_ase\win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied C:\altera\10.1sp1\modelsim_ase\win32aloem/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# 
+# vlog -vlog01compat -work work +incdir+C:/altera/90sp2/quartus/Lab4_verilog1 {C:/altera/90sp2/quartus/Lab4_verilog1/CA.v}
+# Model Technology ModelSim ALTERA vlog 6.6d Compiler 2010.11 Nov  2 2010
+# -- Compiling module CA
+# 
+# Top level modules:
+# 	CA
+# vlog -vlog01compat -work work +incdir+C:/altera/90sp2/quartus/Lab4_verilog1 {C:/altera/90sp2/quartus/Lab4_verilog1/RNG_64.v}
+# Model Technology ModelSim ALTERA vlog 6.6d Compiler 2010.11 Nov  2 2010
+# -- Compiling module RNG_64
+# 
+# Top level modules:
+# 	RNG_64
+# 
+# vlog -vlog01compat -work work +incdir+C:/altera/90sp2/quartus/Lab4_verilog1 {C:/altera/90sp2/quartus/Lab4_verilog1/tb_RNG_64.v}
+# Model Technology ModelSim ALTERA vlog 6.6d Compiler 2010.11 Nov  2 2010
+# -- Compiling module tb_RNG_64
+# 
+# Top level modules:
+# 	tb_RNG_64
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L stratixii_ver -L rtl_work -L work -voptargs="+acc" tb_RNG_64
+# vsim -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L stratixii_ver -L rtl_work -L work -voptargs=\"+acc\" -t 1ps tb_RNG_64 
+# Loading work.tb_RNG_64
+# Loading work.RNG_64
+# Loading work.CA
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 1 us
+ls
+# ambiguous command name "ls": lsearch lset lshift lsort lsublist

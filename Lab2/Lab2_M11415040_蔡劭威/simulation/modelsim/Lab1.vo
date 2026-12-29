@@ -1,0 +1,2417 @@
+// Copyright (C) 1991-2009 Altera Corporation
+// Your use of Altera Corporation's design tools, logic functions 
+// and other software and tools, and its AMPP partner logic 
+// functions, and any output files from any of the foregoing 
+// (including device programming or simulation files), and any 
+// associated documentation or information are expressly subject 
+// to the terms and conditions of the Altera Program License 
+// Subscription Agreement, Altera MegaCore Function License 
+// Agreement, or other applicable license agreement, including, 
+// without limitation, that your use is for the sole purpose of 
+// programming logic devices manufactured by Altera and sold by 
+// Altera or its authorized distributors.  Please refer to the 
+// applicable agreement for further details.
+
+// VENDOR "Altera"
+// PROGRAM "Quartus II"
+// VERSION "Version 9.0 Build 235 06/17/2009 Service Pack 2 SJ Web Edition"
+
+// DATE "05/08/2026 23:45:34"
+
+// 
+// Device: Altera EP2S15F484C3 Package FBGA484
+// 
+
+// 
+// This Verilog file should be used for ModelSim-Altera (Verilog) only
+// 
+
+`timescale 1 ps/ 1 ps
+
+module VHDL_Lab2 (
+	ID,
+	D_in,
+	D,
+	clk,
+	Y);
+input 	[16:0] ID;
+input 	[3:0] D_in;
+input 	[1:0] D;
+input 	clk;
+output 	[3:0] Y;
+
+wire gnd = 1'b0;
+wire vcc = 1'b1;
+
+tri1 devclrn;
+tri1 devpor;
+tri1 devoe;
+// synopsys translate_off
+initial $sdf_annotate("Lab1_v.sdo");
+// synopsys translate_on
+
+wire \clk~combout ;
+wire \clk~clkctrl_outclk ;
+wire \Reg_3[13]~feeder_combout ;
+wire \U1|LessThan0~0_combout ;
+wire \U1|LessThan0~1_combout ;
+wire \U1|Add0~1_sumout ;
+wire \U1|Y[0]~14_combout ;
+wire \Reg_3[15]~feeder_combout ;
+wire \Reg_3[0]~feeder_combout ;
+wire \U1|Equal0~1_combout ;
+wire \Reg_3[6]~feeder_combout ;
+wire \U1|Equal0~0_combout ;
+wire \U1|Y[0]~12_combout ;
+wire \U1|Equal0~2_combout ;
+wire \U1|Y[0]~13_combout ;
+wire \U1|Y[0]~15_combout ;
+wire \U1|Add0~2 ;
+wire \U1|Add0~5_sumout ;
+wire \U1|Y[1]~16_combout ;
+wire \U1|Y[1]~17_combout ;
+wire \U1|Add0~6 ;
+wire \U1|Add0~9_sumout ;
+wire \U1|Y[2]~18_combout ;
+wire \U1|Y[2]~19_combout ;
+wire \U1|Add0~10 ;
+wire \U1|Add0~13_sumout ;
+wire \U1|Y[3]~20_combout ;
+wire \U1|Y[3]~21_combout ;
+wire [1:0] \D~combout ;
+wire [3:0] \D_in~combout ;
+wire [16:0] \ID~combout ;
+wire [3:0] Reg_1;
+wire [3:0] Reg_2;
+wire [16:0] Reg_3;
+
+
+// atom is at LCFF_X35_Y6_N17
+stratixii_lcell_ff \Reg_3[8] (
+	.clk(\clk~clkctrl_outclk ),
+	.datain(gnd),
+	.adatasdata(\ID~combout [8]),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(vcc),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.regout(Reg_3[8]));
+
+// atom is at LCFF_X37_Y11_N1
+stratixii_lcell_ff \Reg_3[13] (
+	.clk(\clk~clkctrl_outclk ),
+	.datain(\Reg_3[13]~feeder_combout ),
+	.adatasdata(gnd),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.regout(Reg_3[13]));
+
+// atom is at LCFF_X35_Y6_N31
+stratixii_lcell_ff \Reg_3[1] (
+	.clk(\clk~clkctrl_outclk ),
+	.datain(gnd),
+	.adatasdata(\ID~combout [1]),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(vcc),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.regout(Reg_3[1]));
+
+// atom is at PIN_N20
+stratixii_io \clk~I (
+	.datain(gnd),
+	.ddiodatain(gnd),
+	.oe(gnd),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.ddioinclk(gnd),
+	.dqsupdateen(vcc),
+	.linkin(gnd),
+	.delayctrlin(6'b000000),
+	.offsetctrlin(6'b000000),
+	.terminationcontrol(14'b00000000000000),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(\clk~combout ),
+	.regout(),
+	.ddioregout(),
+	.dqsbusout(),
+	.linkout(),
+	.padio(clk));
+// synopsys translate_off
+defparam \clk~I .ddio_mode = "none";
+defparam \clk~I .ddioinclk_input = "negated_inclk";
+defparam \clk~I .dqs_delay_buffer_mode = "none";
+defparam \clk~I .dqs_out_mode = "none";
+defparam \clk~I .inclk_input = "normal";
+defparam \clk~I .input_async_reset = "none";
+defparam \clk~I .input_power_up = "low";
+defparam \clk~I .input_register_mode = "none";
+defparam \clk~I .input_sync_reset = "none";
+defparam \clk~I .oe_async_reset = "none";
+defparam \clk~I .oe_power_up = "low";
+defparam \clk~I .oe_register_mode = "none";
+defparam \clk~I .oe_sync_reset = "none";
+defparam \clk~I .operation_mode = "input";
+defparam \clk~I .output_async_reset = "none";
+defparam \clk~I .output_power_up = "low";
+defparam \clk~I .output_register_mode = "none";
+defparam \clk~I .output_sync_reset = "none";
+defparam \clk~I .sim_dqs_delay_increment = 0;
+defparam \clk~I .sim_dqs_intrinsic_delay = 0;
+defparam \clk~I .sim_dqs_offset_increment = 0;
+// synopsys translate_on
+
+// atom is at PIN_P5
+stratixii_io \ID[8]~I (
+	.datain(gnd),
+	.ddiodatain(gnd),
+	.oe(gnd),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.ddioinclk(gnd),
+	.dqsupdateen(vcc),
+	.linkin(gnd),
+	.delayctrlin(6'b000000),
+	.offsetctrlin(6'b000000),
+	.terminationcontrol(14'b00000000000000),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(\ID~combout [8]),
+	.regout(),
+	.ddioregout(),
+	.dqsbusout(),
+	.linkout(),
+	.padio(ID[8]));
+// synopsys translate_off
+defparam \ID[8]~I .ddio_mode = "none";
+defparam \ID[8]~I .ddioinclk_input = "negated_inclk";
+defparam \ID[8]~I .dqs_delay_buffer_mode = "none";
+defparam \ID[8]~I .dqs_out_mode = "none";
+defparam \ID[8]~I .inclk_input = "normal";
+defparam \ID[8]~I .input_async_reset = "none";
+defparam \ID[8]~I .input_power_up = "low";
+defparam \ID[8]~I .input_register_mode = "none";
+defparam \ID[8]~I .input_sync_reset = "none";
+defparam \ID[8]~I .oe_async_reset = "none";
+defparam \ID[8]~I .oe_power_up = "low";
+defparam \ID[8]~I .oe_register_mode = "none";
+defparam \ID[8]~I .oe_sync_reset = "none";
+defparam \ID[8]~I .operation_mode = "input";
+defparam \ID[8]~I .output_async_reset = "none";
+defparam \ID[8]~I .output_power_up = "low";
+defparam \ID[8]~I .output_register_mode = "none";
+defparam \ID[8]~I .output_sync_reset = "none";
+defparam \ID[8]~I .sim_dqs_delay_increment = 0;
+defparam \ID[8]~I .sim_dqs_intrinsic_delay = 0;
+defparam \ID[8]~I .sim_dqs_offset_increment = 0;
+// synopsys translate_on
+
+// atom is at PIN_U18
+stratixii_io \ID[13]~I (
+	.datain(gnd),
+	.ddiodatain(gnd),
+	.oe(gnd),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.ddioinclk(gnd),
+	.dqsupdateen(vcc),
+	.linkin(gnd),
+	.delayctrlin(6'b000000),
+	.offsetctrlin(6'b000000),
+	.terminationcontrol(14'b00000000000000),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(\ID~combout [13]),
+	.regout(),
+	.ddioregout(),
+	.dqsbusout(),
+	.linkout(),
+	.padio(ID[13]));
+// synopsys translate_off
+defparam \ID[13]~I .ddio_mode = "none";
+defparam \ID[13]~I .ddioinclk_input = "negated_inclk";
+defparam \ID[13]~I .dqs_delay_buffer_mode = "none";
+defparam \ID[13]~I .dqs_out_mode = "none";
+defparam \ID[13]~I .inclk_input = "normal";
+defparam \ID[13]~I .input_async_reset = "none";
+defparam \ID[13]~I .input_power_up = "low";
+defparam \ID[13]~I .input_register_mode = "none";
+defparam \ID[13]~I .input_sync_reset = "none";
+defparam \ID[13]~I .oe_async_reset = "none";
+defparam \ID[13]~I .oe_power_up = "low";
+defparam \ID[13]~I .oe_register_mode = "none";
+defparam \ID[13]~I .oe_sync_reset = "none";
+defparam \ID[13]~I .operation_mode = "input";
+defparam \ID[13]~I .output_async_reset = "none";
+defparam \ID[13]~I .output_power_up = "low";
+defparam \ID[13]~I .output_register_mode = "none";
+defparam \ID[13]~I .output_sync_reset = "none";
+defparam \ID[13]~I .sim_dqs_delay_increment = 0;
+defparam \ID[13]~I .sim_dqs_intrinsic_delay = 0;
+defparam \ID[13]~I .sim_dqs_offset_increment = 0;
+// synopsys translate_on
+
+// atom is at PIN_R7
+stratixii_io \ID[1]~I (
+	.datain(gnd),
+	.ddiodatain(gnd),
+	.oe(gnd),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.ddioinclk(gnd),
+	.dqsupdateen(vcc),
+	.linkin(gnd),
+	.delayctrlin(6'b000000),
+	.offsetctrlin(6'b000000),
+	.terminationcontrol(14'b00000000000000),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(\ID~combout [1]),
+	.regout(),
+	.ddioregout(),
+	.dqsbusout(),
+	.linkout(),
+	.padio(ID[1]));
+// synopsys translate_off
+defparam \ID[1]~I .ddio_mode = "none";
+defparam \ID[1]~I .ddioinclk_input = "negated_inclk";
+defparam \ID[1]~I .dqs_delay_buffer_mode = "none";
+defparam \ID[1]~I .dqs_out_mode = "none";
+defparam \ID[1]~I .inclk_input = "normal";
+defparam \ID[1]~I .input_async_reset = "none";
+defparam \ID[1]~I .input_power_up = "low";
+defparam \ID[1]~I .input_register_mode = "none";
+defparam \ID[1]~I .input_sync_reset = "none";
+defparam \ID[1]~I .oe_async_reset = "none";
+defparam \ID[1]~I .oe_power_up = "low";
+defparam \ID[1]~I .oe_register_mode = "none";
+defparam \ID[1]~I .oe_sync_reset = "none";
+defparam \ID[1]~I .operation_mode = "input";
+defparam \ID[1]~I .output_async_reset = "none";
+defparam \ID[1]~I .output_power_up = "low";
+defparam \ID[1]~I .output_register_mode = "none";
+defparam \ID[1]~I .output_sync_reset = "none";
+defparam \ID[1]~I .sim_dqs_delay_increment = 0;
+defparam \ID[1]~I .sim_dqs_intrinsic_delay = 0;
+defparam \ID[1]~I .sim_dqs_offset_increment = 0;
+// synopsys translate_on
+
+// atom is at CLKCTRL_G3
+stratixii_clkctrl \clk~clkctrl (
+	.ena(vcc),
+	.inclk({gnd,gnd,gnd,\clk~combout }),
+	.clkselect(2'b00),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.outclk(\clk~clkctrl_outclk ));
+// synopsys translate_off
+defparam \clk~clkctrl .clock_type = "global clock";
+// synopsys translate_on
+
+// atom is at LCCOMB_X37_Y11_N0
+stratixii_lcell_comb \Reg_3[13]~feeder (
+// Equation(s):
+// \Reg_3[13]~feeder_combout  = \ID~combout [13]
+
+	.dataa(vcc),
+	.datab(vcc),
+	.datac(vcc),
+	.datad(vcc),
+	.datae(vcc),
+	.dataf(!\ID~combout [13]),
+	.datag(vcc),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\Reg_3[13]~feeder_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \Reg_3[13]~feeder .extended_lut = "off";
+defparam \Reg_3[13]~feeder .lut_mask = 64'h00000000FFFFFFFF;
+defparam \Reg_3[13]~feeder .shared_arith = "off";
+// synopsys translate_on
+
+// atom is at PIN_U8
+stratixii_io \D_in[0]~I (
+	.datain(gnd),
+	.ddiodatain(gnd),
+	.oe(gnd),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.ddioinclk(gnd),
+	.dqsupdateen(vcc),
+	.linkin(gnd),
+	.delayctrlin(6'b000000),
+	.offsetctrlin(6'b000000),
+	.terminationcontrol(14'b00000000000000),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(\D_in~combout [0]),
+	.regout(),
+	.ddioregout(),
+	.dqsbusout(),
+	.linkout(),
+	.padio(D_in[0]));
+// synopsys translate_off
+defparam \D_in[0]~I .ddio_mode = "none";
+defparam \D_in[0]~I .ddioinclk_input = "negated_inclk";
+defparam \D_in[0]~I .dqs_delay_buffer_mode = "none";
+defparam \D_in[0]~I .dqs_out_mode = "none";
+defparam \D_in[0]~I .inclk_input = "normal";
+defparam \D_in[0]~I .input_async_reset = "none";
+defparam \D_in[0]~I .input_power_up = "low";
+defparam \D_in[0]~I .input_register_mode = "none";
+defparam \D_in[0]~I .input_sync_reset = "none";
+defparam \D_in[0]~I .oe_async_reset = "none";
+defparam \D_in[0]~I .oe_power_up = "low";
+defparam \D_in[0]~I .oe_register_mode = "none";
+defparam \D_in[0]~I .oe_sync_reset = "none";
+defparam \D_in[0]~I .operation_mode = "input";
+defparam \D_in[0]~I .output_async_reset = "none";
+defparam \D_in[0]~I .output_power_up = "low";
+defparam \D_in[0]~I .output_register_mode = "none";
+defparam \D_in[0]~I .output_sync_reset = "none";
+defparam \D_in[0]~I .sim_dqs_delay_increment = 0;
+defparam \D_in[0]~I .sim_dqs_intrinsic_delay = 0;
+defparam \D_in[0]~I .sim_dqs_offset_increment = 0;
+// synopsys translate_on
+
+// atom is at LCFF_X35_Y7_N25
+stratixii_lcell_ff \Reg_1[0] (
+	.clk(\clk~clkctrl_outclk ),
+	.datain(gnd),
+	.adatasdata(\D_in~combout [0]),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(vcc),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.regout(Reg_1[0]));
+
+// atom is at LCFF_X35_Y7_N31
+stratixii_lcell_ff \Reg_2[0] (
+	.clk(\clk~clkctrl_outclk ),
+	.datain(gnd),
+	.adatasdata(Reg_1[0]),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(vcc),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.regout(Reg_2[0]));
+
+// atom is at PIN_D8
+stratixii_io \D_in[3]~I (
+	.datain(gnd),
+	.ddiodatain(gnd),
+	.oe(gnd),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.ddioinclk(gnd),
+	.dqsupdateen(vcc),
+	.linkin(gnd),
+	.delayctrlin(6'b000000),
+	.offsetctrlin(6'b000000),
+	.terminationcontrol(14'b00000000000000),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(\D_in~combout [3]),
+	.regout(),
+	.ddioregout(),
+	.dqsbusout(),
+	.linkout(),
+	.padio(D_in[3]));
+// synopsys translate_off
+defparam \D_in[3]~I .ddio_mode = "none";
+defparam \D_in[3]~I .ddioinclk_input = "negated_inclk";
+defparam \D_in[3]~I .dqs_delay_buffer_mode = "none";
+defparam \D_in[3]~I .dqs_out_mode = "none";
+defparam \D_in[3]~I .inclk_input = "normal";
+defparam \D_in[3]~I .input_async_reset = "none";
+defparam \D_in[3]~I .input_power_up = "low";
+defparam \D_in[3]~I .input_register_mode = "none";
+defparam \D_in[3]~I .input_sync_reset = "none";
+defparam \D_in[3]~I .oe_async_reset = "none";
+defparam \D_in[3]~I .oe_power_up = "low";
+defparam \D_in[3]~I .oe_register_mode = "none";
+defparam \D_in[3]~I .oe_sync_reset = "none";
+defparam \D_in[3]~I .operation_mode = "input";
+defparam \D_in[3]~I .output_async_reset = "none";
+defparam \D_in[3]~I .output_power_up = "low";
+defparam \D_in[3]~I .output_register_mode = "none";
+defparam \D_in[3]~I .output_sync_reset = "none";
+defparam \D_in[3]~I .sim_dqs_delay_increment = 0;
+defparam \D_in[3]~I .sim_dqs_intrinsic_delay = 0;
+defparam \D_in[3]~I .sim_dqs_offset_increment = 0;
+// synopsys translate_on
+
+// atom is at LCFF_X35_Y7_N17
+stratixii_lcell_ff \Reg_1[3] (
+	.clk(\clk~clkctrl_outclk ),
+	.datain(gnd),
+	.adatasdata(\D_in~combout [3]),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(vcc),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.regout(Reg_1[3]));
+
+// atom is at LCFF_X35_Y7_N7
+stratixii_lcell_ff \Reg_2[3] (
+	.clk(\clk~clkctrl_outclk ),
+	.datain(gnd),
+	.adatasdata(Reg_1[3]),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(vcc),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.regout(Reg_2[3]));
+
+// atom is at PIN_E8
+stratixii_io \D_in[2]~I (
+	.datain(gnd),
+	.ddiodatain(gnd),
+	.oe(gnd),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.ddioinclk(gnd),
+	.dqsupdateen(vcc),
+	.linkin(gnd),
+	.delayctrlin(6'b000000),
+	.offsetctrlin(6'b000000),
+	.terminationcontrol(14'b00000000000000),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(\D_in~combout [2]),
+	.regout(),
+	.ddioregout(),
+	.dqsbusout(),
+	.linkout(),
+	.padio(D_in[2]));
+// synopsys translate_off
+defparam \D_in[2]~I .ddio_mode = "none";
+defparam \D_in[2]~I .ddioinclk_input = "negated_inclk";
+defparam \D_in[2]~I .dqs_delay_buffer_mode = "none";
+defparam \D_in[2]~I .dqs_out_mode = "none";
+defparam \D_in[2]~I .inclk_input = "normal";
+defparam \D_in[2]~I .input_async_reset = "none";
+defparam \D_in[2]~I .input_power_up = "low";
+defparam \D_in[2]~I .input_register_mode = "none";
+defparam \D_in[2]~I .input_sync_reset = "none";
+defparam \D_in[2]~I .oe_async_reset = "none";
+defparam \D_in[2]~I .oe_power_up = "low";
+defparam \D_in[2]~I .oe_register_mode = "none";
+defparam \D_in[2]~I .oe_sync_reset = "none";
+defparam \D_in[2]~I .operation_mode = "input";
+defparam \D_in[2]~I .output_async_reset = "none";
+defparam \D_in[2]~I .output_power_up = "low";
+defparam \D_in[2]~I .output_register_mode = "none";
+defparam \D_in[2]~I .output_sync_reset = "none";
+defparam \D_in[2]~I .sim_dqs_delay_increment = 0;
+defparam \D_in[2]~I .sim_dqs_intrinsic_delay = 0;
+defparam \D_in[2]~I .sim_dqs_offset_increment = 0;
+// synopsys translate_on
+
+// atom is at LCFF_X35_Y7_N23
+stratixii_lcell_ff \Reg_1[2] (
+	.clk(\clk~clkctrl_outclk ),
+	.datain(gnd),
+	.adatasdata(\D_in~combout [2]),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(vcc),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.regout(Reg_1[2]));
+
+// atom is at LCFF_X35_Y7_N5
+stratixii_lcell_ff \Reg_2[2] (
+	.clk(\clk~clkctrl_outclk ),
+	.datain(gnd),
+	.adatasdata(Reg_1[2]),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(vcc),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.regout(Reg_2[2]));
+
+// atom is at PIN_E9
+stratixii_io \D_in[1]~I (
+	.datain(gnd),
+	.ddiodatain(gnd),
+	.oe(gnd),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.ddioinclk(gnd),
+	.dqsupdateen(vcc),
+	.linkin(gnd),
+	.delayctrlin(6'b000000),
+	.offsetctrlin(6'b000000),
+	.terminationcontrol(14'b00000000000000),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(\D_in~combout [1]),
+	.regout(),
+	.ddioregout(),
+	.dqsbusout(),
+	.linkout(),
+	.padio(D_in[1]));
+// synopsys translate_off
+defparam \D_in[1]~I .ddio_mode = "none";
+defparam \D_in[1]~I .ddioinclk_input = "negated_inclk";
+defparam \D_in[1]~I .dqs_delay_buffer_mode = "none";
+defparam \D_in[1]~I .dqs_out_mode = "none";
+defparam \D_in[1]~I .inclk_input = "normal";
+defparam \D_in[1]~I .input_async_reset = "none";
+defparam \D_in[1]~I .input_power_up = "low";
+defparam \D_in[1]~I .input_register_mode = "none";
+defparam \D_in[1]~I .input_sync_reset = "none";
+defparam \D_in[1]~I .oe_async_reset = "none";
+defparam \D_in[1]~I .oe_power_up = "low";
+defparam \D_in[1]~I .oe_register_mode = "none";
+defparam \D_in[1]~I .oe_sync_reset = "none";
+defparam \D_in[1]~I .operation_mode = "input";
+defparam \D_in[1]~I .output_async_reset = "none";
+defparam \D_in[1]~I .output_power_up = "low";
+defparam \D_in[1]~I .output_register_mode = "none";
+defparam \D_in[1]~I .output_sync_reset = "none";
+defparam \D_in[1]~I .sim_dqs_delay_increment = 0;
+defparam \D_in[1]~I .sim_dqs_intrinsic_delay = 0;
+defparam \D_in[1]~I .sim_dqs_offset_increment = 0;
+// synopsys translate_on
+
+// atom is at LCFF_X35_Y7_N29
+stratixii_lcell_ff \Reg_1[1] (
+	.clk(\clk~clkctrl_outclk ),
+	.datain(gnd),
+	.adatasdata(\D_in~combout [1]),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(vcc),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.regout(Reg_1[1]));
+
+// atom is at LCFF_X35_Y7_N3
+stratixii_lcell_ff \Reg_2[1] (
+	.clk(\clk~clkctrl_outclk ),
+	.datain(gnd),
+	.adatasdata(Reg_1[1]),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(vcc),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.regout(Reg_2[1]));
+
+// atom is at LCCOMB_X35_Y7_N28
+stratixii_lcell_comb \U1|LessThan0~0 (
+// Equation(s):
+// \U1|LessThan0~0_combout  = Reg_2[1] & ( Reg_1[0] & !Reg_2[0] & Reg_1[1] ) # !Reg_2[1] & ( Reg_1[0] & !Reg_2[0] # Reg_1[1] )
+
+	.dataa(vcc),
+	.datab(!Reg_1[0]),
+	.datac(!Reg_2[0]),
+	.datad(!Reg_1[1]),
+	.datae(vcc),
+	.dataf(!Reg_2[1]),
+	.datag(vcc),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\U1|LessThan0~0_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \U1|LessThan0~0 .extended_lut = "off";
+defparam \U1|LessThan0~0 .lut_mask = 64'h30FF30FF00300030;
+defparam \U1|LessThan0~0 .shared_arith = "off";
+// synopsys translate_on
+
+// atom is at LCCOMB_X35_Y7_N22
+stratixii_lcell_comb \U1|LessThan0~1 (
+// Equation(s):
+// \U1|LessThan0~1_combout  = \U1|LessThan0~0_combout  & ( !Reg_1[3] & !Reg_2[3] & (!Reg_2[2] # Reg_1[2]) # Reg_1[3] & (!Reg_2[3] # !Reg_2[2] # Reg_1[2]) ) # !\U1|LessThan0~0_combout  & ( !Reg_1[3] & !Reg_2[3] & !Reg_2[2] & Reg_1[2] # Reg_1[3] & (!Reg_2[3] # 
+// !Reg_2[2] & Reg_1[2]) )
+
+	.dataa(!Reg_1[3]),
+	.datab(!Reg_2[3]),
+	.datac(!Reg_2[2]),
+	.datad(!Reg_1[2]),
+	.datae(vcc),
+	.dataf(!\U1|LessThan0~0_combout ),
+	.datag(vcc),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\U1|LessThan0~1_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \U1|LessThan0~1 .extended_lut = "off";
+defparam \U1|LessThan0~1 .lut_mask = 64'h44D444D4D4DDD4DD;
+defparam \U1|LessThan0~1 .shared_arith = "off";
+// synopsys translate_on
+
+// atom is at LCCOMB_X35_Y7_N0
+stratixii_lcell_comb \U1|Add0~1 (
+// Equation(s):
+// \U1|Add0~1_sumout  = SUM(( Reg_1[0] ) + ( Reg_2[0] ) + ( !VCC ))
+// \U1|Add0~2  = CARRY(( Reg_1[0] ) + ( Reg_2[0] ) + ( !VCC ))
+
+	.dataa(vcc),
+	.datab(!Reg_1[0]),
+	.datac(vcc),
+	.datad(vcc),
+	.datae(vcc),
+	.dataf(!Reg_2[0]),
+	.datag(vcc),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(),
+	.sumout(\U1|Add0~1_sumout ),
+	.cout(\U1|Add0~2 ),
+	.shareout());
+// synopsys translate_off
+defparam \U1|Add0~1 .extended_lut = "off";
+defparam \U1|Add0~1 .lut_mask = 64'h0000FF0000003333;
+defparam \U1|Add0~1 .shared_arith = "off";
+// synopsys translate_on
+
+// atom is at LCCOMB_X35_Y7_N30
+stratixii_lcell_comb \U1|Y[0]~14 (
+// Equation(s):
+// \U1|Y[0]~14_combout  = \U1|Add0~1_sumout  & ( !\U1|LessThan0~1_combout  & Reg_1[0] # \U1|LessThan0~1_combout  & (Reg_2[0]) # \D~combout [1] ) # !\U1|Add0~1_sumout  & ( !\D~combout [1] & (!\U1|LessThan0~1_combout  & Reg_1[0] # \U1|LessThan0~1_combout  & 
+// (Reg_2[0])) )
+
+	.dataa(!\D~combout [1]),
+	.datab(!Reg_1[0]),
+	.datac(!\U1|LessThan0~1_combout ),
+	.datad(!Reg_2[0]),
+	.datae(vcc),
+	.dataf(!\U1|Add0~1_sumout ),
+	.datag(vcc),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\U1|Y[0]~14_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \U1|Y[0]~14 .extended_lut = "off";
+defparam \U1|Y[0]~14 .lut_mask = 64'h202A202A757F757F;
+defparam \U1|Y[0]~14 .shared_arith = "off";
+// synopsys translate_on
+
+// atom is at PIN_F8
+stratixii_io \ID[7]~I (
+	.datain(gnd),
+	.ddiodatain(gnd),
+	.oe(gnd),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.ddioinclk(gnd),
+	.dqsupdateen(vcc),
+	.linkin(gnd),
+	.delayctrlin(6'b000000),
+	.offsetctrlin(6'b000000),
+	.terminationcontrol(14'b00000000000000),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(\ID~combout [7]),
+	.regout(),
+	.ddioregout(),
+	.dqsbusout(),
+	.linkout(),
+	.padio(ID[7]));
+// synopsys translate_off
+defparam \ID[7]~I .ddio_mode = "none";
+defparam \ID[7]~I .ddioinclk_input = "negated_inclk";
+defparam \ID[7]~I .dqs_delay_buffer_mode = "none";
+defparam \ID[7]~I .dqs_out_mode = "none";
+defparam \ID[7]~I .inclk_input = "normal";
+defparam \ID[7]~I .input_async_reset = "none";
+defparam \ID[7]~I .input_power_up = "low";
+defparam \ID[7]~I .input_register_mode = "none";
+defparam \ID[7]~I .input_sync_reset = "none";
+defparam \ID[7]~I .oe_async_reset = "none";
+defparam \ID[7]~I .oe_power_up = "low";
+defparam \ID[7]~I .oe_register_mode = "none";
+defparam \ID[7]~I .oe_sync_reset = "none";
+defparam \ID[7]~I .operation_mode = "input";
+defparam \ID[7]~I .output_async_reset = "none";
+defparam \ID[7]~I .output_power_up = "low";
+defparam \ID[7]~I .output_register_mode = "none";
+defparam \ID[7]~I .output_sync_reset = "none";
+defparam \ID[7]~I .sim_dqs_delay_increment = 0;
+defparam \ID[7]~I .sim_dqs_intrinsic_delay = 0;
+defparam \ID[7]~I .sim_dqs_offset_increment = 0;
+// synopsys translate_on
+
+// atom is at LCFF_X35_Y6_N15
+stratixii_lcell_ff \Reg_3[7] (
+	.clk(\clk~clkctrl_outclk ),
+	.datain(gnd),
+	.adatasdata(\ID~combout [7]),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(vcc),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.regout(Reg_3[7]));
+
+// atom is at PIN_T8
+stratixii_io \ID[15]~I (
+	.datain(gnd),
+	.ddiodatain(gnd),
+	.oe(gnd),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.ddioinclk(gnd),
+	.dqsupdateen(vcc),
+	.linkin(gnd),
+	.delayctrlin(6'b000000),
+	.offsetctrlin(6'b000000),
+	.terminationcontrol(14'b00000000000000),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(\ID~combout [15]),
+	.regout(),
+	.ddioregout(),
+	.dqsbusout(),
+	.linkout(),
+	.padio(ID[15]));
+// synopsys translate_off
+defparam \ID[15]~I .ddio_mode = "none";
+defparam \ID[15]~I .ddioinclk_input = "negated_inclk";
+defparam \ID[15]~I .dqs_delay_buffer_mode = "none";
+defparam \ID[15]~I .dqs_out_mode = "none";
+defparam \ID[15]~I .inclk_input = "normal";
+defparam \ID[15]~I .input_async_reset = "none";
+defparam \ID[15]~I .input_power_up = "low";
+defparam \ID[15]~I .input_register_mode = "none";
+defparam \ID[15]~I .input_sync_reset = "none";
+defparam \ID[15]~I .oe_async_reset = "none";
+defparam \ID[15]~I .oe_power_up = "low";
+defparam \ID[15]~I .oe_register_mode = "none";
+defparam \ID[15]~I .oe_sync_reset = "none";
+defparam \ID[15]~I .operation_mode = "input";
+defparam \ID[15]~I .output_async_reset = "none";
+defparam \ID[15]~I .output_power_up = "low";
+defparam \ID[15]~I .output_register_mode = "none";
+defparam \ID[15]~I .output_sync_reset = "none";
+defparam \ID[15]~I .sim_dqs_delay_increment = 0;
+defparam \ID[15]~I .sim_dqs_intrinsic_delay = 0;
+defparam \ID[15]~I .sim_dqs_offset_increment = 0;
+// synopsys translate_on
+
+// atom is at LCCOMB_X35_Y6_N12
+stratixii_lcell_comb \Reg_3[15]~feeder (
+// Equation(s):
+// \Reg_3[15]~feeder_combout  = \ID~combout [15]
+
+	.dataa(vcc),
+	.datab(vcc),
+	.datac(vcc),
+	.datad(vcc),
+	.datae(vcc),
+	.dataf(!\ID~combout [15]),
+	.datag(vcc),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\Reg_3[15]~feeder_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \Reg_3[15]~feeder .extended_lut = "off";
+defparam \Reg_3[15]~feeder .lut_mask = 64'h00000000FFFFFFFF;
+defparam \Reg_3[15]~feeder .shared_arith = "off";
+// synopsys translate_on
+
+// atom is at LCFF_X35_Y6_N13
+stratixii_lcell_ff \Reg_3[15] (
+	.clk(\clk~clkctrl_outclk ),
+	.datain(\Reg_3[15]~feeder_combout ),
+	.adatasdata(gnd),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.regout(Reg_3[15]));
+
+// atom is at PIN_P21
+stratixii_io \ID[2]~I (
+	.datain(gnd),
+	.ddiodatain(gnd),
+	.oe(gnd),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.ddioinclk(gnd),
+	.dqsupdateen(vcc),
+	.linkin(gnd),
+	.delayctrlin(6'b000000),
+	.offsetctrlin(6'b000000),
+	.terminationcontrol(14'b00000000000000),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(\ID~combout [2]),
+	.regout(),
+	.ddioregout(),
+	.dqsbusout(),
+	.linkout(),
+	.padio(ID[2]));
+// synopsys translate_off
+defparam \ID[2]~I .ddio_mode = "none";
+defparam \ID[2]~I .ddioinclk_input = "negated_inclk";
+defparam \ID[2]~I .dqs_delay_buffer_mode = "none";
+defparam \ID[2]~I .dqs_out_mode = "none";
+defparam \ID[2]~I .inclk_input = "normal";
+defparam \ID[2]~I .input_async_reset = "none";
+defparam \ID[2]~I .input_power_up = "low";
+defparam \ID[2]~I .input_register_mode = "none";
+defparam \ID[2]~I .input_sync_reset = "none";
+defparam \ID[2]~I .oe_async_reset = "none";
+defparam \ID[2]~I .oe_power_up = "low";
+defparam \ID[2]~I .oe_register_mode = "none";
+defparam \ID[2]~I .oe_sync_reset = "none";
+defparam \ID[2]~I .operation_mode = "input";
+defparam \ID[2]~I .output_async_reset = "none";
+defparam \ID[2]~I .output_power_up = "low";
+defparam \ID[2]~I .output_register_mode = "none";
+defparam \ID[2]~I .output_sync_reset = "none";
+defparam \ID[2]~I .sim_dqs_delay_increment = 0;
+defparam \ID[2]~I .sim_dqs_intrinsic_delay = 0;
+defparam \ID[2]~I .sim_dqs_offset_increment = 0;
+// synopsys translate_on
+
+// atom is at LCFF_X35_Y9_N1
+stratixii_lcell_ff \Reg_3[2] (
+	.clk(\clk~clkctrl_outclk ),
+	.datain(gnd),
+	.adatasdata(\ID~combout [2]),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(vcc),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.regout(Reg_3[2]));
+
+// atom is at PIN_N2
+stratixii_io \ID[12]~I (
+	.datain(gnd),
+	.ddiodatain(gnd),
+	.oe(gnd),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.ddioinclk(gnd),
+	.dqsupdateen(vcc),
+	.linkin(gnd),
+	.delayctrlin(6'b000000),
+	.offsetctrlin(6'b000000),
+	.terminationcontrol(14'b00000000000000),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(\ID~combout [12]),
+	.regout(),
+	.ddioregout(),
+	.dqsbusout(),
+	.linkout(),
+	.padio(ID[12]));
+// synopsys translate_off
+defparam \ID[12]~I .ddio_mode = "none";
+defparam \ID[12]~I .ddioinclk_input = "negated_inclk";
+defparam \ID[12]~I .dqs_delay_buffer_mode = "none";
+defparam \ID[12]~I .dqs_out_mode = "none";
+defparam \ID[12]~I .inclk_input = "normal";
+defparam \ID[12]~I .input_async_reset = "none";
+defparam \ID[12]~I .input_power_up = "low";
+defparam \ID[12]~I .input_register_mode = "none";
+defparam \ID[12]~I .input_sync_reset = "none";
+defparam \ID[12]~I .oe_async_reset = "none";
+defparam \ID[12]~I .oe_power_up = "low";
+defparam \ID[12]~I .oe_register_mode = "none";
+defparam \ID[12]~I .oe_sync_reset = "none";
+defparam \ID[12]~I .operation_mode = "input";
+defparam \ID[12]~I .output_async_reset = "none";
+defparam \ID[12]~I .output_power_up = "low";
+defparam \ID[12]~I .output_register_mode = "none";
+defparam \ID[12]~I .output_sync_reset = "none";
+defparam \ID[12]~I .sim_dqs_delay_increment = 0;
+defparam \ID[12]~I .sim_dqs_intrinsic_delay = 0;
+defparam \ID[12]~I .sim_dqs_offset_increment = 0;
+// synopsys translate_on
+
+// atom is at LCFF_X35_Y6_N1
+stratixii_lcell_ff \Reg_3[12] (
+	.clk(\clk~clkctrl_outclk ),
+	.datain(gnd),
+	.adatasdata(\ID~combout [12]),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(vcc),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.regout(Reg_3[12]));
+
+// atom is at PIN_T1
+stratixii_io \ID[0]~I (
+	.datain(gnd),
+	.ddiodatain(gnd),
+	.oe(gnd),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.ddioinclk(gnd),
+	.dqsupdateen(vcc),
+	.linkin(gnd),
+	.delayctrlin(6'b000000),
+	.offsetctrlin(6'b000000),
+	.terminationcontrol(14'b00000000000000),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(\ID~combout [0]),
+	.regout(),
+	.ddioregout(),
+	.dqsbusout(),
+	.linkout(),
+	.padio(ID[0]));
+// synopsys translate_off
+defparam \ID[0]~I .ddio_mode = "none";
+defparam \ID[0]~I .ddioinclk_input = "negated_inclk";
+defparam \ID[0]~I .dqs_delay_buffer_mode = "none";
+defparam \ID[0]~I .dqs_out_mode = "none";
+defparam \ID[0]~I .inclk_input = "normal";
+defparam \ID[0]~I .input_async_reset = "none";
+defparam \ID[0]~I .input_power_up = "low";
+defparam \ID[0]~I .input_register_mode = "none";
+defparam \ID[0]~I .input_sync_reset = "none";
+defparam \ID[0]~I .oe_async_reset = "none";
+defparam \ID[0]~I .oe_power_up = "low";
+defparam \ID[0]~I .oe_register_mode = "none";
+defparam \ID[0]~I .oe_sync_reset = "none";
+defparam \ID[0]~I .operation_mode = "input";
+defparam \ID[0]~I .output_async_reset = "none";
+defparam \ID[0]~I .output_power_up = "low";
+defparam \ID[0]~I .output_register_mode = "none";
+defparam \ID[0]~I .output_sync_reset = "none";
+defparam \ID[0]~I .sim_dqs_delay_increment = 0;
+defparam \ID[0]~I .sim_dqs_intrinsic_delay = 0;
+defparam \ID[0]~I .sim_dqs_offset_increment = 0;
+// synopsys translate_on
+
+// atom is at LCCOMB_X38_Y7_N0
+stratixii_lcell_comb \Reg_3[0]~feeder (
+// Equation(s):
+// \Reg_3[0]~feeder_combout  = \ID~combout [0]
+
+	.dataa(vcc),
+	.datab(vcc),
+	.datac(vcc),
+	.datad(vcc),
+	.datae(vcc),
+	.dataf(!\ID~combout [0]),
+	.datag(vcc),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\Reg_3[0]~feeder_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \Reg_3[0]~feeder .extended_lut = "off";
+defparam \Reg_3[0]~feeder .lut_mask = 64'h00000000FFFFFFFF;
+defparam \Reg_3[0]~feeder .shared_arith = "off";
+// synopsys translate_on
+
+// atom is at LCFF_X38_Y7_N1
+stratixii_lcell_ff \Reg_3[0] (
+	.clk(\clk~clkctrl_outclk ),
+	.datain(\Reg_3[0]~feeder_combout ),
+	.adatasdata(gnd),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.regout(Reg_3[0]));
+
+// atom is at LCCOMB_X35_Y6_N0
+stratixii_lcell_comb \U1|Equal0~1 (
+// Equation(s):
+// \U1|Equal0~1_combout  = Reg_3[12] & !Reg_3[0] & ( Reg_3[13] & Reg_3[7] & !Reg_3[15] & !Reg_3[2] )
+
+	.dataa(!Reg_3[13]),
+	.datab(!Reg_3[7]),
+	.datac(!Reg_3[15]),
+	.datad(!Reg_3[2]),
+	.datae(!Reg_3[12]),
+	.dataf(!Reg_3[0]),
+	.datag(vcc),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\U1|Equal0~1_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \U1|Equal0~1 .extended_lut = "off";
+defparam \U1|Equal0~1 .lut_mask = 64'h0000100000000000;
+defparam \U1|Equal0~1 .shared_arith = "off";
+// synopsys translate_on
+
+// atom is at PIN_R5
+stratixii_io \ID[10]~I (
+	.datain(gnd),
+	.ddiodatain(gnd),
+	.oe(gnd),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.ddioinclk(gnd),
+	.dqsupdateen(vcc),
+	.linkin(gnd),
+	.delayctrlin(6'b000000),
+	.offsetctrlin(6'b000000),
+	.terminationcontrol(14'b00000000000000),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(\ID~combout [10]),
+	.regout(),
+	.ddioregout(),
+	.dqsbusout(),
+	.linkout(),
+	.padio(ID[10]));
+// synopsys translate_off
+defparam \ID[10]~I .ddio_mode = "none";
+defparam \ID[10]~I .ddioinclk_input = "negated_inclk";
+defparam \ID[10]~I .dqs_delay_buffer_mode = "none";
+defparam \ID[10]~I .dqs_out_mode = "none";
+defparam \ID[10]~I .inclk_input = "normal";
+defparam \ID[10]~I .input_async_reset = "none";
+defparam \ID[10]~I .input_power_up = "low";
+defparam \ID[10]~I .input_register_mode = "none";
+defparam \ID[10]~I .input_sync_reset = "none";
+defparam \ID[10]~I .oe_async_reset = "none";
+defparam \ID[10]~I .oe_power_up = "low";
+defparam \ID[10]~I .oe_register_mode = "none";
+defparam \ID[10]~I .oe_sync_reset = "none";
+defparam \ID[10]~I .operation_mode = "input";
+defparam \ID[10]~I .output_async_reset = "none";
+defparam \ID[10]~I .output_power_up = "low";
+defparam \ID[10]~I .output_register_mode = "none";
+defparam \ID[10]~I .output_sync_reset = "none";
+defparam \ID[10]~I .sim_dqs_delay_increment = 0;
+defparam \ID[10]~I .sim_dqs_intrinsic_delay = 0;
+defparam \ID[10]~I .sim_dqs_offset_increment = 0;
+// synopsys translate_on
+
+// atom is at LCFF_X35_Y6_N23
+stratixii_lcell_ff \Reg_3[10] (
+	.clk(\clk~clkctrl_outclk ),
+	.datain(gnd),
+	.adatasdata(\ID~combout [10]),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(vcc),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.regout(Reg_3[10]));
+
+// atom is at PIN_U6
+stratixii_io \ID[6]~I (
+	.datain(gnd),
+	.ddiodatain(gnd),
+	.oe(gnd),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.ddioinclk(gnd),
+	.dqsupdateen(vcc),
+	.linkin(gnd),
+	.delayctrlin(6'b000000),
+	.offsetctrlin(6'b000000),
+	.terminationcontrol(14'b00000000000000),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(\ID~combout [6]),
+	.regout(),
+	.ddioregout(),
+	.dqsbusout(),
+	.linkout(),
+	.padio(ID[6]));
+// synopsys translate_off
+defparam \ID[6]~I .ddio_mode = "none";
+defparam \ID[6]~I .ddioinclk_input = "negated_inclk";
+defparam \ID[6]~I .dqs_delay_buffer_mode = "none";
+defparam \ID[6]~I .dqs_out_mode = "none";
+defparam \ID[6]~I .inclk_input = "normal";
+defparam \ID[6]~I .input_async_reset = "none";
+defparam \ID[6]~I .input_power_up = "low";
+defparam \ID[6]~I .input_register_mode = "none";
+defparam \ID[6]~I .input_sync_reset = "none";
+defparam \ID[6]~I .oe_async_reset = "none";
+defparam \ID[6]~I .oe_power_up = "low";
+defparam \ID[6]~I .oe_register_mode = "none";
+defparam \ID[6]~I .oe_sync_reset = "none";
+defparam \ID[6]~I .operation_mode = "input";
+defparam \ID[6]~I .output_async_reset = "none";
+defparam \ID[6]~I .output_power_up = "low";
+defparam \ID[6]~I .output_register_mode = "none";
+defparam \ID[6]~I .output_sync_reset = "none";
+defparam \ID[6]~I .sim_dqs_delay_increment = 0;
+defparam \ID[6]~I .sim_dqs_intrinsic_delay = 0;
+defparam \ID[6]~I .sim_dqs_offset_increment = 0;
+// synopsys translate_on
+
+// atom is at LCCOMB_X35_Y6_N10
+stratixii_lcell_comb \Reg_3[6]~feeder (
+// Equation(s):
+// \Reg_3[6]~feeder_combout  = \ID~combout [6]
+
+	.dataa(vcc),
+	.datab(vcc),
+	.datac(vcc),
+	.datad(vcc),
+	.datae(vcc),
+	.dataf(!\ID~combout [6]),
+	.datag(vcc),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\Reg_3[6]~feeder_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \Reg_3[6]~feeder .extended_lut = "off";
+defparam \Reg_3[6]~feeder .lut_mask = 64'h00000000FFFFFFFF;
+defparam \Reg_3[6]~feeder .shared_arith = "off";
+// synopsys translate_on
+
+// atom is at LCFF_X35_Y6_N11
+stratixii_lcell_ff \Reg_3[6] (
+	.clk(\clk~clkctrl_outclk ),
+	.datain(\Reg_3[6]~feeder_combout ),
+	.adatasdata(gnd),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.regout(Reg_3[6]));
+
+// atom is at PIN_P2
+stratixii_io \ID[14]~I (
+	.datain(gnd),
+	.ddiodatain(gnd),
+	.oe(gnd),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.ddioinclk(gnd),
+	.dqsupdateen(vcc),
+	.linkin(gnd),
+	.delayctrlin(6'b000000),
+	.offsetctrlin(6'b000000),
+	.terminationcontrol(14'b00000000000000),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(\ID~combout [14]),
+	.regout(),
+	.ddioregout(),
+	.dqsbusout(),
+	.linkout(),
+	.padio(ID[14]));
+// synopsys translate_off
+defparam \ID[14]~I .ddio_mode = "none";
+defparam \ID[14]~I .ddioinclk_input = "negated_inclk";
+defparam \ID[14]~I .dqs_delay_buffer_mode = "none";
+defparam \ID[14]~I .dqs_out_mode = "none";
+defparam \ID[14]~I .inclk_input = "normal";
+defparam \ID[14]~I .input_async_reset = "none";
+defparam \ID[14]~I .input_power_up = "low";
+defparam \ID[14]~I .input_register_mode = "none";
+defparam \ID[14]~I .input_sync_reset = "none";
+defparam \ID[14]~I .oe_async_reset = "none";
+defparam \ID[14]~I .oe_power_up = "low";
+defparam \ID[14]~I .oe_register_mode = "none";
+defparam \ID[14]~I .oe_sync_reset = "none";
+defparam \ID[14]~I .operation_mode = "input";
+defparam \ID[14]~I .output_async_reset = "none";
+defparam \ID[14]~I .output_power_up = "low";
+defparam \ID[14]~I .output_register_mode = "none";
+defparam \ID[14]~I .output_sync_reset = "none";
+defparam \ID[14]~I .sim_dqs_delay_increment = 0;
+defparam \ID[14]~I .sim_dqs_intrinsic_delay = 0;
+defparam \ID[14]~I .sim_dqs_offset_increment = 0;
+// synopsys translate_on
+
+// atom is at LCFF_X35_Y6_N9
+stratixii_lcell_ff \Reg_3[14] (
+	.clk(\clk~clkctrl_outclk ),
+	.datain(gnd),
+	.adatasdata(\ID~combout [14]),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(vcc),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.regout(Reg_3[14]));
+
+// atom is at PIN_U7
+stratixii_io \ID[4]~I (
+	.datain(gnd),
+	.ddiodatain(gnd),
+	.oe(gnd),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.ddioinclk(gnd),
+	.dqsupdateen(vcc),
+	.linkin(gnd),
+	.delayctrlin(6'b000000),
+	.offsetctrlin(6'b000000),
+	.terminationcontrol(14'b00000000000000),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(\ID~combout [4]),
+	.regout(),
+	.ddioregout(),
+	.dqsbusout(),
+	.linkout(),
+	.padio(ID[4]));
+// synopsys translate_off
+defparam \ID[4]~I .ddio_mode = "none";
+defparam \ID[4]~I .ddioinclk_input = "negated_inclk";
+defparam \ID[4]~I .dqs_delay_buffer_mode = "none";
+defparam \ID[4]~I .dqs_out_mode = "none";
+defparam \ID[4]~I .inclk_input = "normal";
+defparam \ID[4]~I .input_async_reset = "none";
+defparam \ID[4]~I .input_power_up = "low";
+defparam \ID[4]~I .input_register_mode = "none";
+defparam \ID[4]~I .input_sync_reset = "none";
+defparam \ID[4]~I .oe_async_reset = "none";
+defparam \ID[4]~I .oe_power_up = "low";
+defparam \ID[4]~I .oe_register_mode = "none";
+defparam \ID[4]~I .oe_sync_reset = "none";
+defparam \ID[4]~I .operation_mode = "input";
+defparam \ID[4]~I .output_async_reset = "none";
+defparam \ID[4]~I .output_power_up = "low";
+defparam \ID[4]~I .output_register_mode = "none";
+defparam \ID[4]~I .output_sync_reset = "none";
+defparam \ID[4]~I .sim_dqs_delay_increment = 0;
+defparam \ID[4]~I .sim_dqs_intrinsic_delay = 0;
+defparam \ID[4]~I .sim_dqs_offset_increment = 0;
+// synopsys translate_on
+
+// atom is at LCFF_X35_Y6_N19
+stratixii_lcell_ff \Reg_3[4] (
+	.clk(\clk~clkctrl_outclk ),
+	.datain(gnd),
+	.adatasdata(\ID~combout [4]),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(vcc),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.regout(Reg_3[4]));
+
+// atom is at LCCOMB_X35_Y6_N18
+stratixii_lcell_comb \U1|Equal0~0 (
+// Equation(s):
+// \U1|Equal0~0_combout  = !Reg_3[4] & ( !Reg_3[8] & !Reg_3[10] & Reg_3[6] & !Reg_3[14] )
+
+	.dataa(!Reg_3[8]),
+	.datab(!Reg_3[10]),
+	.datac(!Reg_3[6]),
+	.datad(!Reg_3[14]),
+	.datae(!Reg_3[4]),
+	.dataf(vcc),
+	.datag(vcc),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\U1|Equal0~0_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \U1|Equal0~0 .extended_lut = "off";
+defparam \U1|Equal0~0 .lut_mask = 64'h0800000008000000;
+defparam \U1|Equal0~0 .shared_arith = "off";
+// synopsys translate_on
+
+// atom is at PIN_V7
+stratixii_io \D[0]~I (
+	.datain(gnd),
+	.ddiodatain(gnd),
+	.oe(gnd),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.ddioinclk(gnd),
+	.dqsupdateen(vcc),
+	.linkin(gnd),
+	.delayctrlin(6'b000000),
+	.offsetctrlin(6'b000000),
+	.terminationcontrol(14'b00000000000000),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(\D~combout [0]),
+	.regout(),
+	.ddioregout(),
+	.dqsbusout(),
+	.linkout(),
+	.padio(D[0]));
+// synopsys translate_off
+defparam \D[0]~I .ddio_mode = "none";
+defparam \D[0]~I .ddioinclk_input = "negated_inclk";
+defparam \D[0]~I .dqs_delay_buffer_mode = "none";
+defparam \D[0]~I .dqs_out_mode = "none";
+defparam \D[0]~I .inclk_input = "normal";
+defparam \D[0]~I .input_async_reset = "none";
+defparam \D[0]~I .input_power_up = "low";
+defparam \D[0]~I .input_register_mode = "none";
+defparam \D[0]~I .input_sync_reset = "none";
+defparam \D[0]~I .oe_async_reset = "none";
+defparam \D[0]~I .oe_power_up = "low";
+defparam \D[0]~I .oe_register_mode = "none";
+defparam \D[0]~I .oe_sync_reset = "none";
+defparam \D[0]~I .operation_mode = "input";
+defparam \D[0]~I .output_async_reset = "none";
+defparam \D[0]~I .output_power_up = "low";
+defparam \D[0]~I .output_register_mode = "none";
+defparam \D[0]~I .output_sync_reset = "none";
+defparam \D[0]~I .sim_dqs_delay_increment = 0;
+defparam \D[0]~I .sim_dqs_intrinsic_delay = 0;
+defparam \D[0]~I .sim_dqs_offset_increment = 0;
+// synopsys translate_on
+
+// atom is at PIN_N4
+stratixii_io \D[1]~I (
+	.datain(gnd),
+	.ddiodatain(gnd),
+	.oe(gnd),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.ddioinclk(gnd),
+	.dqsupdateen(vcc),
+	.linkin(gnd),
+	.delayctrlin(6'b000000),
+	.offsetctrlin(6'b000000),
+	.terminationcontrol(14'b00000000000000),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(\D~combout [1]),
+	.regout(),
+	.ddioregout(),
+	.dqsbusout(),
+	.linkout(),
+	.padio(D[1]));
+// synopsys translate_off
+defparam \D[1]~I .ddio_mode = "none";
+defparam \D[1]~I .ddioinclk_input = "negated_inclk";
+defparam \D[1]~I .dqs_delay_buffer_mode = "none";
+defparam \D[1]~I .dqs_out_mode = "none";
+defparam \D[1]~I .inclk_input = "normal";
+defparam \D[1]~I .input_async_reset = "none";
+defparam \D[1]~I .input_power_up = "low";
+defparam \D[1]~I .input_register_mode = "none";
+defparam \D[1]~I .input_sync_reset = "none";
+defparam \D[1]~I .oe_async_reset = "none";
+defparam \D[1]~I .oe_power_up = "low";
+defparam \D[1]~I .oe_register_mode = "none";
+defparam \D[1]~I .oe_sync_reset = "none";
+defparam \D[1]~I .operation_mode = "input";
+defparam \D[1]~I .output_async_reset = "none";
+defparam \D[1]~I .output_power_up = "low";
+defparam \D[1]~I .output_register_mode = "none";
+defparam \D[1]~I .output_sync_reset = "none";
+defparam \D[1]~I .sim_dqs_delay_increment = 0;
+defparam \D[1]~I .sim_dqs_intrinsic_delay = 0;
+defparam \D[1]~I .sim_dqs_offset_increment = 0;
+// synopsys translate_on
+
+// atom is at LCCOMB_X35_Y6_N20
+stratixii_lcell_comb \U1|Y[0]~12 (
+// Equation(s):
+// \U1|Y[0]~12_combout  = \D~combout [0] & \D~combout [1] & ( \U1|Equal0~2_combout  & \U1|Equal0~1_combout  & \U1|Equal0~0_combout  ) # !\D~combout [0] & \D~combout [1] & ( \U1|Equal0~2_combout  & \U1|Equal0~1_combout  & \U1|Equal0~0_combout  ) # !\D~combout 
+// [0] & !\D~combout [1] & ( \U1|Equal0~2_combout  & \U1|Equal0~1_combout  & \U1|Equal0~0_combout  )
+
+	.dataa(!\U1|Equal0~2_combout ),
+	.datab(!\U1|Equal0~1_combout ),
+	.datac(vcc),
+	.datad(!\U1|Equal0~0_combout ),
+	.datae(!\D~combout [0]),
+	.dataf(!\D~combout [1]),
+	.datag(vcc),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\U1|Y[0]~12_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \U1|Y[0]~12 .extended_lut = "off";
+defparam \U1|Y[0]~12 .lut_mask = 64'h0011000000110011;
+defparam \U1|Y[0]~12 .shared_arith = "off";
+// synopsys translate_on
+
+// atom is at PIN_T9
+stratixii_io \ID[5]~I (
+	.datain(gnd),
+	.ddiodatain(gnd),
+	.oe(gnd),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.ddioinclk(gnd),
+	.dqsupdateen(vcc),
+	.linkin(gnd),
+	.delayctrlin(6'b000000),
+	.offsetctrlin(6'b000000),
+	.terminationcontrol(14'b00000000000000),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(\ID~combout [5]),
+	.regout(),
+	.ddioregout(),
+	.dqsbusout(),
+	.linkout(),
+	.padio(ID[5]));
+// synopsys translate_off
+defparam \ID[5]~I .ddio_mode = "none";
+defparam \ID[5]~I .ddioinclk_input = "negated_inclk";
+defparam \ID[5]~I .dqs_delay_buffer_mode = "none";
+defparam \ID[5]~I .dqs_out_mode = "none";
+defparam \ID[5]~I .inclk_input = "normal";
+defparam \ID[5]~I .input_async_reset = "none";
+defparam \ID[5]~I .input_power_up = "low";
+defparam \ID[5]~I .input_register_mode = "none";
+defparam \ID[5]~I .input_sync_reset = "none";
+defparam \ID[5]~I .oe_async_reset = "none";
+defparam \ID[5]~I .oe_power_up = "low";
+defparam \ID[5]~I .oe_register_mode = "none";
+defparam \ID[5]~I .oe_sync_reset = "none";
+defparam \ID[5]~I .operation_mode = "input";
+defparam \ID[5]~I .output_async_reset = "none";
+defparam \ID[5]~I .output_power_up = "low";
+defparam \ID[5]~I .output_register_mode = "none";
+defparam \ID[5]~I .output_sync_reset = "none";
+defparam \ID[5]~I .sim_dqs_delay_increment = 0;
+defparam \ID[5]~I .sim_dqs_intrinsic_delay = 0;
+defparam \ID[5]~I .sim_dqs_offset_increment = 0;
+// synopsys translate_on
+
+// atom is at LCFF_X35_Y6_N25
+stratixii_lcell_ff \Reg_3[5] (
+	.clk(\clk~clkctrl_outclk ),
+	.datain(gnd),
+	.adatasdata(\ID~combout [5]),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(vcc),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.regout(Reg_3[5]));
+
+// atom is at PIN_V6
+stratixii_io \ID[11]~I (
+	.datain(gnd),
+	.ddiodatain(gnd),
+	.oe(gnd),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.ddioinclk(gnd),
+	.dqsupdateen(vcc),
+	.linkin(gnd),
+	.delayctrlin(6'b000000),
+	.offsetctrlin(6'b000000),
+	.terminationcontrol(14'b00000000000000),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(\ID~combout [11]),
+	.regout(),
+	.ddioregout(),
+	.dqsbusout(),
+	.linkout(),
+	.padio(ID[11]));
+// synopsys translate_off
+defparam \ID[11]~I .ddio_mode = "none";
+defparam \ID[11]~I .ddioinclk_input = "negated_inclk";
+defparam \ID[11]~I .dqs_delay_buffer_mode = "none";
+defparam \ID[11]~I .dqs_out_mode = "none";
+defparam \ID[11]~I .inclk_input = "normal";
+defparam \ID[11]~I .input_async_reset = "none";
+defparam \ID[11]~I .input_power_up = "low";
+defparam \ID[11]~I .input_register_mode = "none";
+defparam \ID[11]~I .input_sync_reset = "none";
+defparam \ID[11]~I .oe_async_reset = "none";
+defparam \ID[11]~I .oe_power_up = "low";
+defparam \ID[11]~I .oe_register_mode = "none";
+defparam \ID[11]~I .oe_sync_reset = "none";
+defparam \ID[11]~I .operation_mode = "input";
+defparam \ID[11]~I .output_async_reset = "none";
+defparam \ID[11]~I .output_power_up = "low";
+defparam \ID[11]~I .output_register_mode = "none";
+defparam \ID[11]~I .output_sync_reset = "none";
+defparam \ID[11]~I .sim_dqs_delay_increment = 0;
+defparam \ID[11]~I .sim_dqs_intrinsic_delay = 0;
+defparam \ID[11]~I .sim_dqs_offset_increment = 0;
+// synopsys translate_on
+
+// atom is at LCFF_X35_Y6_N5
+stratixii_lcell_ff \Reg_3[11] (
+	.clk(\clk~clkctrl_outclk ),
+	.datain(gnd),
+	.adatasdata(\ID~combout [11]),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(vcc),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.regout(Reg_3[11]));
+
+// atom is at PIN_T6
+stratixii_io \ID[16]~I (
+	.datain(gnd),
+	.ddiodatain(gnd),
+	.oe(gnd),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.ddioinclk(gnd),
+	.dqsupdateen(vcc),
+	.linkin(gnd),
+	.delayctrlin(6'b000000),
+	.offsetctrlin(6'b000000),
+	.terminationcontrol(14'b00000000000000),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(\ID~combout [16]),
+	.regout(),
+	.ddioregout(),
+	.dqsbusout(),
+	.linkout(),
+	.padio(ID[16]));
+// synopsys translate_off
+defparam \ID[16]~I .ddio_mode = "none";
+defparam \ID[16]~I .ddioinclk_input = "negated_inclk";
+defparam \ID[16]~I .dqs_delay_buffer_mode = "none";
+defparam \ID[16]~I .dqs_out_mode = "none";
+defparam \ID[16]~I .inclk_input = "normal";
+defparam \ID[16]~I .input_async_reset = "none";
+defparam \ID[16]~I .input_power_up = "low";
+defparam \ID[16]~I .input_register_mode = "none";
+defparam \ID[16]~I .input_sync_reset = "none";
+defparam \ID[16]~I .oe_async_reset = "none";
+defparam \ID[16]~I .oe_power_up = "low";
+defparam \ID[16]~I .oe_register_mode = "none";
+defparam \ID[16]~I .oe_sync_reset = "none";
+defparam \ID[16]~I .operation_mode = "input";
+defparam \ID[16]~I .output_async_reset = "none";
+defparam \ID[16]~I .output_power_up = "low";
+defparam \ID[16]~I .output_register_mode = "none";
+defparam \ID[16]~I .output_sync_reset = "none";
+defparam \ID[16]~I .sim_dqs_delay_increment = 0;
+defparam \ID[16]~I .sim_dqs_intrinsic_delay = 0;
+defparam \ID[16]~I .sim_dqs_offset_increment = 0;
+// synopsys translate_on
+
+// atom is at LCFF_X35_Y6_N3
+stratixii_lcell_ff \Reg_3[16] (
+	.clk(\clk~clkctrl_outclk ),
+	.datain(gnd),
+	.adatasdata(\ID~combout [16]),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(vcc),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.regout(Reg_3[16]));
+
+// atom is at PIN_T18
+stratixii_io \ID[3]~I (
+	.datain(gnd),
+	.ddiodatain(gnd),
+	.oe(gnd),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.ddioinclk(gnd),
+	.dqsupdateen(vcc),
+	.linkin(gnd),
+	.delayctrlin(6'b000000),
+	.offsetctrlin(6'b000000),
+	.terminationcontrol(14'b00000000000000),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(\ID~combout [3]),
+	.regout(),
+	.ddioregout(),
+	.dqsbusout(),
+	.linkout(),
+	.padio(ID[3]));
+// synopsys translate_off
+defparam \ID[3]~I .ddio_mode = "none";
+defparam \ID[3]~I .ddioinclk_input = "negated_inclk";
+defparam \ID[3]~I .dqs_delay_buffer_mode = "none";
+defparam \ID[3]~I .dqs_out_mode = "none";
+defparam \ID[3]~I .inclk_input = "normal";
+defparam \ID[3]~I .input_async_reset = "none";
+defparam \ID[3]~I .input_power_up = "low";
+defparam \ID[3]~I .input_register_mode = "none";
+defparam \ID[3]~I .input_sync_reset = "none";
+defparam \ID[3]~I .oe_async_reset = "none";
+defparam \ID[3]~I .oe_power_up = "low";
+defparam \ID[3]~I .oe_register_mode = "none";
+defparam \ID[3]~I .oe_sync_reset = "none";
+defparam \ID[3]~I .operation_mode = "input";
+defparam \ID[3]~I .output_async_reset = "none";
+defparam \ID[3]~I .output_power_up = "low";
+defparam \ID[3]~I .output_register_mode = "none";
+defparam \ID[3]~I .output_sync_reset = "none";
+defparam \ID[3]~I .sim_dqs_delay_increment = 0;
+defparam \ID[3]~I .sim_dqs_intrinsic_delay = 0;
+defparam \ID[3]~I .sim_dqs_offset_increment = 0;
+// synopsys translate_on
+
+// atom is at LCFF_X35_Y6_N7
+stratixii_lcell_ff \Reg_3[3] (
+	.clk(\clk~clkctrl_outclk ),
+	.datain(gnd),
+	.adatasdata(\ID~combout [3]),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(vcc),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.regout(Reg_3[3]));
+
+// atom is at PIN_Y6
+stratixii_io \ID[9]~I (
+	.datain(gnd),
+	.ddiodatain(gnd),
+	.oe(gnd),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.ddioinclk(gnd),
+	.dqsupdateen(vcc),
+	.linkin(gnd),
+	.delayctrlin(6'b000000),
+	.offsetctrlin(6'b000000),
+	.terminationcontrol(14'b00000000000000),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(\ID~combout [9]),
+	.regout(),
+	.ddioregout(),
+	.dqsbusout(),
+	.linkout(),
+	.padio(ID[9]));
+// synopsys translate_off
+defparam \ID[9]~I .ddio_mode = "none";
+defparam \ID[9]~I .ddioinclk_input = "negated_inclk";
+defparam \ID[9]~I .dqs_delay_buffer_mode = "none";
+defparam \ID[9]~I .dqs_out_mode = "none";
+defparam \ID[9]~I .inclk_input = "normal";
+defparam \ID[9]~I .input_async_reset = "none";
+defparam \ID[9]~I .input_power_up = "low";
+defparam \ID[9]~I .input_register_mode = "none";
+defparam \ID[9]~I .input_sync_reset = "none";
+defparam \ID[9]~I .oe_async_reset = "none";
+defparam \ID[9]~I .oe_power_up = "low";
+defparam \ID[9]~I .oe_register_mode = "none";
+defparam \ID[9]~I .oe_sync_reset = "none";
+defparam \ID[9]~I .operation_mode = "input";
+defparam \ID[9]~I .output_async_reset = "none";
+defparam \ID[9]~I .output_power_up = "low";
+defparam \ID[9]~I .output_register_mode = "none";
+defparam \ID[9]~I .output_sync_reset = "none";
+defparam \ID[9]~I .sim_dqs_delay_increment = 0;
+defparam \ID[9]~I .sim_dqs_intrinsic_delay = 0;
+defparam \ID[9]~I .sim_dqs_offset_increment = 0;
+// synopsys translate_on
+
+// atom is at LCFF_X35_Y6_N27
+stratixii_lcell_ff \Reg_3[9] (
+	.clk(\clk~clkctrl_outclk ),
+	.datain(gnd),
+	.adatasdata(\ID~combout [9]),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(vcc),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.regout(Reg_3[9]));
+
+// atom is at LCCOMB_X35_Y6_N6
+stratixii_lcell_comb \U1|Equal0~2 (
+// Equation(s):
+// \U1|Equal0~2_combout  = !Reg_3[3] & Reg_3[9] & ( !Reg_3[1] & !Reg_3[5] & Reg_3[11] & !Reg_3[16] )
+
+	.dataa(!Reg_3[1]),
+	.datab(!Reg_3[5]),
+	.datac(!Reg_3[11]),
+	.datad(!Reg_3[16]),
+	.datae(!Reg_3[3]),
+	.dataf(!Reg_3[9]),
+	.datag(vcc),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\U1|Equal0~2_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \U1|Equal0~2 .extended_lut = "off";
+defparam \U1|Equal0~2 .lut_mask = 64'h0000000008000000;
+defparam \U1|Equal0~2 .shared_arith = "off";
+// synopsys translate_on
+
+// atom is at LCCOMB_X35_Y6_N28
+stratixii_lcell_comb \U1|Y[0]~13 (
+// Equation(s):
+// \U1|Y[0]~13_combout  = !\D~combout [0] & \D~combout [1] & ( \U1|Equal0~0_combout  & \U1|Equal0~2_combout  & \U1|Equal0~1_combout  ) # \D~combout [0] & !\D~combout [1] & ( \U1|Equal0~0_combout  & \U1|Equal0~2_combout  & \U1|Equal0~1_combout  ) # 
+// !\D~combout [0] & !\D~combout [1] & ( \U1|Equal0~0_combout  & \U1|Equal0~2_combout  & \U1|Equal0~1_combout  )
+
+	.dataa(vcc),
+	.datab(!\U1|Equal0~0_combout ),
+	.datac(!\U1|Equal0~2_combout ),
+	.datad(!\U1|Equal0~1_combout ),
+	.datae(!\D~combout [0]),
+	.dataf(!\D~combout [1]),
+	.datag(vcc),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\U1|Y[0]~13_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \U1|Y[0]~13 .extended_lut = "off";
+defparam \U1|Y[0]~13 .lut_mask = 64'h0003000300030000;
+defparam \U1|Y[0]~13 .shared_arith = "off";
+// synopsys translate_on
+
+// atom is at LCCOMB_X35_Y7_N24
+stratixii_lcell_comb \U1|Y[0]~15 (
+// Equation(s):
+// \U1|Y[0]~15_combout  = Reg_1[0] & \U1|Y[0]~13_combout  & ( !\U1|Y[0]~12_combout  & Reg_2[0] # \U1|Y[0]~12_combout  & (\U1|Y[0]~14_combout ) ) # !Reg_1[0] & \U1|Y[0]~13_combout  & ( \U1|Y[0]~14_combout  & \U1|Y[0]~12_combout  ) # Reg_1[0] & 
+// !\U1|Y[0]~13_combout  & ( \U1|Y[0]~12_combout  & Reg_2[3] ) # !Reg_1[0] & !\U1|Y[0]~13_combout  & ( \U1|Y[0]~12_combout  & Reg_2[3] )
+
+	.dataa(!Reg_2[0]),
+	.datab(!\U1|Y[0]~14_combout ),
+	.datac(!\U1|Y[0]~12_combout ),
+	.datad(!Reg_2[3]),
+	.datae(!Reg_1[0]),
+	.dataf(!\U1|Y[0]~13_combout ),
+	.datag(vcc),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\U1|Y[0]~15_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \U1|Y[0]~15 .extended_lut = "off";
+defparam \U1|Y[0]~15 .lut_mask = 64'h000F000F03035353;
+defparam \U1|Y[0]~15 .shared_arith = "off";
+// synopsys translate_on
+
+// atom is at LCCOMB_X35_Y7_N2
+stratixii_lcell_comb \U1|Add0~5 (
+// Equation(s):
+// \U1|Add0~5_sumout  = SUM(( Reg_2[1] ) + ( Reg_1[1] ) + ( \U1|Add0~2  ))
+// \U1|Add0~6  = CARRY(( Reg_2[1] ) + ( Reg_1[1] ) + ( \U1|Add0~2  ))
+
+	.dataa(vcc),
+	.datab(vcc),
+	.datac(!Reg_1[1]),
+	.datad(!Reg_2[1]),
+	.datae(vcc),
+	.dataf(vcc),
+	.datag(vcc),
+	.cin(\U1|Add0~2 ),
+	.sharein(gnd),
+	.combout(),
+	.sumout(\U1|Add0~5_sumout ),
+	.cout(\U1|Add0~6 ),
+	.shareout());
+// synopsys translate_off
+defparam \U1|Add0~5 .extended_lut = "off";
+defparam \U1|Add0~5 .lut_mask = 64'h0000F0F0000000FF;
+defparam \U1|Add0~5 .shared_arith = "off";
+// synopsys translate_on
+
+// atom is at LCCOMB_X35_Y7_N10
+stratixii_lcell_comb \U1|Y[1]~16 (
+// Equation(s):
+// \U1|Y[1]~16_combout  = Reg_2[1] & ( !\D~combout [1] & (Reg_1[1] # \U1|LessThan0~1_combout ) # \D~combout [1] & (\U1|Add0~5_sumout ) ) # !Reg_2[1] & ( !\D~combout [1] & !\U1|LessThan0~1_combout  & Reg_1[1] # \D~combout [1] & (\U1|Add0~5_sumout ) )
+
+	.dataa(!\D~combout [1]),
+	.datab(!\U1|LessThan0~1_combout ),
+	.datac(!Reg_1[1]),
+	.datad(!\U1|Add0~5_sumout ),
+	.datae(vcc),
+	.dataf(!Reg_2[1]),
+	.datag(vcc),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\U1|Y[1]~16_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \U1|Y[1]~16 .extended_lut = "off";
+defparam \U1|Y[1]~16 .lut_mask = 64'h085D085D2A7F2A7F;
+defparam \U1|Y[1]~16 .shared_arith = "off";
+// synopsys translate_on
+
+// atom is at LCCOMB_X35_Y7_N12
+stratixii_lcell_comb \U1|Y[1]~17 (
+// Equation(s):
+// \U1|Y[1]~17_combout  = Reg_1[1] & Reg_2[1] & ( !\U1|Y[0]~13_combout  & Reg_2[0] & \U1|Y[0]~12_combout  # \U1|Y[0]~13_combout  & (!\U1|Y[0]~12_combout  # \U1|Y[1]~16_combout ) ) # !Reg_1[1] & Reg_2[1] & ( \U1|Y[0]~12_combout  & (!\U1|Y[0]~13_combout  & 
+// Reg_2[0] # \U1|Y[0]~13_combout  & (\U1|Y[1]~16_combout )) ) # Reg_1[1] & !Reg_2[1] & ( \U1|Y[0]~12_combout  & (!\U1|Y[0]~13_combout  & Reg_2[0] # \U1|Y[0]~13_combout  & (\U1|Y[1]~16_combout )) ) # !Reg_1[1] & !Reg_2[1] & ( \U1|Y[0]~12_combout  & 
+// (!\U1|Y[0]~13_combout  & Reg_2[0] # \U1|Y[0]~13_combout  & (\U1|Y[1]~16_combout )) )
+
+	.dataa(!Reg_2[0]),
+	.datab(!\U1|Y[0]~13_combout ),
+	.datac(!\U1|Y[0]~12_combout ),
+	.datad(!\U1|Y[1]~16_combout ),
+	.datae(!Reg_1[1]),
+	.dataf(!Reg_2[1]),
+	.datag(vcc),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\U1|Y[1]~17_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \U1|Y[1]~17 .extended_lut = "off";
+defparam \U1|Y[1]~17 .lut_mask = 64'h0407040704073437;
+defparam \U1|Y[1]~17 .shared_arith = "off";
+// synopsys translate_on
+
+// atom is at LCCOMB_X35_Y7_N4
+stratixii_lcell_comb \U1|Add0~9 (
+// Equation(s):
+// \U1|Add0~9_sumout  = SUM(( Reg_2[2] ) + ( Reg_1[2] ) + ( \U1|Add0~6  ))
+// \U1|Add0~10  = CARRY(( Reg_2[2] ) + ( Reg_1[2] ) + ( \U1|Add0~6  ))
+
+	.dataa(vcc),
+	.datab(!Reg_1[2]),
+	.datac(vcc),
+	.datad(!Reg_2[2]),
+	.datae(vcc),
+	.dataf(vcc),
+	.datag(vcc),
+	.cin(\U1|Add0~6 ),
+	.sharein(gnd),
+	.combout(),
+	.sumout(\U1|Add0~9_sumout ),
+	.cout(\U1|Add0~10 ),
+	.shareout());
+// synopsys translate_off
+defparam \U1|Add0~9 .extended_lut = "off";
+defparam \U1|Add0~9 .lut_mask = 64'h0000CCCC000000FF;
+defparam \U1|Add0~9 .shared_arith = "off";
+// synopsys translate_on
+
+// atom is at LCCOMB_X35_Y7_N8
+stratixii_lcell_comb \U1|Y[2]~18 (
+// Equation(s):
+// \U1|Y[2]~18_combout  = Reg_2[2] & ( !\D~combout [1] & (Reg_1[2] # \U1|LessThan0~1_combout ) # \D~combout [1] & (\U1|Add0~9_sumout ) ) # !Reg_2[2] & ( !\D~combout [1] & !\U1|LessThan0~1_combout  & Reg_1[2] # \D~combout [1] & (\U1|Add0~9_sumout ) )
+
+	.dataa(!\D~combout [1]),
+	.datab(!\U1|LessThan0~1_combout ),
+	.datac(!Reg_1[2]),
+	.datad(!\U1|Add0~9_sumout ),
+	.datae(vcc),
+	.dataf(!Reg_2[2]),
+	.datag(vcc),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\U1|Y[2]~18_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \U1|Y[2]~18 .extended_lut = "off";
+defparam \U1|Y[2]~18 .lut_mask = 64'h085D085D2A7F2A7F;
+defparam \U1|Y[2]~18 .shared_arith = "off";
+// synopsys translate_on
+
+// atom is at LCCOMB_X37_Y8_N16
+stratixii_lcell_comb \U1|Y[2]~19 (
+// Equation(s):
+// \U1|Y[2]~19_combout  = Reg_2[1] & Reg_2[2] & ( !\U1|Y[0]~13_combout  & (\U1|Y[0]~12_combout ) # \U1|Y[0]~13_combout  & (!\U1|Y[0]~12_combout  & Reg_1[2] # \U1|Y[0]~12_combout  & (\U1|Y[2]~18_combout )) ) # !Reg_2[1] & Reg_2[2] & ( \U1|Y[0]~13_combout  & 
+// (!\U1|Y[0]~12_combout  & Reg_1[2] # \U1|Y[0]~12_combout  & (\U1|Y[2]~18_combout )) ) # Reg_2[1] & !Reg_2[2] & ( \U1|Y[0]~12_combout  & (!\U1|Y[0]~13_combout  # \U1|Y[2]~18_combout ) ) # !Reg_2[1] & !Reg_2[2] & ( \U1|Y[0]~13_combout  & \U1|Y[0]~12_combout  
+// & \U1|Y[2]~18_combout  )
+
+	.dataa(!\U1|Y[0]~13_combout ),
+	.datab(!Reg_1[2]),
+	.datac(!\U1|Y[0]~12_combout ),
+	.datad(!\U1|Y[2]~18_combout ),
+	.datae(!Reg_2[1]),
+	.dataf(!Reg_2[2]),
+	.datag(vcc),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\U1|Y[2]~19_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \U1|Y[2]~19 .extended_lut = "off";
+defparam \U1|Y[2]~19 .lut_mask = 64'h00050A0F10151A1F;
+defparam \U1|Y[2]~19 .shared_arith = "off";
+// synopsys translate_on
+
+// atom is at LCCOMB_X35_Y7_N6
+stratixii_lcell_comb \U1|Add0~13 (
+// Equation(s):
+// \U1|Add0~13_sumout  = SUM(( Reg_2[3] ) + ( Reg_1[3] ) + ( \U1|Add0~10  ))
+
+	.dataa(vcc),
+	.datab(vcc),
+	.datac(vcc),
+	.datad(!Reg_2[3]),
+	.datae(vcc),
+	.dataf(!Reg_1[3]),
+	.datag(vcc),
+	.cin(\U1|Add0~10 ),
+	.sharein(gnd),
+	.combout(),
+	.sumout(\U1|Add0~13_sumout ),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \U1|Add0~13 .extended_lut = "off";
+defparam \U1|Add0~13 .lut_mask = 64'h0000FF00000000FF;
+defparam \U1|Add0~13 .shared_arith = "off";
+// synopsys translate_on
+
+// atom is at LCCOMB_X35_Y7_N20
+stratixii_lcell_comb \U1|Y[3]~20 (
+// Equation(s):
+// \U1|Y[3]~20_combout  = \D~combout [1] & ( \U1|Add0~13_sumout  ) # !\D~combout [1] & ( !\U1|LessThan0~1_combout  & Reg_1[3] # \U1|LessThan0~1_combout  & (Reg_2[3]) )
+
+	.dataa(!Reg_1[3]),
+	.datab(!Reg_2[3]),
+	.datac(!\U1|Add0~13_sumout ),
+	.datad(!\U1|LessThan0~1_combout ),
+	.datae(vcc),
+	.dataf(!\D~combout [1]),
+	.datag(vcc),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\U1|Y[3]~20_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \U1|Y[3]~20 .extended_lut = "off";
+defparam \U1|Y[3]~20 .lut_mask = 64'h553355330F0F0F0F;
+defparam \U1|Y[3]~20 .shared_arith = "off";
+// synopsys translate_on
+
+// atom is at LCCOMB_X35_Y7_N16
+stratixii_lcell_comb \U1|Y[3]~21 (
+// Equation(s):
+// \U1|Y[3]~21_combout  = Reg_1[3] & Reg_2[2] & ( !\U1|Y[0]~13_combout  & (\U1|Y[0]~12_combout ) # \U1|Y[0]~13_combout  & (!\U1|Y[0]~12_combout  & (Reg_2[3]) # \U1|Y[0]~12_combout  & \U1|Y[3]~20_combout ) ) # !Reg_1[3] & Reg_2[2] & ( \U1|Y[0]~12_combout  & 
+// (!\U1|Y[0]~13_combout  # \U1|Y[3]~20_combout ) ) # Reg_1[3] & !Reg_2[2] & ( \U1|Y[0]~13_combout  & (!\U1|Y[0]~12_combout  & (Reg_2[3]) # \U1|Y[0]~12_combout  & \U1|Y[3]~20_combout ) ) # !Reg_1[3] & !Reg_2[2] & ( \U1|Y[3]~20_combout  & \U1|Y[0]~13_combout  
+// & \U1|Y[0]~12_combout  )
+
+	.dataa(!\U1|Y[3]~20_combout ),
+	.datab(!\U1|Y[0]~13_combout ),
+	.datac(!\U1|Y[0]~12_combout ),
+	.datad(!Reg_2[3]),
+	.datae(!Reg_1[3]),
+	.dataf(!Reg_2[2]),
+	.datag(vcc),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\U1|Y[3]~21_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \U1|Y[3]~21 .extended_lut = "off";
+defparam \U1|Y[3]~21 .lut_mask = 64'h010101310D0D0D3D;
+defparam \U1|Y[3]~21 .shared_arith = "off";
+// synopsys translate_on
+
+// atom is at PIN_H16
+stratixii_io \Y[0]~I (
+	.datain(\U1|Y[0]~15_combout ),
+	.ddiodatain(gnd),
+	.oe(vcc),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.ddioinclk(gnd),
+	.dqsupdateen(vcc),
+	.linkin(gnd),
+	.delayctrlin(6'b000000),
+	.offsetctrlin(6'b000000),
+	.terminationcontrol(14'b00000000000000),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.ddioregout(),
+	.dqsbusout(),
+	.linkout(),
+	.padio(Y[0]));
+// synopsys translate_off
+defparam \Y[0]~I .ddio_mode = "none";
+defparam \Y[0]~I .ddioinclk_input = "negated_inclk";
+defparam \Y[0]~I .dqs_delay_buffer_mode = "none";
+defparam \Y[0]~I .dqs_out_mode = "none";
+defparam \Y[0]~I .inclk_input = "normal";
+defparam \Y[0]~I .input_async_reset = "none";
+defparam \Y[0]~I .input_power_up = "low";
+defparam \Y[0]~I .input_register_mode = "none";
+defparam \Y[0]~I .input_sync_reset = "none";
+defparam \Y[0]~I .oe_async_reset = "none";
+defparam \Y[0]~I .oe_power_up = "low";
+defparam \Y[0]~I .oe_register_mode = "none";
+defparam \Y[0]~I .oe_sync_reset = "none";
+defparam \Y[0]~I .operation_mode = "output";
+defparam \Y[0]~I .output_async_reset = "none";
+defparam \Y[0]~I .output_power_up = "low";
+defparam \Y[0]~I .output_register_mode = "none";
+defparam \Y[0]~I .output_sync_reset = "none";
+defparam \Y[0]~I .sim_dqs_delay_increment = 0;
+defparam \Y[0]~I .sim_dqs_intrinsic_delay = 0;
+defparam \Y[0]~I .sim_dqs_offset_increment = 0;
+// synopsys translate_on
+
+// atom is at PIN_F7
+stratixii_io \Y[1]~I (
+	.datain(\U1|Y[1]~17_combout ),
+	.ddiodatain(gnd),
+	.oe(vcc),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.ddioinclk(gnd),
+	.dqsupdateen(vcc),
+	.linkin(gnd),
+	.delayctrlin(6'b000000),
+	.offsetctrlin(6'b000000),
+	.terminationcontrol(14'b00000000000000),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.ddioregout(),
+	.dqsbusout(),
+	.linkout(),
+	.padio(Y[1]));
+// synopsys translate_off
+defparam \Y[1]~I .ddio_mode = "none";
+defparam \Y[1]~I .ddioinclk_input = "negated_inclk";
+defparam \Y[1]~I .dqs_delay_buffer_mode = "none";
+defparam \Y[1]~I .dqs_out_mode = "none";
+defparam \Y[1]~I .inclk_input = "normal";
+defparam \Y[1]~I .input_async_reset = "none";
+defparam \Y[1]~I .input_power_up = "low";
+defparam \Y[1]~I .input_register_mode = "none";
+defparam \Y[1]~I .input_sync_reset = "none";
+defparam \Y[1]~I .oe_async_reset = "none";
+defparam \Y[1]~I .oe_power_up = "low";
+defparam \Y[1]~I .oe_register_mode = "none";
+defparam \Y[1]~I .oe_sync_reset = "none";
+defparam \Y[1]~I .operation_mode = "output";
+defparam \Y[1]~I .output_async_reset = "none";
+defparam \Y[1]~I .output_power_up = "low";
+defparam \Y[1]~I .output_register_mode = "none";
+defparam \Y[1]~I .output_sync_reset = "none";
+defparam \Y[1]~I .sim_dqs_delay_increment = 0;
+defparam \Y[1]~I .sim_dqs_intrinsic_delay = 0;
+defparam \Y[1]~I .sim_dqs_offset_increment = 0;
+// synopsys translate_on
+
+// atom is at PIN_R9
+stratixii_io \Y[2]~I (
+	.datain(\U1|Y[2]~19_combout ),
+	.ddiodatain(gnd),
+	.oe(vcc),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.ddioinclk(gnd),
+	.dqsupdateen(vcc),
+	.linkin(gnd),
+	.delayctrlin(6'b000000),
+	.offsetctrlin(6'b000000),
+	.terminationcontrol(14'b00000000000000),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.ddioregout(),
+	.dqsbusout(),
+	.linkout(),
+	.padio(Y[2]));
+// synopsys translate_off
+defparam \Y[2]~I .ddio_mode = "none";
+defparam \Y[2]~I .ddioinclk_input = "negated_inclk";
+defparam \Y[2]~I .dqs_delay_buffer_mode = "none";
+defparam \Y[2]~I .dqs_out_mode = "none";
+defparam \Y[2]~I .inclk_input = "normal";
+defparam \Y[2]~I .input_async_reset = "none";
+defparam \Y[2]~I .input_power_up = "low";
+defparam \Y[2]~I .input_register_mode = "none";
+defparam \Y[2]~I .input_sync_reset = "none";
+defparam \Y[2]~I .oe_async_reset = "none";
+defparam \Y[2]~I .oe_power_up = "low";
+defparam \Y[2]~I .oe_register_mode = "none";
+defparam \Y[2]~I .oe_sync_reset = "none";
+defparam \Y[2]~I .operation_mode = "output";
+defparam \Y[2]~I .output_async_reset = "none";
+defparam \Y[2]~I .output_power_up = "low";
+defparam \Y[2]~I .output_register_mode = "none";
+defparam \Y[2]~I .output_sync_reset = "none";
+defparam \Y[2]~I .sim_dqs_delay_increment = 0;
+defparam \Y[2]~I .sim_dqs_intrinsic_delay = 0;
+defparam \Y[2]~I .sim_dqs_offset_increment = 0;
+// synopsys translate_on
+
+// atom is at PIN_P8
+stratixii_io \Y[3]~I (
+	.datain(\U1|Y[3]~21_combout ),
+	.ddiodatain(gnd),
+	.oe(vcc),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.ddioinclk(gnd),
+	.dqsupdateen(vcc),
+	.linkin(gnd),
+	.delayctrlin(6'b000000),
+	.offsetctrlin(6'b000000),
+	.terminationcontrol(14'b00000000000000),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.ddioregout(),
+	.dqsbusout(),
+	.linkout(),
+	.padio(Y[3]));
+// synopsys translate_off
+defparam \Y[3]~I .ddio_mode = "none";
+defparam \Y[3]~I .ddioinclk_input = "negated_inclk";
+defparam \Y[3]~I .dqs_delay_buffer_mode = "none";
+defparam \Y[3]~I .dqs_out_mode = "none";
+defparam \Y[3]~I .inclk_input = "normal";
+defparam \Y[3]~I .input_async_reset = "none";
+defparam \Y[3]~I .input_power_up = "low";
+defparam \Y[3]~I .input_register_mode = "none";
+defparam \Y[3]~I .input_sync_reset = "none";
+defparam \Y[3]~I .oe_async_reset = "none";
+defparam \Y[3]~I .oe_power_up = "low";
+defparam \Y[3]~I .oe_register_mode = "none";
+defparam \Y[3]~I .oe_sync_reset = "none";
+defparam \Y[3]~I .operation_mode = "output";
+defparam \Y[3]~I .output_async_reset = "none";
+defparam \Y[3]~I .output_power_up = "low";
+defparam \Y[3]~I .output_register_mode = "none";
+defparam \Y[3]~I .output_sync_reset = "none";
+defparam \Y[3]~I .sim_dqs_delay_increment = 0;
+defparam \Y[3]~I .sim_dqs_intrinsic_delay = 0;
+defparam \Y[3]~I .sim_dqs_offset_increment = 0;
+// synopsys translate_on
+
+endmodule

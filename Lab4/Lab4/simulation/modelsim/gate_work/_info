@@ -1,0 +1,54 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\altera\90sp2\quartus\Lab4\simulation\modelsim
+vHW4_top
+I8ohVT3gQ<QK4gOag4gURG0
+VG:YRIHfXE<kOWB<ZXk6e:1
+Z1 dC:\altera\90sp2\quartus\Lab4\simulation\modelsim
+w1780576871
+8Lab4.vo
+FLab4.vo
+L0 31
+OV;L;6.6d;45
+r1
+31
+o-vlog01compat -work work -O0
+n@h@w4_top
+!s100 ?MRm?D?aXmf58;`1e0EhK0
+!s85 0
+!s101 -O0
+!s92 -vlog01compat -work work +incdir+. -O0
+Etb_hw4_top
+Z2 w1780576544
+Z3 DPx4 ieee 11 numeric_std 0 22 =NSdli^?T5OD8;4F<blj<3
+Z4 DPx4 ieee 14 std_logic_1164 0 22 GH1=`jDDBJ=`LM;:Ak`kf2
+R1
+Z5 8C:/altera/90sp2/quartus/Lab4/tb_HW4_top.vhd
+Z6 FC:/altera/90sp2/quartus/Lab4/tb_HW4_top.vhd
+l0
+L5
+VR4Z>j7a@n5=M6BFRmTbaX0
+!s100 k;KY5T2T5zQE51[Je4UVU3
+Z7 OV;C;6.6d;45
+31
+Z8 o-93 -work work -O0
+Z9 tExplicit 1
+Abehavioral
+DPx7 verilog 8 vl_types 0 22 EL`7Km5528[`SUe@0N=SW0
+DEx4 work 7 hw4_top 0 22 G:YRIHfXE<kOWB<ZXk6e:1
+R3
+R4
+DEx4 work 10 tb_hw4_top 0 22 R4Z>j7a@n5=M6BFRmTbaX0
+l18
+L8
+VWI1JD;4nm:ZX_HP`c5>GZ3
+!s100 ^FOze4RL^XEnKK819iB?U2
+R7
+31
+Z10 Mx3 4 ieee 14 std_logic_1164
+Mx2 4 ieee 11 numeric_std
+Mx1 7 verilog 8 vl_types
+R8
+R9

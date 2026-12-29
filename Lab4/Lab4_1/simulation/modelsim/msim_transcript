@@ -1,0 +1,58 @@
+# Reading C:/altera/10.1sp1/modelsim_ase/tcl/vsim/pref.tcl 
+# do Lab4_1_run_msim_rtl_vhdl.do 
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Copying C:\altera\10.1sp1\modelsim_ase\win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied C:\altera\10.1sp1\modelsim_ase\win32aloem/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# 
+# vcom -93 -work work {C:/altera/90sp2/quartus/Lab4_1/CA.vhd}
+# Model Technology ModelSim ALTERA vcom 6.6d Compiler 2010.11 Nov  2 2010
+# -- Loading package standard
+# -- Loading package std_logic_1164
+# -- Compiling entity ca
+# -- Compiling architecture behavior of ca
+# vcom -93 -work work {C:/altera/90sp2/quartus/Lab4_1/RNG_64.vhd}
+# Model Technology ModelSim ALTERA vcom 6.6d Compiler 2010.11 Nov  2 2010
+# -- Loading package standard
+# -- Loading package std_logic_1164
+# -- Compiling entity rng_64
+# -- Compiling architecture structure of rng_64
+# 
+# vcom -93 -work work {C:/altera/90sp2/quartus/Lab4_1/tb_RNG_64.vhd}
+# Model Technology ModelSim ALTERA vcom 6.6d Compiler 2010.11 Nov  2 2010
+# -- Loading package standard
+# -- Loading package textio
+# -- Loading package std_logic_1164
+# -- Loading package std_logic_textio
+# -- Loading package numeric_std
+# -- Compiling entity tb_rng_64
+# -- Compiling architecture arch_test of tb_rng_64
+# -- Loading entity rng_64
+# ** Warning: C:/altera/90sp2/quartus/Lab4_1/tb_RNG_64.vhd(62): (vcom-1194) FILE declaration was written using VHDL 1987 syntax.
+# 
+# vsim -t 1ps -L altera -L lpm -L sgate -L altera_mf -L stratixii -L rtl_work -L work -voptargs="+acc" tb_RNG_64
+# vsim -L altera -L lpm -L sgate -L altera_mf -L stratixii -L rtl_work -L work -voptargs=\"+acc\" -t 1ps tb_RNG_64 
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.std_logic_textio(body)
+# Loading ieee.numeric_std(body)
+# Loading work.tb_rng_64(arch_test)
+# Loading work.rng_64(structure)
+# Loading work.ca(behavior)
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run 1 us
+add wave sim:/tb_rng_64/*
+run 2000 ns
+pwd
+# C:/altera/90sp2/quartus/Lab4_1/simulation/modelsim

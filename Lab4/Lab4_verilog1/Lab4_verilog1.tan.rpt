@@ -1,0 +1,735 @@
+Classic Timing Analyzer report for Lab4_verilog1
+Thu Jun 04 21:26:25 2026
+Quartus II Version 9.0 Build 235 06/17/2009 Service Pack 2 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Timing Analyzer Summary
+  3. Timing Analyzer Settings
+  4. Clock Settings Summary
+  5. Parallel Compilation
+  6. Clock Setup: 'clk'
+  7. tsu
+  8. tco
+  9. th
+ 10. Timing Analyzer Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2009 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Timing Analyzer Summary                                                                                                                                                                   ;
++------------------------------+-------+---------------+------------------------------------------------+---------------------+----------------------+------------+----------+--------------+
+; Type                         ; Slack ; Required Time ; Actual Time                                    ; From                ; To                   ; From Clock ; To Clock ; Failed Paths ;
++------------------------------+-------+---------------+------------------------------------------------+---------------------+----------------------+------------+----------+--------------+
+; Worst-case tsu               ; N/A   ; None          ; 3.731 ns                                       ; seed[62]            ; CA:CA_GEN[62].u_ca|Y ; --         ; clk      ; 0            ;
+; Worst-case tco               ; N/A   ; None          ; 7.990 ns                                       ; CA:CA_GEN[4].u_ca|Y ; rng_out[4]           ; clk        ; --       ; 0            ;
+; Worst-case th                ; N/A   ; None          ; -0.168 ns                                      ; seed[8]             ; CA:CA_GEN[8].u_ca|Y  ; --         ; clk      ; 0            ;
+; Clock Setup: 'clk'           ; N/A   ; None          ; Restricted to 500.00 MHz ( period = 2.000 ns ) ; CA:CA_GEN[1].u_ca|Y ; CA:CA_GEN[0].u_ca|Y  ; clk        ; clk      ; 0            ;
+; Total number of failed paths ;       ;               ;                                                ;                     ;                      ;            ;          ; 0            ;
++------------------------------+-------+---------------+------------------------------------------------+---------------------+----------------------+------------+----------+--------------+
+
+
++--------------------------------------------------------------------------------------------------------------------+
+; Timing Analyzer Settings                                                                                           ;
++---------------------------------------------------------------------+--------------------+------+----+-------------+
+; Option                                                              ; Setting            ; From ; To ; Entity Name ;
++---------------------------------------------------------------------+--------------------+------+----+-------------+
+; Device Name                                                         ; EP2S15F484C3       ;      ;    ;             ;
+; Timing Models                                                       ; Final              ;      ;    ;             ;
+; Default hold multicycle                                             ; Same as Multicycle ;      ;    ;             ;
+; Cut paths between unrelated clock domains                           ; On                 ;      ;    ;             ;
+; Cut off read during write signal paths                              ; On                 ;      ;    ;             ;
+; Cut off feedback from I/O pins                                      ; On                 ;      ;    ;             ;
+; Report Combined Fast/Slow Timing                                    ; Off                ;      ;    ;             ;
+; Ignore Clock Settings                                               ; Off                ;      ;    ;             ;
+; Analyze latches as synchronous elements                             ; On                 ;      ;    ;             ;
+; Enable Recovery/Removal analysis                                    ; Off                ;      ;    ;             ;
+; Enable Clock Latency                                                ; Off                ;      ;    ;             ;
+; Use TimeQuest Timing Analyzer                                       ; Off                ;      ;    ;             ;
+; Number of source nodes to report per destination node               ; 10                 ;      ;    ;             ;
+; Number of destination nodes to report                               ; 10                 ;      ;    ;             ;
+; Number of paths to report                                           ; 200                ;      ;    ;             ;
+; Report Minimum Timing Checks                                        ; Off                ;      ;    ;             ;
+; Use Fast Timing Models                                              ; Off                ;      ;    ;             ;
+; Report IO Paths Separately                                          ; Off                ;      ;    ;             ;
+; Perform Multicorner Analysis                                        ; On                 ;      ;    ;             ;
+; Reports the worst-case path for each clock domain and analysis      ; Off                ;      ;    ;             ;
+; Removes common clock path pessimism (CCPP) during slack computation ; Off                ;      ;    ;             ;
+; Output I/O Timing Endpoint                                          ; Near End           ;      ;    ;             ;
++---------------------------------------------------------------------+--------------------+------+----+-------------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Clock Settings Summary                                                                                                                                                             ;
++-----------------+--------------------+----------+------------------+---------------+--------------+----------+-----------------------+---------------------+--------+--------------+
+; Clock Node Name ; Clock Setting Name ; Type     ; Fmax Requirement ; Early Latency ; Late Latency ; Based on ; Multiply Base Fmax by ; Divide Base Fmax by ; Offset ; Phase offset ;
++-----------------+--------------------+----------+------------------+---------------+--------------+----------+-----------------------+---------------------+--------+--------------+
+; clk             ;                    ; User Pin ; None             ; 0.000 ns      ; 0.000 ns     ; --       ; N/A                   ; N/A                 ; N/A    ;              ;
++-----------------+--------------------+----------+------------------+---------------+--------------+----------+-----------------------+---------------------+--------+--------------+
+
+
+Parallel compilation was disabled, but you have multiple processors available. Enable parallel compilation to reduce compilation time.
++-------------------------------------+
+; Parallel Compilation                ;
++----------------------------+--------+
+; Processors                 ; Number ;
++----------------------------+--------+
+; Number detected on machine ; 4      ;
+; Maximum allowed            ; 1      ;
++----------------------------+--------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Clock Setup: 'clk'                                                                                                                                                                                                                                      ;
++-----------------------------------------+-----------------------------------------------------+----------------------+----------------------+------------+----------+-----------------------------+---------------------------+-------------------------+
+; Slack                                   ; Actual fmax (period)                                ; From                 ; To                   ; From Clock ; To Clock ; Required Setup Relationship ; Required Longest P2P Time ; Actual Longest P2P Time ;
++-----------------------------------------+-----------------------------------------------------+----------------------+----------------------+------------+----------+-----------------------------+---------------------------+-------------------------+
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[1].u_ca|Y  ; CA:CA_GEN[0].u_ca|Y  ; clk        ; clk      ; None                        ; None                      ; 1.416 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[34].u_ca|Y ; CA:CA_GEN[32].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 1.242 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[1].u_ca|Y  ; CA:CA_GEN[63].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 1.211 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[2].u_ca|Y  ; CA:CA_GEN[0].u_ca|Y  ; clk        ; clk      ; None                        ; None                      ; 1.160 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[17].u_ca|Y ; CA:CA_GEN[15].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 1.154 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[17].u_ca|Y ; CA:CA_GEN[16].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 1.154 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[0].u_ca|Y  ; CA:CA_GEN[1].u_ca|Y  ; clk        ; clk      ; None                        ; None                      ; 1.151 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[6].u_ca|Y  ; CA:CA_GEN[5].u_ca|Y  ; clk        ; clk      ; None                        ; None                      ; 1.073 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[49].u_ca|Y ; CA:CA_GEN[48].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 1.060 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[49].u_ca|Y ; CA:CA_GEN[47].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 1.060 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[41].u_ca|Y ; CA:CA_GEN[39].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.926 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[41].u_ca|Y ; CA:CA_GEN[40].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.926 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[22].u_ca|Y ; CA:CA_GEN[20].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.923 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[22].u_ca|Y ; CA:CA_GEN[21].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.923 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[39].u_ca|Y ; CA:CA_GEN[37].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.921 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[39].u_ca|Y ; CA:CA_GEN[38].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.921 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[32].u_ca|Y ; CA:CA_GEN[33].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.914 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[2].u_ca|Y  ; CA:CA_GEN[3].u_ca|Y  ; clk        ; clk      ; None                        ; None                      ; 0.917 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[27].u_ca|Y ; CA:CA_GEN[26].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.889 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[33].u_ca|Y ; CA:CA_GEN[31].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.890 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[33].u_ca|Y ; CA:CA_GEN[32].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.885 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[15].u_ca|Y ; CA:CA_GEN[13].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.866 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[15].u_ca|Y ; CA:CA_GEN[14].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.866 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[45].u_ca|Y ; CA:CA_GEN[44].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.853 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[45].u_ca|Y ; CA:CA_GEN[43].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.853 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[21].u_ca|Y ; CA:CA_GEN[19].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.832 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[26].u_ca|Y ; CA:CA_GEN[24].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.830 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[26].u_ca|Y ; CA:CA_GEN[25].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.830 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[0].u_ca|Y  ; CA:CA_GEN[63].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.829 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[57].u_ca|Y ; CA:CA_GEN[56].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.828 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[57].u_ca|Y ; CA:CA_GEN[55].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.828 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[12].u_ca|Y ; CA:CA_GEN[10].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.822 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[7].u_ca|Y  ; CA:CA_GEN[5].u_ca|Y  ; clk        ; clk      ; None                        ; None                      ; 0.820 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[7].u_ca|Y  ; CA:CA_GEN[6].u_ca|Y  ; clk        ; clk      ; None                        ; None                      ; 0.820 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[13].u_ca|Y ; CA:CA_GEN[11].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.819 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[13].u_ca|Y ; CA:CA_GEN[12].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.819 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[7].u_ca|Y  ; CA:CA_GEN[8].u_ca|Y  ; clk        ; clk      ; None                        ; None                      ; 0.818 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[13].u_ca|Y ; CA:CA_GEN[14].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.818 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[50].u_ca|Y ; CA:CA_GEN[49].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.818 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[3].u_ca|Y  ; CA:CA_GEN[1].u_ca|Y  ; clk        ; clk      ; None                        ; None                      ; 0.817 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[35].u_ca|Y ; CA:CA_GEN[33].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.816 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[35].u_ca|Y ; CA:CA_GEN[36].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.816 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[25].u_ca|Y ; CA:CA_GEN[23].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.815 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[62].u_ca|Y ; CA:CA_GEN[61].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.813 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[18].u_ca|Y ; CA:CA_GEN[17].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.812 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[55].u_ca|Y ; CA:CA_GEN[54].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.812 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[55].u_ca|Y ; CA:CA_GEN[53].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.812 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[32].u_ca|Y ; CA:CA_GEN[30].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.808 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[32].u_ca|Y ; CA:CA_GEN[31].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.808 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[10].u_ca|Y ; CA:CA_GEN[8].u_ca|Y  ; clk        ; clk      ; None                        ; None                      ; 0.804 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[29].u_ca|Y ; CA:CA_GEN[28].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.804 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[36].u_ca|Y ; CA:CA_GEN[34].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.802 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[36].u_ca|Y ; CA:CA_GEN[35].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.802 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[4].u_ca|Y  ; CA:CA_GEN[2].u_ca|Y  ; clk        ; clk      ; None                        ; None                      ; 0.801 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[4].u_ca|Y  ; CA:CA_GEN[3].u_ca|Y  ; clk        ; clk      ; None                        ; None                      ; 0.801 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[23].u_ca|Y ; CA:CA_GEN[24].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.794 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[28].u_ca|Y ; CA:CA_GEN[26].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.794 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[28].u_ca|Y ; CA:CA_GEN[27].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.794 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[63].u_ca|Y ; CA:CA_GEN[0].u_ca|Y  ; clk        ; clk      ; None                        ; None                      ; 0.790 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[16].u_ca|Y ; CA:CA_GEN[17].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.785 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[43].u_ca|Y ; CA:CA_GEN[41].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.788 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[43].u_ca|Y ; CA:CA_GEN[42].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.788 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[59].u_ca|Y ; CA:CA_GEN[58].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.787 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[59].u_ca|Y ; CA:CA_GEN[57].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.787 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[20].u_ca|Y ; CA:CA_GEN[18].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.787 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[20].u_ca|Y ; CA:CA_GEN[19].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.787 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[5].u_ca|Y  ; CA:CA_GEN[4].u_ca|Y  ; clk        ; clk      ; None                        ; None                      ; 0.786 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[63].u_ca|Y ; CA:CA_GEN[62].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.785 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[5].u_ca|Y  ; CA:CA_GEN[3].u_ca|Y  ; clk        ; clk      ; None                        ; None                      ; 0.785 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[63].u_ca|Y ; CA:CA_GEN[61].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.785 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[30].u_ca|Y ; CA:CA_GEN[28].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.784 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[30].u_ca|Y ; CA:CA_GEN[29].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.784 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[61].u_ca|Y ; CA:CA_GEN[60].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.782 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[61].u_ca|Y ; CA:CA_GEN[59].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.782 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[53].u_ca|Y ; CA:CA_GEN[52].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.781 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[53].u_ca|Y ; CA:CA_GEN[51].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.781 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[11].u_ca|Y ; CA:CA_GEN[9].u_ca|Y  ; clk        ; clk      ; None                        ; None                      ; 0.779 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[11].u_ca|Y ; CA:CA_GEN[10].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.779 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[53].u_ca|Y ; CA:CA_GEN[54].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.779 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[24].u_ca|Y ; CA:CA_GEN[22].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.771 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[24].u_ca|Y ; CA:CA_GEN[23].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.771 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[47].u_ca|Y ; CA:CA_GEN[46].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.770 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[47].u_ca|Y ; CA:CA_GEN[45].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.770 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[49].u_ca|Y ; CA:CA_GEN[50].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.769 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[9].u_ca|Y  ; CA:CA_GEN[7].u_ca|Y  ; clk        ; clk      ; None                        ; None                      ; 0.767 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[9].u_ca|Y  ; CA:CA_GEN[8].u_ca|Y  ; clk        ; clk      ; None                        ; None                      ; 0.767 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[18].u_ca|Y ; CA:CA_GEN[16].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.768 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[58].u_ca|Y ; CA:CA_GEN[57].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.740 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[8].u_ca|Y  ; CA:CA_GEN[7].u_ca|Y  ; clk        ; clk      ; None                        ; None                      ; 0.739 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[8].u_ca|Y  ; CA:CA_GEN[9].u_ca|Y  ; clk        ; clk      ; None                        ; None                      ; 0.739 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[37].u_ca|Y ; CA:CA_GEN[35].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.734 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[60].u_ca|Y ; CA:CA_GEN[58].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.730 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[29].u_ca|Y ; CA:CA_GEN[27].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.729 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[60].u_ca|Y ; CA:CA_GEN[61].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.727 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[45].u_ca|Y ; CA:CA_GEN[46].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.724 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[50].u_ca|Y ; CA:CA_GEN[48].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.727 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[48].u_ca|Y ; CA:CA_GEN[49].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.714 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[21].u_ca|Y ; CA:CA_GEN[22].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.672 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[19].u_ca|Y ; CA:CA_GEN[17].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.671 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[31].u_ca|Y ; CA:CA_GEN[29].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.669 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[0].u_ca|Y  ; CA:CA_GEN[62].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.668 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[31].u_ca|Y ; CA:CA_GEN[32].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.667 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[21].u_ca|Y ; CA:CA_GEN[20].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.666 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[52].u_ca|Y ; CA:CA_GEN[53].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.665 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[12].u_ca|Y ; CA:CA_GEN[13].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.664 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[38].u_ca|Y ; CA:CA_GEN[39].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.664 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[40].u_ca|Y ; CA:CA_GEN[41].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.664 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[40].u_ca|Y ; CA:CA_GEN[38].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.663 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[12].u_ca|Y ; CA:CA_GEN[11].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.662 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[38].u_ca|Y ; CA:CA_GEN[36].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.662 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[46].u_ca|Y ; CA:CA_GEN[44].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.661 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[19].u_ca|Y ; CA:CA_GEN[18].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.660 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[25].u_ca|Y ; CA:CA_GEN[26].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.660 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[27].u_ca|Y ; CA:CA_GEN[25].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.659 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[15].u_ca|Y ; CA:CA_GEN[16].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.658 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[50].u_ca|Y ; CA:CA_GEN[51].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.658 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[51].u_ca|Y ; CA:CA_GEN[50].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.658 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[27].u_ca|Y ; CA:CA_GEN[28].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.657 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[62].u_ca|Y ; CA:CA_GEN[63].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.656 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[48].u_ca|Y ; CA:CA_GEN[47].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.656 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[6].u_ca|Y  ; CA:CA_GEN[4].u_ca|Y  ; clk        ; clk      ; None                        ; None                      ; 0.655 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[62].u_ca|Y ; CA:CA_GEN[60].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.655 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[51].u_ca|Y ; CA:CA_GEN[49].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.654 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[56].u_ca|Y ; CA:CA_GEN[54].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.653 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[51].u_ca|Y ; CA:CA_GEN[52].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.653 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[5].u_ca|Y  ; CA:CA_GEN[6].u_ca|Y  ; clk        ; clk      ; None                        ; None                      ; 0.652 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[16].u_ca|Y ; CA:CA_GEN[14].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.651 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[58].u_ca|Y ; CA:CA_GEN[59].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.650 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[25].u_ca|Y ; CA:CA_GEN[24].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.649 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[29].u_ca|Y ; CA:CA_GEN[30].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.649 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[16].u_ca|Y ; CA:CA_GEN[15].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.648 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[30].u_ca|Y ; CA:CA_GEN[31].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.648 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[11].u_ca|Y ; CA:CA_GEN[12].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.647 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[20].u_ca|Y ; CA:CA_GEN[21].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.647 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[44].u_ca|Y ; CA:CA_GEN[45].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.646 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[44].u_ca|Y ; CA:CA_GEN[42].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.646 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[1].u_ca|Y  ; CA:CA_GEN[2].u_ca|Y  ; clk        ; clk      ; None                        ; None                      ; 0.645 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[18].u_ca|Y ; CA:CA_GEN[19].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.645 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[42].u_ca|Y ; CA:CA_GEN[40].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.645 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[44].u_ca|Y ; CA:CA_GEN[43].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.645 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[2].u_ca|Y  ; CA:CA_GEN[1].u_ca|Y  ; clk        ; clk      ; None                        ; None                      ; 0.644 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[55].u_ca|Y ; CA:CA_GEN[56].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.644 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[36].u_ca|Y ; CA:CA_GEN[37].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.644 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[4].u_ca|Y  ; CA:CA_GEN[5].u_ca|Y  ; clk        ; clk      ; None                        ; None                      ; 0.643 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[56].u_ca|Y ; CA:CA_GEN[55].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.642 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[47].u_ca|Y ; CA:CA_GEN[48].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.638 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[33].u_ca|Y ; CA:CA_GEN[34].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.635 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[34].u_ca|Y ; CA:CA_GEN[33].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.634 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[9].u_ca|Y  ; CA:CA_GEN[10].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.633 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[10].u_ca|Y ; CA:CA_GEN[9].u_ca|Y  ; clk        ; clk      ; None                        ; None                      ; 0.587 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[10].u_ca|Y ; CA:CA_GEN[11].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.586 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[41].u_ca|Y ; CA:CA_GEN[42].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.581 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[17].u_ca|Y ; CA:CA_GEN[18].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.580 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[22].u_ca|Y ; CA:CA_GEN[23].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.577 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[39].u_ca|Y ; CA:CA_GEN[40].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.575 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[58].u_ca|Y ; CA:CA_GEN[56].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.533 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[34].u_ca|Y ; CA:CA_GEN[35].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.520 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[37].u_ca|Y ; CA:CA_GEN[36].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.519 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[37].u_ca|Y ; CA:CA_GEN[38].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.519 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[60].u_ca|Y ; CA:CA_GEN[59].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.512 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[15].u_ca|Y ; CA:CA_GEN[15].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.488 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[16].u_ca|Y ; CA:CA_GEN[16].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.488 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[55].u_ca|Y ; CA:CA_GEN[55].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.488 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[17].u_ca|Y ; CA:CA_GEN[17].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.488 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[18].u_ca|Y ; CA:CA_GEN[18].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.488 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[54].u_ca|Y ; CA:CA_GEN[54].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.488 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[19].u_ca|Y ; CA:CA_GEN[19].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.488 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[20].u_ca|Y ; CA:CA_GEN[20].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.488 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[53].u_ca|Y ; CA:CA_GEN[53].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.488 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[21].u_ca|Y ; CA:CA_GEN[21].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.488 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[22].u_ca|Y ; CA:CA_GEN[22].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.488 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[52].u_ca|Y ; CA:CA_GEN[52].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.488 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[23].u_ca|Y ; CA:CA_GEN[23].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.488 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[24].u_ca|Y ; CA:CA_GEN[24].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.488 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[51].u_ca|Y ; CA:CA_GEN[51].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.488 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[25].u_ca|Y ; CA:CA_GEN[25].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.488 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[26].u_ca|Y ; CA:CA_GEN[26].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.488 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[50].u_ca|Y ; CA:CA_GEN[50].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.488 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[27].u_ca|Y ; CA:CA_GEN[27].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.488 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[28].u_ca|Y ; CA:CA_GEN[28].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.488 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[49].u_ca|Y ; CA:CA_GEN[49].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.488 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[29].u_ca|Y ; CA:CA_GEN[29].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.488 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[30].u_ca|Y ; CA:CA_GEN[30].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.488 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[48].u_ca|Y ; CA:CA_GEN[48].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.488 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[31].u_ca|Y ; CA:CA_GEN[31].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.488 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[32].u_ca|Y ; CA:CA_GEN[32].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.488 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[47].u_ca|Y ; CA:CA_GEN[47].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.488 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[33].u_ca|Y ; CA:CA_GEN[33].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.488 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[34].u_ca|Y ; CA:CA_GEN[34].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.488 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[46].u_ca|Y ; CA:CA_GEN[46].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.488 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[35].u_ca|Y ; CA:CA_GEN[35].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.488 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[36].u_ca|Y ; CA:CA_GEN[36].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.488 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[45].u_ca|Y ; CA:CA_GEN[45].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.488 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[37].u_ca|Y ; CA:CA_GEN[37].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.488 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[38].u_ca|Y ; CA:CA_GEN[38].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.488 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[44].u_ca|Y ; CA:CA_GEN[44].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.488 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[39].u_ca|Y ; CA:CA_GEN[39].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.488 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[40].u_ca|Y ; CA:CA_GEN[40].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.488 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[43].u_ca|Y ; CA:CA_GEN[43].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.488 ns                ;
+; N/A                                     ; Restricted to 500.00 MHz ( period = 2.000 ns )      ; CA:CA_GEN[41].u_ca|Y ; CA:CA_GEN[41].u_ca|Y ; clk        ; clk      ; None                        ; None                      ; 0.488 ns                ;
+; Timing analysis restricted to 200 rows. ; To change the limit use Settings (Assignments menu) ;                      ;                      ;            ;          ;                             ;                           ;                         ;
++-----------------------------------------+-----------------------------------------------------+----------------------+----------------------+------------+----------+-----------------------------+---------------------------+-------------------------+
+
+
++--------------------------------------------------------------------------------+
+; tsu                                                                            ;
++-------+--------------+------------+----------+----------------------+----------+
+; Slack ; Required tsu ; Actual tsu ; From     ; To                   ; To Clock ;
++-------+--------------+------------+----------+----------------------+----------+
+; N/A   ; None         ; 3.731 ns   ; seed[62] ; CA:CA_GEN[62].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.727 ns   ; seed[30] ; CA:CA_GEN[30].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.567 ns   ; seed[28] ; CA:CA_GEN[28].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.550 ns   ; seed[21] ; CA:CA_GEN[21].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.507 ns   ; seed[23] ; CA:CA_GEN[23].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.467 ns   ; seed[32] ; CA:CA_GEN[32].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.435 ns   ; seed[55] ; CA:CA_GEN[55].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.430 ns   ; seed[16] ; CA:CA_GEN[16].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.359 ns   ; seed[20] ; CA:CA_GEN[20].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.341 ns   ; seed[22] ; CA:CA_GEN[22].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.336 ns   ; seed[58] ; CA:CA_GEN[58].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.332 ns   ; sel      ; CA:CA_GEN[0].u_ca|Y  ; clk      ;
+; N/A   ; None         ; 3.332 ns   ; sel      ; CA:CA_GEN[63].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.332 ns   ; sel      ; CA:CA_GEN[62].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.332 ns   ; sel      ; CA:CA_GEN[61].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.332 ns   ; sel      ; CA:CA_GEN[60].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.332 ns   ; sel      ; CA:CA_GEN[59].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.332 ns   ; sel      ; CA:CA_GEN[58].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.332 ns   ; sel      ; CA:CA_GEN[57].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.332 ns   ; sel      ; CA:CA_GEN[56].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.332 ns   ; sel      ; CA:CA_GEN[55].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.332 ns   ; sel      ; CA:CA_GEN[54].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.332 ns   ; sel      ; CA:CA_GEN[53].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.332 ns   ; sel      ; CA:CA_GEN[52].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.332 ns   ; sel      ; CA:CA_GEN[51].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.332 ns   ; sel      ; CA:CA_GEN[50].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.332 ns   ; sel      ; CA:CA_GEN[49].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.295 ns   ; seed[17] ; CA:CA_GEN[17].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.272 ns   ; seed[52] ; CA:CA_GEN[52].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.251 ns   ; seed[51] ; CA:CA_GEN[51].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.238 ns   ; seed[63] ; CA:CA_GEN[63].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.235 ns   ; seed[35] ; CA:CA_GEN[35].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.232 ns   ; seed[25] ; CA:CA_GEN[25].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.227 ns   ; seed[26] ; CA:CA_GEN[26].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.218 ns   ; seed[44] ; CA:CA_GEN[44].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.189 ns   ; seed[59] ; CA:CA_GEN[59].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.185 ns   ; seed[38] ; CA:CA_GEN[38].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.174 ns   ; seed[61] ; CA:CA_GEN[61].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.160 ns   ; seed[53] ; CA:CA_GEN[53].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.154 ns   ; seed[48] ; CA:CA_GEN[48].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.150 ns   ; seed[40] ; CA:CA_GEN[40].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.149 ns   ; seed[50] ; CA:CA_GEN[50].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.148 ns   ; seed[43] ; CA:CA_GEN[43].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.147 ns   ; seed[49] ; CA:CA_GEN[49].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.121 ns   ; seed[15] ; CA:CA_GEN[15].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.106 ns   ; seed[36] ; CA:CA_GEN[36].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.102 ns   ; seed[24] ; CA:CA_GEN[24].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.089 ns   ; seed[31] ; CA:CA_GEN[31].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.073 ns   ; seed[57] ; CA:CA_GEN[57].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.027 ns   ; seed[47] ; CA:CA_GEN[47].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.024 ns   ; seed[54] ; CA:CA_GEN[54].u_ca|Y ; clk      ;
+; N/A   ; None         ; 3.013 ns   ; seed[18] ; CA:CA_GEN[18].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.925 ns   ; seed[42] ; CA:CA_GEN[42].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.896 ns   ; sel      ; CA:CA_GEN[48].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.896 ns   ; sel      ; CA:CA_GEN[47].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.896 ns   ; sel      ; CA:CA_GEN[33].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.896 ns   ; sel      ; CA:CA_GEN[34].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.896 ns   ; sel      ; CA:CA_GEN[46].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.896 ns   ; sel      ; CA:CA_GEN[35].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.896 ns   ; sel      ; CA:CA_GEN[36].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.896 ns   ; sel      ; CA:CA_GEN[45].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.896 ns   ; sel      ; CA:CA_GEN[37].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.896 ns   ; sel      ; CA:CA_GEN[38].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.896 ns   ; sel      ; CA:CA_GEN[44].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.896 ns   ; sel      ; CA:CA_GEN[39].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.896 ns   ; sel      ; CA:CA_GEN[40].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.896 ns   ; sel      ; CA:CA_GEN[43].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.896 ns   ; sel      ; CA:CA_GEN[41].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.896 ns   ; sel      ; CA:CA_GEN[42].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.894 ns   ; seed[46] ; CA:CA_GEN[46].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.876 ns   ; seed[39] ; CA:CA_GEN[39].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.853 ns   ; seed[41] ; CA:CA_GEN[41].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.831 ns   ; seed[56] ; CA:CA_GEN[56].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.827 ns   ; seed[19] ; CA:CA_GEN[19].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.813 ns   ; seed[60] ; CA:CA_GEN[60].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.812 ns   ; seed[45] ; CA:CA_GEN[45].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.770 ns   ; seed[34] ; CA:CA_GEN[34].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.764 ns   ; seed[5]  ; CA:CA_GEN[5].u_ca|Y  ; clk      ;
+; N/A   ; None         ; 2.737 ns   ; seed[3]  ; CA:CA_GEN[3].u_ca|Y  ; clk      ;
+; N/A   ; None         ; 2.731 ns   ; seed[33] ; CA:CA_GEN[33].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.707 ns   ; seed[4]  ; CA:CA_GEN[4].u_ca|Y  ; clk      ;
+; N/A   ; None         ; 2.686 ns   ; sel      ; CA:CA_GEN[17].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.686 ns   ; sel      ; CA:CA_GEN[18].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.686 ns   ; sel      ; CA:CA_GEN[19].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.686 ns   ; sel      ; CA:CA_GEN[20].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.686 ns   ; sel      ; CA:CA_GEN[21].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.686 ns   ; sel      ; CA:CA_GEN[22].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.686 ns   ; sel      ; CA:CA_GEN[23].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.686 ns   ; sel      ; CA:CA_GEN[24].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.686 ns   ; sel      ; CA:CA_GEN[25].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.686 ns   ; sel      ; CA:CA_GEN[26].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.686 ns   ; sel      ; CA:CA_GEN[27].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.686 ns   ; sel      ; CA:CA_GEN[28].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.686 ns   ; sel      ; CA:CA_GEN[29].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.686 ns   ; sel      ; CA:CA_GEN[30].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.686 ns   ; sel      ; CA:CA_GEN[31].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.686 ns   ; sel      ; CA:CA_GEN[32].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.674 ns   ; sel      ; CA:CA_GEN[1].u_ca|Y  ; clk      ;
+; N/A   ; None         ; 2.674 ns   ; sel      ; CA:CA_GEN[2].u_ca|Y  ; clk      ;
+; N/A   ; None         ; 2.674 ns   ; sel      ; CA:CA_GEN[3].u_ca|Y  ; clk      ;
+; N/A   ; None         ; 2.674 ns   ; sel      ; CA:CA_GEN[4].u_ca|Y  ; clk      ;
+; N/A   ; None         ; 2.674 ns   ; sel      ; CA:CA_GEN[5].u_ca|Y  ; clk      ;
+; N/A   ; None         ; 2.674 ns   ; sel      ; CA:CA_GEN[6].u_ca|Y  ; clk      ;
+; N/A   ; None         ; 2.674 ns   ; sel      ; CA:CA_GEN[7].u_ca|Y  ; clk      ;
+; N/A   ; None         ; 2.674 ns   ; sel      ; CA:CA_GEN[8].u_ca|Y  ; clk      ;
+; N/A   ; None         ; 2.674 ns   ; sel      ; CA:CA_GEN[9].u_ca|Y  ; clk      ;
+; N/A   ; None         ; 2.674 ns   ; sel      ; CA:CA_GEN[10].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.674 ns   ; sel      ; CA:CA_GEN[11].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.674 ns   ; sel      ; CA:CA_GEN[12].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.674 ns   ; sel      ; CA:CA_GEN[13].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.674 ns   ; sel      ; CA:CA_GEN[14].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.674 ns   ; sel      ; CA:CA_GEN[15].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.674 ns   ; sel      ; CA:CA_GEN[16].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.629 ns   ; seed[9]  ; CA:CA_GEN[9].u_ca|Y  ; clk      ;
+; N/A   ; None         ; 2.615 ns   ; seed[14] ; CA:CA_GEN[14].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.582 ns   ; seed[0]  ; CA:CA_GEN[0].u_ca|Y  ; clk      ;
+; N/A   ; None         ; 2.539 ns   ; seed[10] ; CA:CA_GEN[10].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.536 ns   ; seed[37] ; CA:CA_GEN[37].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.497 ns   ; seed[27] ; CA:CA_GEN[27].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.491 ns   ; seed[29] ; CA:CA_GEN[29].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.471 ns   ; seed[11] ; CA:CA_GEN[11].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.464 ns   ; seed[2]  ; CA:CA_GEN[2].u_ca|Y  ; clk      ;
+; N/A   ; None         ; 2.454 ns   ; seed[12] ; CA:CA_GEN[12].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.413 ns   ; seed[13] ; CA:CA_GEN[13].u_ca|Y ; clk      ;
+; N/A   ; None         ; 2.328 ns   ; seed[1]  ; CA:CA_GEN[1].u_ca|Y  ; clk      ;
+; N/A   ; None         ; 2.184 ns   ; seed[7]  ; CA:CA_GEN[7].u_ca|Y  ; clk      ;
+; N/A   ; None         ; 2.184 ns   ; seed[6]  ; CA:CA_GEN[6].u_ca|Y  ; clk      ;
+; N/A   ; None         ; 0.407 ns   ; seed[8]  ; CA:CA_GEN[8].u_ca|Y  ; clk      ;
++-------+--------------+------------+----------+----------------------+----------+
+
+
++-------------------------------------------------------------------------------------+
+; tco                                                                                 ;
++-------+--------------+------------+----------------------+-------------+------------+
+; Slack ; Required tco ; Actual tco ; From                 ; To          ; From Clock ;
++-------+--------------+------------+----------------------+-------------+------------+
+; N/A   ; None         ; 7.990 ns   ; CA:CA_GEN[4].u_ca|Y  ; rng_out[4]  ; clk        ;
+; N/A   ; None         ; 7.223 ns   ; CA:CA_GEN[32].u_ca|Y ; rng_out[32] ; clk        ;
+; N/A   ; None         ; 7.070 ns   ; CA:CA_GEN[29].u_ca|Y ; rng_out[29] ; clk        ;
+; N/A   ; None         ; 7.034 ns   ; CA:CA_GEN[8].u_ca|Y  ; rng_out[8]  ; clk        ;
+; N/A   ; None         ; 6.846 ns   ; CA:CA_GEN[2].u_ca|Y  ; rng_out[2]  ; clk        ;
+; N/A   ; None         ; 6.809 ns   ; CA:CA_GEN[61].u_ca|Y ; rng_out[61] ; clk        ;
+; N/A   ; None         ; 6.809 ns   ; CA:CA_GEN[28].u_ca|Y ; rng_out[28] ; clk        ;
+; N/A   ; None         ; 6.809 ns   ; CA:CA_GEN[5].u_ca|Y  ; rng_out[5]  ; clk        ;
+; N/A   ; None         ; 6.779 ns   ; CA:CA_GEN[57].u_ca|Y ; rng_out[57] ; clk        ;
+; N/A   ; None         ; 6.692 ns   ; CA:CA_GEN[62].u_ca|Y ; rng_out[62] ; clk        ;
+; N/A   ; None         ; 6.688 ns   ; CA:CA_GEN[40].u_ca|Y ; rng_out[40] ; clk        ;
+; N/A   ; None         ; 6.573 ns   ; CA:CA_GEN[37].u_ca|Y ; rng_out[37] ; clk        ;
+; N/A   ; None         ; 6.558 ns   ; CA:CA_GEN[7].u_ca|Y  ; rng_out[7]  ; clk        ;
+; N/A   ; None         ; 6.531 ns   ; CA:CA_GEN[14].u_ca|Y ; rng_out[14] ; clk        ;
+; N/A   ; None         ; 6.527 ns   ; CA:CA_GEN[11].u_ca|Y ; rng_out[11] ; clk        ;
+; N/A   ; None         ; 6.521 ns   ; CA:CA_GEN[43].u_ca|Y ; rng_out[43] ; clk        ;
+; N/A   ; None         ; 6.509 ns   ; CA:CA_GEN[36].u_ca|Y ; rng_out[36] ; clk        ;
+; N/A   ; None         ; 6.504 ns   ; CA:CA_GEN[47].u_ca|Y ; rng_out[47] ; clk        ;
+; N/A   ; None         ; 6.499 ns   ; CA:CA_GEN[56].u_ca|Y ; rng_out[56] ; clk        ;
+; N/A   ; None         ; 6.490 ns   ; CA:CA_GEN[44].u_ca|Y ; rng_out[44] ; clk        ;
+; N/A   ; None         ; 6.486 ns   ; CA:CA_GEN[17].u_ca|Y ; rng_out[17] ; clk        ;
+; N/A   ; None         ; 6.449 ns   ; CA:CA_GEN[23].u_ca|Y ; rng_out[23] ; clk        ;
+; N/A   ; None         ; 6.442 ns   ; CA:CA_GEN[13].u_ca|Y ; rng_out[13] ; clk        ;
+; N/A   ; None         ; 6.401 ns   ; CA:CA_GEN[48].u_ca|Y ; rng_out[48] ; clk        ;
+; N/A   ; None         ; 6.367 ns   ; CA:CA_GEN[19].u_ca|Y ; rng_out[19] ; clk        ;
+; N/A   ; None         ; 6.367 ns   ; CA:CA_GEN[12].u_ca|Y ; rng_out[12] ; clk        ;
+; N/A   ; None         ; 6.346 ns   ; CA:CA_GEN[16].u_ca|Y ; rng_out[16] ; clk        ;
+; N/A   ; None         ; 6.336 ns   ; CA:CA_GEN[58].u_ca|Y ; rng_out[58] ; clk        ;
+; N/A   ; None         ; 6.327 ns   ; CA:CA_GEN[45].u_ca|Y ; rng_out[45] ; clk        ;
+; N/A   ; None         ; 6.312 ns   ; CA:CA_GEN[18].u_ca|Y ; rng_out[18] ; clk        ;
+; N/A   ; None         ; 6.307 ns   ; CA:CA_GEN[52].u_ca|Y ; rng_out[52] ; clk        ;
+; N/A   ; None         ; 6.294 ns   ; CA:CA_GEN[46].u_ca|Y ; rng_out[46] ; clk        ;
+; N/A   ; None         ; 6.284 ns   ; CA:CA_GEN[59].u_ca|Y ; rng_out[59] ; clk        ;
+; N/A   ; None         ; 6.278 ns   ; CA:CA_GEN[54].u_ca|Y ; rng_out[54] ; clk        ;
+; N/A   ; None         ; 6.270 ns   ; CA:CA_GEN[27].u_ca|Y ; rng_out[27] ; clk        ;
+; N/A   ; None         ; 6.255 ns   ; CA:CA_GEN[41].u_ca|Y ; rng_out[41] ; clk        ;
+; N/A   ; None         ; 6.179 ns   ; CA:CA_GEN[49].u_ca|Y ; rng_out[49] ; clk        ;
+; N/A   ; None         ; 6.078 ns   ; CA:CA_GEN[38].u_ca|Y ; rng_out[38] ; clk        ;
+; N/A   ; None         ; 6.070 ns   ; CA:CA_GEN[63].u_ca|Y ; rng_out[63] ; clk        ;
+; N/A   ; None         ; 6.010 ns   ; CA:CA_GEN[15].u_ca|Y ; rng_out[15] ; clk        ;
+; N/A   ; None         ; 6.003 ns   ; CA:CA_GEN[21].u_ca|Y ; rng_out[21] ; clk        ;
+; N/A   ; None         ; 6.002 ns   ; CA:CA_GEN[30].u_ca|Y ; rng_out[30] ; clk        ;
+; N/A   ; None         ; 5.968 ns   ; CA:CA_GEN[20].u_ca|Y ; rng_out[20] ; clk        ;
+; N/A   ; None         ; 5.936 ns   ; CA:CA_GEN[25].u_ca|Y ; rng_out[25] ; clk        ;
+; N/A   ; None         ; 5.929 ns   ; CA:CA_GEN[26].u_ca|Y ; rng_out[26] ; clk        ;
+; N/A   ; None         ; 5.910 ns   ; CA:CA_GEN[0].u_ca|Y  ; rng_out[0]  ; clk        ;
+; N/A   ; None         ; 5.909 ns   ; CA:CA_GEN[55].u_ca|Y ; rng_out[55] ; clk        ;
+; N/A   ; None         ; 5.880 ns   ; CA:CA_GEN[53].u_ca|Y ; rng_out[53] ; clk        ;
+; N/A   ; None         ; 5.873 ns   ; CA:CA_GEN[6].u_ca|Y  ; rng_out[6]  ; clk        ;
+; N/A   ; None         ; 5.836 ns   ; CA:CA_GEN[50].u_ca|Y ; rng_out[50] ; clk        ;
+; N/A   ; None         ; 5.816 ns   ; CA:CA_GEN[33].u_ca|Y ; rng_out[33] ; clk        ;
+; N/A   ; None         ; 5.802 ns   ; CA:CA_GEN[24].u_ca|Y ; rng_out[24] ; clk        ;
+; N/A   ; None         ; 5.796 ns   ; CA:CA_GEN[60].u_ca|Y ; rng_out[60] ; clk        ;
+; N/A   ; None         ; 5.786 ns   ; CA:CA_GEN[31].u_ca|Y ; rng_out[31] ; clk        ;
+; N/A   ; None         ; 5.769 ns   ; CA:CA_GEN[9].u_ca|Y  ; rng_out[9]  ; clk        ;
+; N/A   ; None         ; 5.692 ns   ; CA:CA_GEN[3].u_ca|Y  ; rng_out[3]  ; clk        ;
+; N/A   ; None         ; 5.649 ns   ; CA:CA_GEN[42].u_ca|Y ; rng_out[42] ; clk        ;
+; N/A   ; None         ; 5.628 ns   ; CA:CA_GEN[51].u_ca|Y ; rng_out[51] ; clk        ;
+; N/A   ; None         ; 5.608 ns   ; CA:CA_GEN[39].u_ca|Y ; rng_out[39] ; clk        ;
+; N/A   ; None         ; 5.585 ns   ; CA:CA_GEN[35].u_ca|Y ; rng_out[35] ; clk        ;
+; N/A   ; None         ; 5.437 ns   ; CA:CA_GEN[34].u_ca|Y ; rng_out[34] ; clk        ;
+; N/A   ; None         ; 5.371 ns   ; CA:CA_GEN[10].u_ca|Y ; rng_out[10] ; clk        ;
+; N/A   ; None         ; 5.295 ns   ; CA:CA_GEN[22].u_ca|Y ; rng_out[22] ; clk        ;
+; N/A   ; None         ; 5.046 ns   ; CA:CA_GEN[1].u_ca|Y  ; rng_out[1]  ; clk        ;
++-------+--------------+------------+----------------------+-------------+------------+
+
+
++--------------------------------------------------------------------------------------+
+; th                                                                                   ;
++---------------+-------------+-----------+----------+----------------------+----------+
+; Minimum Slack ; Required th ; Actual th ; From     ; To                   ; To Clock ;
++---------------+-------------+-----------+----------+----------------------+----------+
+; N/A           ; None        ; -0.168 ns ; seed[8]  ; CA:CA_GEN[8].u_ca|Y  ; clk      ;
+; N/A           ; None        ; -1.945 ns ; seed[7]  ; CA:CA_GEN[7].u_ca|Y  ; clk      ;
+; N/A           ; None        ; -1.945 ns ; seed[6]  ; CA:CA_GEN[6].u_ca|Y  ; clk      ;
+; N/A           ; None        ; -2.089 ns ; seed[1]  ; CA:CA_GEN[1].u_ca|Y  ; clk      ;
+; N/A           ; None        ; -2.174 ns ; seed[13] ; CA:CA_GEN[13].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.215 ns ; seed[12] ; CA:CA_GEN[12].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.225 ns ; seed[2]  ; CA:CA_GEN[2].u_ca|Y  ; clk      ;
+; N/A           ; None        ; -2.232 ns ; seed[11] ; CA:CA_GEN[11].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.252 ns ; seed[29] ; CA:CA_GEN[29].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.258 ns ; seed[27] ; CA:CA_GEN[27].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.297 ns ; seed[37] ; CA:CA_GEN[37].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.300 ns ; seed[10] ; CA:CA_GEN[10].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.343 ns ; seed[0]  ; CA:CA_GEN[0].u_ca|Y  ; clk      ;
+; N/A           ; None        ; -2.376 ns ; seed[14] ; CA:CA_GEN[14].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.390 ns ; seed[9]  ; CA:CA_GEN[9].u_ca|Y  ; clk      ;
+; N/A           ; None        ; -2.435 ns ; sel      ; CA:CA_GEN[1].u_ca|Y  ; clk      ;
+; N/A           ; None        ; -2.435 ns ; sel      ; CA:CA_GEN[2].u_ca|Y  ; clk      ;
+; N/A           ; None        ; -2.435 ns ; sel      ; CA:CA_GEN[3].u_ca|Y  ; clk      ;
+; N/A           ; None        ; -2.435 ns ; sel      ; CA:CA_GEN[4].u_ca|Y  ; clk      ;
+; N/A           ; None        ; -2.435 ns ; sel      ; CA:CA_GEN[5].u_ca|Y  ; clk      ;
+; N/A           ; None        ; -2.435 ns ; sel      ; CA:CA_GEN[6].u_ca|Y  ; clk      ;
+; N/A           ; None        ; -2.435 ns ; sel      ; CA:CA_GEN[7].u_ca|Y  ; clk      ;
+; N/A           ; None        ; -2.435 ns ; sel      ; CA:CA_GEN[8].u_ca|Y  ; clk      ;
+; N/A           ; None        ; -2.435 ns ; sel      ; CA:CA_GEN[9].u_ca|Y  ; clk      ;
+; N/A           ; None        ; -2.435 ns ; sel      ; CA:CA_GEN[10].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.435 ns ; sel      ; CA:CA_GEN[11].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.435 ns ; sel      ; CA:CA_GEN[12].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.435 ns ; sel      ; CA:CA_GEN[13].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.435 ns ; sel      ; CA:CA_GEN[14].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.435 ns ; sel      ; CA:CA_GEN[15].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.435 ns ; sel      ; CA:CA_GEN[16].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.447 ns ; sel      ; CA:CA_GEN[17].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.447 ns ; sel      ; CA:CA_GEN[18].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.447 ns ; sel      ; CA:CA_GEN[19].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.447 ns ; sel      ; CA:CA_GEN[20].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.447 ns ; sel      ; CA:CA_GEN[21].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.447 ns ; sel      ; CA:CA_GEN[22].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.447 ns ; sel      ; CA:CA_GEN[23].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.447 ns ; sel      ; CA:CA_GEN[24].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.447 ns ; sel      ; CA:CA_GEN[25].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.447 ns ; sel      ; CA:CA_GEN[26].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.447 ns ; sel      ; CA:CA_GEN[27].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.447 ns ; sel      ; CA:CA_GEN[28].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.447 ns ; sel      ; CA:CA_GEN[29].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.447 ns ; sel      ; CA:CA_GEN[30].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.447 ns ; sel      ; CA:CA_GEN[31].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.447 ns ; sel      ; CA:CA_GEN[32].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.468 ns ; seed[4]  ; CA:CA_GEN[4].u_ca|Y  ; clk      ;
+; N/A           ; None        ; -2.492 ns ; seed[33] ; CA:CA_GEN[33].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.498 ns ; seed[3]  ; CA:CA_GEN[3].u_ca|Y  ; clk      ;
+; N/A           ; None        ; -2.525 ns ; seed[5]  ; CA:CA_GEN[5].u_ca|Y  ; clk      ;
+; N/A           ; None        ; -2.531 ns ; seed[34] ; CA:CA_GEN[34].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.573 ns ; seed[45] ; CA:CA_GEN[45].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.574 ns ; seed[60] ; CA:CA_GEN[60].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.588 ns ; seed[19] ; CA:CA_GEN[19].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.592 ns ; seed[56] ; CA:CA_GEN[56].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.614 ns ; seed[41] ; CA:CA_GEN[41].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.637 ns ; seed[39] ; CA:CA_GEN[39].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.655 ns ; seed[46] ; CA:CA_GEN[46].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.657 ns ; sel      ; CA:CA_GEN[48].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.657 ns ; sel      ; CA:CA_GEN[47].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.657 ns ; sel      ; CA:CA_GEN[33].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.657 ns ; sel      ; CA:CA_GEN[34].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.657 ns ; sel      ; CA:CA_GEN[46].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.657 ns ; sel      ; CA:CA_GEN[35].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.657 ns ; sel      ; CA:CA_GEN[36].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.657 ns ; sel      ; CA:CA_GEN[45].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.657 ns ; sel      ; CA:CA_GEN[37].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.657 ns ; sel      ; CA:CA_GEN[38].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.657 ns ; sel      ; CA:CA_GEN[44].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.657 ns ; sel      ; CA:CA_GEN[39].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.657 ns ; sel      ; CA:CA_GEN[40].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.657 ns ; sel      ; CA:CA_GEN[43].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.657 ns ; sel      ; CA:CA_GEN[41].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.657 ns ; sel      ; CA:CA_GEN[42].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.686 ns ; seed[42] ; CA:CA_GEN[42].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.774 ns ; seed[18] ; CA:CA_GEN[18].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.785 ns ; seed[54] ; CA:CA_GEN[54].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.788 ns ; seed[47] ; CA:CA_GEN[47].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.834 ns ; seed[57] ; CA:CA_GEN[57].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.850 ns ; seed[31] ; CA:CA_GEN[31].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.863 ns ; seed[24] ; CA:CA_GEN[24].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.867 ns ; seed[36] ; CA:CA_GEN[36].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.882 ns ; seed[15] ; CA:CA_GEN[15].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.908 ns ; seed[49] ; CA:CA_GEN[49].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.909 ns ; seed[43] ; CA:CA_GEN[43].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.910 ns ; seed[50] ; CA:CA_GEN[50].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.911 ns ; seed[40] ; CA:CA_GEN[40].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.915 ns ; seed[48] ; CA:CA_GEN[48].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.921 ns ; seed[53] ; CA:CA_GEN[53].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.935 ns ; seed[61] ; CA:CA_GEN[61].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.946 ns ; seed[38] ; CA:CA_GEN[38].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.950 ns ; seed[59] ; CA:CA_GEN[59].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.979 ns ; seed[44] ; CA:CA_GEN[44].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.988 ns ; seed[26] ; CA:CA_GEN[26].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.993 ns ; seed[25] ; CA:CA_GEN[25].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.996 ns ; seed[35] ; CA:CA_GEN[35].u_ca|Y ; clk      ;
+; N/A           ; None        ; -2.999 ns ; seed[63] ; CA:CA_GEN[63].u_ca|Y ; clk      ;
+; N/A           ; None        ; -3.012 ns ; seed[51] ; CA:CA_GEN[51].u_ca|Y ; clk      ;
+; N/A           ; None        ; -3.033 ns ; seed[52] ; CA:CA_GEN[52].u_ca|Y ; clk      ;
+; N/A           ; None        ; -3.056 ns ; seed[17] ; CA:CA_GEN[17].u_ca|Y ; clk      ;
+; N/A           ; None        ; -3.093 ns ; sel      ; CA:CA_GEN[0].u_ca|Y  ; clk      ;
+; N/A           ; None        ; -3.093 ns ; sel      ; CA:CA_GEN[63].u_ca|Y ; clk      ;
+; N/A           ; None        ; -3.093 ns ; sel      ; CA:CA_GEN[62].u_ca|Y ; clk      ;
+; N/A           ; None        ; -3.093 ns ; sel      ; CA:CA_GEN[61].u_ca|Y ; clk      ;
+; N/A           ; None        ; -3.093 ns ; sel      ; CA:CA_GEN[60].u_ca|Y ; clk      ;
+; N/A           ; None        ; -3.093 ns ; sel      ; CA:CA_GEN[59].u_ca|Y ; clk      ;
+; N/A           ; None        ; -3.093 ns ; sel      ; CA:CA_GEN[58].u_ca|Y ; clk      ;
+; N/A           ; None        ; -3.093 ns ; sel      ; CA:CA_GEN[57].u_ca|Y ; clk      ;
+; N/A           ; None        ; -3.093 ns ; sel      ; CA:CA_GEN[56].u_ca|Y ; clk      ;
+; N/A           ; None        ; -3.093 ns ; sel      ; CA:CA_GEN[55].u_ca|Y ; clk      ;
+; N/A           ; None        ; -3.093 ns ; sel      ; CA:CA_GEN[54].u_ca|Y ; clk      ;
+; N/A           ; None        ; -3.093 ns ; sel      ; CA:CA_GEN[53].u_ca|Y ; clk      ;
+; N/A           ; None        ; -3.093 ns ; sel      ; CA:CA_GEN[52].u_ca|Y ; clk      ;
+; N/A           ; None        ; -3.093 ns ; sel      ; CA:CA_GEN[51].u_ca|Y ; clk      ;
+; N/A           ; None        ; -3.093 ns ; sel      ; CA:CA_GEN[50].u_ca|Y ; clk      ;
+; N/A           ; None        ; -3.093 ns ; sel      ; CA:CA_GEN[49].u_ca|Y ; clk      ;
+; N/A           ; None        ; -3.097 ns ; seed[58] ; CA:CA_GEN[58].u_ca|Y ; clk      ;
+; N/A           ; None        ; -3.102 ns ; seed[22] ; CA:CA_GEN[22].u_ca|Y ; clk      ;
+; N/A           ; None        ; -3.120 ns ; seed[20] ; CA:CA_GEN[20].u_ca|Y ; clk      ;
+; N/A           ; None        ; -3.191 ns ; seed[16] ; CA:CA_GEN[16].u_ca|Y ; clk      ;
+; N/A           ; None        ; -3.196 ns ; seed[55] ; CA:CA_GEN[55].u_ca|Y ; clk      ;
+; N/A           ; None        ; -3.228 ns ; seed[32] ; CA:CA_GEN[32].u_ca|Y ; clk      ;
+; N/A           ; None        ; -3.268 ns ; seed[23] ; CA:CA_GEN[23].u_ca|Y ; clk      ;
+; N/A           ; None        ; -3.311 ns ; seed[21] ; CA:CA_GEN[21].u_ca|Y ; clk      ;
+; N/A           ; None        ; -3.328 ns ; seed[28] ; CA:CA_GEN[28].u_ca|Y ; clk      ;
+; N/A           ; None        ; -3.488 ns ; seed[30] ; CA:CA_GEN[30].u_ca|Y ; clk      ;
+; N/A           ; None        ; -3.492 ns ; seed[62] ; CA:CA_GEN[62].u_ca|Y ; clk      ;
++---------------+-------------+-----------+----------+----------------------+----------+
+
+
++--------------------------+
+; Timing Analyzer Messages ;
++--------------------------+
+Info: *******************************************************************
+Info: Running Quartus II Classic Timing Analyzer
+    Info: Version 9.0 Build 235 06/17/2009 Service Pack 2 SJ Web Edition
+    Info: Processing started: Thu Jun 04 21:26:24 2026
+Info: Command: quartus_tan --read_settings_files=off --write_settings_files=off Lab4_verilog1 -c Lab4_verilog1 --timing_analysis_only
+Warning: Found pins functioning as undefined clocks and/or memory enables
+    Info: Assuming node "clk" is an undefined clock
+Info: Clock "clk" Internal fmax is restricted to 500.0 MHz between source register "CA:CA_GEN[1].u_ca|Y" and destination register "CA:CA_GEN[0].u_ca|Y"
+    Info: fmax restricted to clock pin edge rate 2.0 ns. Expand message to see actual delay path.
+        Info: + Longest register to register delay is 1.416 ns
+            Info: 1: + IC(0.000 ns) + CELL(0.000 ns) = 0.000 ns; Loc. = LCFF_X39_Y19_N19; Fanout = 5; REG Node = 'CA:CA_GEN[1].u_ca|Y'
+            Info: 2: + IC(1.033 ns) + CELL(0.228 ns) = 1.261 ns; Loc. = LCCOMB_X31_Y18_N16; Fanout = 1; COMB Node = 'CA:CA_GEN[0].u_ca|WideOr0~0'
+            Info: 3: + IC(0.000 ns) + CELL(0.155 ns) = 1.416 ns; Loc. = LCFF_X31_Y18_N17; Fanout = 5; REG Node = 'CA:CA_GEN[0].u_ca|Y'
+            Info: Total cell delay = 0.383 ns ( 27.05 % )
+            Info: Total interconnect delay = 1.033 ns ( 72.95 % )
+        Info: - Smallest clock skew is -0.016 ns
+            Info: + Shortest clock path from clock "clk" to destination register is 2.469 ns
+                Info: 1: + IC(0.000 ns) + CELL(0.854 ns) = 0.854 ns; Loc. = PIN_N20; Fanout = 1; CLK Node = 'clk'
+                Info: 2: + IC(0.343 ns) + CELL(0.000 ns) = 1.197 ns; Loc. = CLKCTRL_G3; Fanout = 64; COMB Node = 'clk~clkctrl'
+                Info: 3: + IC(0.654 ns) + CELL(0.618 ns) = 2.469 ns; Loc. = LCFF_X31_Y18_N17; Fanout = 5; REG Node = 'CA:CA_GEN[0].u_ca|Y'
+                Info: Total cell delay = 1.472 ns ( 59.62 % )
+                Info: Total interconnect delay = 0.997 ns ( 40.38 % )
+            Info: - Longest clock path from clock "clk" to source register is 2.485 ns
+                Info: 1: + IC(0.000 ns) + CELL(0.854 ns) = 0.854 ns; Loc. = PIN_N20; Fanout = 1; CLK Node = 'clk'
+                Info: 2: + IC(0.343 ns) + CELL(0.000 ns) = 1.197 ns; Loc. = CLKCTRL_G3; Fanout = 64; COMB Node = 'clk~clkctrl'
+                Info: 3: + IC(0.670 ns) + CELL(0.618 ns) = 2.485 ns; Loc. = LCFF_X39_Y19_N19; Fanout = 5; REG Node = 'CA:CA_GEN[1].u_ca|Y'
+                Info: Total cell delay = 1.472 ns ( 59.24 % )
+                Info: Total interconnect delay = 1.013 ns ( 40.76 % )
+        Info: + Micro clock to output delay of source is 0.094 ns
+        Info: + Micro setup delay of destination is 0.090 ns
+Info: tsu for register "CA:CA_GEN[62].u_ca|Y" (data pin = "seed[62]", clock pin = "clk") is 3.731 ns
+    Info: + Longest pin to register delay is 6.110 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.830 ns) = 0.830 ns; Loc. = PIN_R22; Fanout = 1; PIN Node = 'seed[62]'
+        Info: 2: + IC(4.971 ns) + CELL(0.309 ns) = 6.110 ns; Loc. = LCFF_X31_Y18_N13; Fanout = 5; REG Node = 'CA:CA_GEN[62].u_ca|Y'
+        Info: Total cell delay = 1.139 ns ( 18.64 % )
+        Info: Total interconnect delay = 4.971 ns ( 81.36 % )
+    Info: + Micro setup delay of destination is 0.090 ns
+    Info: - Shortest clock path from clock "clk" to destination register is 2.469 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.854 ns) = 0.854 ns; Loc. = PIN_N20; Fanout = 1; CLK Node = 'clk'
+        Info: 2: + IC(0.343 ns) + CELL(0.000 ns) = 1.197 ns; Loc. = CLKCTRL_G3; Fanout = 64; COMB Node = 'clk~clkctrl'
+        Info: 3: + IC(0.654 ns) + CELL(0.618 ns) = 2.469 ns; Loc. = LCFF_X31_Y18_N13; Fanout = 5; REG Node = 'CA:CA_GEN[62].u_ca|Y'
+        Info: Total cell delay = 1.472 ns ( 59.62 % )
+        Info: Total interconnect delay = 0.997 ns ( 40.38 % )
+Info: tco from clock "clk" to destination pin "rng_out[4]" through register "CA:CA_GEN[4].u_ca|Y" is 7.990 ns
+    Info: + Longest clock path from clock "clk" to source register is 2.485 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.854 ns) = 0.854 ns; Loc. = PIN_N20; Fanout = 1; CLK Node = 'clk'
+        Info: 2: + IC(0.343 ns) + CELL(0.000 ns) = 1.197 ns; Loc. = CLKCTRL_G3; Fanout = 64; COMB Node = 'clk~clkctrl'
+        Info: 3: + IC(0.670 ns) + CELL(0.618 ns) = 2.485 ns; Loc. = LCFF_X39_Y19_N17; Fanout = 5; REG Node = 'CA:CA_GEN[4].u_ca|Y'
+        Info: Total cell delay = 1.472 ns ( 59.24 % )
+        Info: Total interconnect delay = 1.013 ns ( 40.76 % )
+    Info: + Micro clock to output delay of source is 0.094 ns
+    Info: + Longest register to pin delay is 5.411 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.000 ns) = 0.000 ns; Loc. = LCFF_X39_Y19_N17; Fanout = 5; REG Node = 'CA:CA_GEN[4].u_ca|Y'
+        Info: 2: + IC(3.307 ns) + CELL(2.104 ns) = 5.411 ns; Loc. = PIN_N16; Fanout = 0; PIN Node = 'rng_out[4]'
+        Info: Total cell delay = 2.104 ns ( 38.88 % )
+        Info: Total interconnect delay = 3.307 ns ( 61.12 % )
+Info: th for register "CA:CA_GEN[8].u_ca|Y" (data pin = "seed[8]", clock pin = "clk") is -0.168 ns
+    Info: + Longest clock path from clock "clk" to destination register is 2.485 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.854 ns) = 0.854 ns; Loc. = PIN_N20; Fanout = 1; CLK Node = 'clk'
+        Info: 2: + IC(0.343 ns) + CELL(0.000 ns) = 1.197 ns; Loc. = CLKCTRL_G3; Fanout = 64; COMB Node = 'clk~clkctrl'
+        Info: 3: + IC(0.670 ns) + CELL(0.618 ns) = 2.485 ns; Loc. = LCFF_X39_Y19_N15; Fanout = 5; REG Node = 'CA:CA_GEN[8].u_ca|Y'
+        Info: Total cell delay = 1.472 ns ( 59.24 % )
+        Info: Total interconnect delay = 1.013 ns ( 40.76 % )
+    Info: + Micro hold delay of destination is 0.149 ns
+    Info: - Shortest pin to register delay is 2.802 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.864 ns) = 0.864 ns; Loc. = PIN_N1; Fanout = 1; PIN Node = 'seed[8]'
+        Info: 2: + IC(1.629 ns) + CELL(0.309 ns) = 2.802 ns; Loc. = LCFF_X39_Y19_N15; Fanout = 5; REG Node = 'CA:CA_GEN[8].u_ca|Y'
+        Info: Total cell delay = 1.173 ns ( 41.86 % )
+        Info: Total interconnect delay = 1.629 ns ( 58.14 % )
+Info: Quartus II Classic Timing Analyzer was successful. 0 errors, 1 warning
+    Info: Peak virtual memory: 212 megabytes
+    Info: Processing ended: Thu Jun 04 21:26:25 2026
+    Info: Elapsed time: 00:00:01
+    Info: Total CPU time (on all processors): 00:00:01
+
+

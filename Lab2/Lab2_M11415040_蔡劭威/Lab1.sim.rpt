@@ -1,0 +1,273 @@
+Simulator report for Lab1
+Fri May 08 23:45:43 2026
+Quartus II Version 9.0 Build 235 06/17/2009 Service Pack 2 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Simulator Summary
+  3. Simulator Settings
+  4. Simulation Waveforms
+  5. Coverage Summary
+  6. Complete 1/0-Value Coverage
+  7. Missing 1-Value Coverage
+  8. Missing 0-Value Coverage
+  9. Simulator INI Usage
+ 10. Simulator Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2009 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++--------------------------------------------+
+; Simulator Summary                          ;
++-----------------------------+--------------+
+; Type                        ; Value        ;
++-----------------------------+--------------+
+; Simulation Start Time       ; 0 ps         ;
+; Simulation End Time         ; 1.0 us       ;
+; Simulation Netlist Size     ; 77 nodes     ;
+; Simulation Coverage         ;      46.25 % ;
+; Total Number of Transitions ; 184          ;
+; Simulation Breakpoints      ; 0            ;
+; Family                      ; Stratix II   ;
+; Device                      ; EP2S15F484C3 ;
++-----------------------------+--------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------+
+; Simulator Settings                                                                                                      ;
++--------------------------------------------------------------------------------------------+------------+---------------+
+; Option                                                                                     ; Setting    ; Default Value ;
++--------------------------------------------------------------------------------------------+------------+---------------+
+; Simulation mode                                                                            ; Timing     ; Timing        ;
+; Start time                                                                                 ; 0 ns       ; 0 ns          ;
+; Simulation results format                                                                  ; CVWF       ;               ;
+; Add pins automatically to simulation output waveforms                                      ; On         ; On            ;
+; Check outputs                                                                              ; Off        ; Off           ;
+; Report simulation coverage                                                                 ; On         ; On            ;
+; Display complete 1/0 value coverage report                                                 ; On         ; On            ;
+; Display missing 1-value coverage report                                                    ; On         ; On            ;
+; Display missing 0-value coverage report                                                    ; On         ; On            ;
+; Detect setup and hold time violations                                                      ; Off        ; Off           ;
+; Detect glitches                                                                            ; Off        ; Off           ;
+; Disable timing delays in Timing Simulation                                                 ; Off        ; Off           ;
+; Generate Signal Activity File                                                              ; Off        ; Off           ;
+; Generate VCD File for PowerPlay Power Analyzer                                             ; Off        ; Off           ;
+; Group bus channels in simulation results                                                   ; Off        ; Off           ;
+; Preserve fewer signal transitions to reduce memory requirements                            ; On         ; On            ;
+; Trigger vector comparison with the specified mode                                          ; INPUT_EDGE ; INPUT_EDGE    ;
+; Disable setup and hold time violations detection in input registers of bi-directional pins ; Off        ; Off           ;
+; Overwrite Waveform Inputs With Simulation Outputs                                          ; Off        ;               ;
+; Perform Glitch Filtering in Timing Simulation                                              ; Auto       ; Auto          ;
++--------------------------------------------------------------------------------------------+------------+---------------+
+
+
++----------------------+
+; Simulation Waveforms ;
++----------------------+
+Waveform report data cannot be output to ASCII.
+Please use Quartus II to view the waveform report data.
+
+
++--------------------------------------------------------------------+
+; Coverage Summary                                                   ;
++-----------------------------------------------------+--------------+
+; Type                                                ; Value        ;
++-----------------------------------------------------+--------------+
+; Total coverage as a percentage                      ;      46.25 % ;
+; Total nodes checked                                 ; 77           ;
+; Total output ports checked                          ; 80           ;
+; Total output ports with complete 1/0-value coverage ; 37           ;
+; Total output ports with no 1/0-value coverage       ; 32           ;
+; Total output ports with no 1-value coverage         ; 33           ;
+; Total output ports with no 0-value coverage         ; 42           ;
++-----------------------------------------------------+--------------+
+
+
+The following table displays output ports that toggle between 1 and 0 during simulation.
++----------------------------------------------------------------------------------------------+
+; Complete 1/0-Value Coverage                                                                  ;
++-------------------------------------+-------------------------------------+------------------+
+; Node Name                           ; Output Port Name                    ; Output Port Type ;
++-------------------------------------+-------------------------------------+------------------+
+; |VHDL_Lab2|VHDL_Lab1:U1|Add0~1      ; |VHDL_Lab2|VHDL_Lab1:U1|Add0~1      ; sumout           ;
+; |VHDL_Lab2|VHDL_Lab1:U1|Add0~1      ; |VHDL_Lab2|VHDL_Lab1:U1|Add0~2      ; cout             ;
+; |VHDL_Lab2|VHDL_Lab1:U1|Add0~5      ; |VHDL_Lab2|VHDL_Lab1:U1|Add0~5      ; sumout           ;
+; |VHDL_Lab2|VHDL_Lab1:U1|Add0~5      ; |VHDL_Lab2|VHDL_Lab1:U1|Add0~6      ; cout             ;
+; |VHDL_Lab2|VHDL_Lab1:U1|Add0~9      ; |VHDL_Lab2|VHDL_Lab1:U1|Add0~9      ; sumout           ;
+; |VHDL_Lab2|VHDL_Lab1:U1|Add0~9      ; |VHDL_Lab2|VHDL_Lab1:U1|Add0~10     ; cout             ;
+; |VHDL_Lab2|VHDL_Lab1:U1|Add0~13     ; |VHDL_Lab2|VHDL_Lab1:U1|Add0~13     ; sumout           ;
+; |VHDL_Lab2|Reg_1[0]                 ; |VHDL_Lab2|Reg_1[0]                 ; regout           ;
+; |VHDL_Lab2|Reg_2[0]                 ; |VHDL_Lab2|Reg_2[0]                 ; regout           ;
+; |VHDL_Lab2|VHDL_Lab1:U1|Y[0]~12     ; |VHDL_Lab2|VHDL_Lab1:U1|Y[0]~12     ; combout          ;
+; |VHDL_Lab2|VHDL_Lab1:U1|Y[0]~13     ; |VHDL_Lab2|VHDL_Lab1:U1|Y[0]~13     ; combout          ;
+; |VHDL_Lab2|Reg_2[3]                 ; |VHDL_Lab2|Reg_2[3]                 ; regout           ;
+; |VHDL_Lab2|Reg_1[3]                 ; |VHDL_Lab2|Reg_1[3]                 ; regout           ;
+; |VHDL_Lab2|Reg_1[2]                 ; |VHDL_Lab2|Reg_1[2]                 ; regout           ;
+; |VHDL_Lab2|Reg_2[1]                 ; |VHDL_Lab2|Reg_2[1]                 ; regout           ;
+; |VHDL_Lab2|Reg_1[1]                 ; |VHDL_Lab2|Reg_1[1]                 ; regout           ;
+; |VHDL_Lab2|VHDL_Lab1:U1|LessThan0~0 ; |VHDL_Lab2|VHDL_Lab1:U1|LessThan0~0 ; combout          ;
+; |VHDL_Lab2|VHDL_Lab1:U1|LessThan0~1 ; |VHDL_Lab2|VHDL_Lab1:U1|LessThan0~1 ; combout          ;
+; |VHDL_Lab2|VHDL_Lab1:U1|Y[0]~14     ; |VHDL_Lab2|VHDL_Lab1:U1|Y[0]~14     ; combout          ;
+; |VHDL_Lab2|VHDL_Lab1:U1|Y[0]~15     ; |VHDL_Lab2|VHDL_Lab1:U1|Y[0]~15     ; combout          ;
+; |VHDL_Lab2|VHDL_Lab1:U1|Y[1]~16     ; |VHDL_Lab2|VHDL_Lab1:U1|Y[1]~16     ; combout          ;
+; |VHDL_Lab2|VHDL_Lab1:U1|Y[1]~17     ; |VHDL_Lab2|VHDL_Lab1:U1|Y[1]~17     ; combout          ;
+; |VHDL_Lab2|VHDL_Lab1:U1|Y[2]~18     ; |VHDL_Lab2|VHDL_Lab1:U1|Y[2]~18     ; combout          ;
+; |VHDL_Lab2|VHDL_Lab1:U1|Y[2]~19     ; |VHDL_Lab2|VHDL_Lab1:U1|Y[2]~19     ; combout          ;
+; |VHDL_Lab2|VHDL_Lab1:U1|Y[3]~20     ; |VHDL_Lab2|VHDL_Lab1:U1|Y[3]~20     ; combout          ;
+; |VHDL_Lab2|VHDL_Lab1:U1|Y[3]~21     ; |VHDL_Lab2|VHDL_Lab1:U1|Y[3]~21     ; combout          ;
+; |VHDL_Lab2|Y[0]                     ; |VHDL_Lab2|Y[0]                     ; padio            ;
+; |VHDL_Lab2|Y[1]                     ; |VHDL_Lab2|Y[1]                     ; padio            ;
+; |VHDL_Lab2|Y[2]                     ; |VHDL_Lab2|Y[2]                     ; padio            ;
+; |VHDL_Lab2|Y[3]                     ; |VHDL_Lab2|Y[3]                     ; padio            ;
+; |VHDL_Lab2|D[1]                     ; |VHDL_Lab2|D[1]~corein              ; combout          ;
+; |VHDL_Lab2|D[0]                     ; |VHDL_Lab2|D[0]~corein              ; combout          ;
+; |VHDL_Lab2|D_in[0]                  ; |VHDL_Lab2|D_in[0]~corein           ; combout          ;
+; |VHDL_Lab2|clk                      ; |VHDL_Lab2|clk~corein               ; combout          ;
+; |VHDL_Lab2|D_in[3]                  ; |VHDL_Lab2|D_in[3]~corein           ; combout          ;
+; |VHDL_Lab2|D_in[2]                  ; |VHDL_Lab2|D_in[2]~corein           ; combout          ;
+; |VHDL_Lab2|clk~clkctrl              ; |VHDL_Lab2|clk~clkctrl              ; outclk           ;
++-------------------------------------+-------------------------------------+------------------+
+
+
+The following table displays output ports that do not toggle to 1 during simulation.
++------------------------------------------------------------------------------+
+; Missing 1-Value Coverage                                                     ;
++-----------------------------+-----------------------------+------------------+
+; Node Name                   ; Output Port Name            ; Output Port Type ;
++-----------------------------+-----------------------------+------------------+
+; |VHDL_Lab2|Reg_3[4]         ; |VHDL_Lab2|Reg_3[4]         ; regout           ;
+; |VHDL_Lab2|Reg_3[8]         ; |VHDL_Lab2|Reg_3[8]         ; regout           ;
+; |VHDL_Lab2|Reg_3[10]        ; |VHDL_Lab2|Reg_3[10]        ; regout           ;
+; |VHDL_Lab2|Reg_3[14]        ; |VHDL_Lab2|Reg_3[14]        ; regout           ;
+; |VHDL_Lab2|Reg_3[15]        ; |VHDL_Lab2|Reg_3[15]        ; regout           ;
+; |VHDL_Lab2|Reg_3[0]         ; |VHDL_Lab2|Reg_3[0]         ; regout           ;
+; |VHDL_Lab2|Reg_3[2]         ; |VHDL_Lab2|Reg_3[2]         ; regout           ;
+; |VHDL_Lab2|Reg_3[3]         ; |VHDL_Lab2|Reg_3[3]         ; regout           ;
+; |VHDL_Lab2|Reg_3[5]         ; |VHDL_Lab2|Reg_3[5]         ; regout           ;
+; |VHDL_Lab2|Reg_3[1]         ; |VHDL_Lab2|Reg_3[1]         ; regout           ;
+; |VHDL_Lab2|Reg_3[16]        ; |VHDL_Lab2|Reg_3[16]        ; regout           ;
+; |VHDL_Lab2|ID[4]            ; |VHDL_Lab2|ID[4]~corein     ; combout          ;
+; |VHDL_Lab2|ID[8]            ; |VHDL_Lab2|ID[8]~corein     ; combout          ;
+; |VHDL_Lab2|ID[10]           ; |VHDL_Lab2|ID[10]~corein    ; combout          ;
+; |VHDL_Lab2|ID[6]            ; |VHDL_Lab2|ID[6]~corein     ; combout          ;
+; |VHDL_Lab2|ID[14]           ; |VHDL_Lab2|ID[14]~corein    ; combout          ;
+; |VHDL_Lab2|ID[13]           ; |VHDL_Lab2|ID[13]~corein    ; combout          ;
+; |VHDL_Lab2|ID[15]           ; |VHDL_Lab2|ID[15]~corein    ; combout          ;
+; |VHDL_Lab2|ID[0]            ; |VHDL_Lab2|ID[0]~corein     ; combout          ;
+; |VHDL_Lab2|ID[2]            ; |VHDL_Lab2|ID[2]~corein     ; combout          ;
+; |VHDL_Lab2|ID[7]            ; |VHDL_Lab2|ID[7]~corein     ; combout          ;
+; |VHDL_Lab2|ID[12]           ; |VHDL_Lab2|ID[12]~corein    ; combout          ;
+; |VHDL_Lab2|ID[3]            ; |VHDL_Lab2|ID[3]~corein     ; combout          ;
+; |VHDL_Lab2|ID[9]            ; |VHDL_Lab2|ID[9]~corein     ; combout          ;
+; |VHDL_Lab2|ID[5]            ; |VHDL_Lab2|ID[5]~corein     ; combout          ;
+; |VHDL_Lab2|ID[11]           ; |VHDL_Lab2|ID[11]~corein    ; combout          ;
+; |VHDL_Lab2|ID[1]            ; |VHDL_Lab2|ID[1]~corein     ; combout          ;
+; |VHDL_Lab2|ID[16]           ; |VHDL_Lab2|ID[16]~corein    ; combout          ;
+; |VHDL_Lab2|D_in[1]          ; |VHDL_Lab2|D_in[1]~corein   ; combout          ;
+; |VHDL_Lab2|Reg_3[6]~feeder  ; |VHDL_Lab2|Reg_3[6]~feeder  ; combout          ;
+; |VHDL_Lab2|Reg_3[13]~feeder ; |VHDL_Lab2|Reg_3[13]~feeder ; combout          ;
+; |VHDL_Lab2|Reg_3[15]~feeder ; |VHDL_Lab2|Reg_3[15]~feeder ; combout          ;
+; |VHDL_Lab2|Reg_3[0]~feeder  ; |VHDL_Lab2|Reg_3[0]~feeder  ; combout          ;
++-----------------------------+-----------------------------+------------------+
+
+
+The following table displays output ports that do not toggle to 0 during simulation.
++----------------------------------------------------------------------------------------+
+; Missing 0-Value Coverage                                                               ;
++----------------------------------+----------------------------------+------------------+
+; Node Name                        ; Output Port Name                 ; Output Port Type ;
++----------------------------------+----------------------------------+------------------+
+; |VHDL_Lab2|Reg_3[4]              ; |VHDL_Lab2|Reg_3[4]              ; regout           ;
+; |VHDL_Lab2|Reg_3[8]              ; |VHDL_Lab2|Reg_3[8]              ; regout           ;
+; |VHDL_Lab2|Reg_3[10]             ; |VHDL_Lab2|Reg_3[10]             ; regout           ;
+; |VHDL_Lab2|Reg_3[6]              ; |VHDL_Lab2|Reg_3[6]              ; regout           ;
+; |VHDL_Lab2|Reg_3[14]             ; |VHDL_Lab2|Reg_3[14]             ; regout           ;
+; |VHDL_Lab2|VHDL_Lab1:U1|Equal0~0 ; |VHDL_Lab2|VHDL_Lab1:U1|Equal0~0 ; combout          ;
+; |VHDL_Lab2|Reg_3[13]             ; |VHDL_Lab2|Reg_3[13]             ; regout           ;
+; |VHDL_Lab2|Reg_3[15]             ; |VHDL_Lab2|Reg_3[15]             ; regout           ;
+; |VHDL_Lab2|Reg_3[0]              ; |VHDL_Lab2|Reg_3[0]              ; regout           ;
+; |VHDL_Lab2|Reg_3[2]              ; |VHDL_Lab2|Reg_3[2]              ; regout           ;
+; |VHDL_Lab2|Reg_3[7]              ; |VHDL_Lab2|Reg_3[7]              ; regout           ;
+; |VHDL_Lab2|Reg_3[12]             ; |VHDL_Lab2|Reg_3[12]             ; regout           ;
+; |VHDL_Lab2|VHDL_Lab1:U1|Equal0~1 ; |VHDL_Lab2|VHDL_Lab1:U1|Equal0~1 ; combout          ;
+; |VHDL_Lab2|Reg_3[3]              ; |VHDL_Lab2|Reg_3[3]              ; regout           ;
+; |VHDL_Lab2|Reg_3[9]              ; |VHDL_Lab2|Reg_3[9]              ; regout           ;
+; |VHDL_Lab2|Reg_3[5]              ; |VHDL_Lab2|Reg_3[5]              ; regout           ;
+; |VHDL_Lab2|Reg_3[11]             ; |VHDL_Lab2|Reg_3[11]             ; regout           ;
+; |VHDL_Lab2|Reg_3[1]              ; |VHDL_Lab2|Reg_3[1]              ; regout           ;
+; |VHDL_Lab2|Reg_3[16]             ; |VHDL_Lab2|Reg_3[16]             ; regout           ;
+; |VHDL_Lab2|VHDL_Lab1:U1|Equal0~2 ; |VHDL_Lab2|VHDL_Lab1:U1|Equal0~2 ; combout          ;
+; |VHDL_Lab2|Reg_2[2]              ; |VHDL_Lab2|Reg_2[2]              ; regout           ;
+; |VHDL_Lab2|ID[4]                 ; |VHDL_Lab2|ID[4]~corein          ; combout          ;
+; |VHDL_Lab2|ID[8]                 ; |VHDL_Lab2|ID[8]~corein          ; combout          ;
+; |VHDL_Lab2|ID[10]                ; |VHDL_Lab2|ID[10]~corein         ; combout          ;
+; |VHDL_Lab2|ID[6]                 ; |VHDL_Lab2|ID[6]~corein          ; combout          ;
+; |VHDL_Lab2|ID[14]                ; |VHDL_Lab2|ID[14]~corein         ; combout          ;
+; |VHDL_Lab2|ID[13]                ; |VHDL_Lab2|ID[13]~corein         ; combout          ;
+; |VHDL_Lab2|ID[15]                ; |VHDL_Lab2|ID[15]~corein         ; combout          ;
+; |VHDL_Lab2|ID[0]                 ; |VHDL_Lab2|ID[0]~corein          ; combout          ;
+; |VHDL_Lab2|ID[2]                 ; |VHDL_Lab2|ID[2]~corein          ; combout          ;
+; |VHDL_Lab2|ID[7]                 ; |VHDL_Lab2|ID[7]~corein          ; combout          ;
+; |VHDL_Lab2|ID[12]                ; |VHDL_Lab2|ID[12]~corein         ; combout          ;
+; |VHDL_Lab2|ID[3]                 ; |VHDL_Lab2|ID[3]~corein          ; combout          ;
+; |VHDL_Lab2|ID[9]                 ; |VHDL_Lab2|ID[9]~corein          ; combout          ;
+; |VHDL_Lab2|ID[5]                 ; |VHDL_Lab2|ID[5]~corein          ; combout          ;
+; |VHDL_Lab2|ID[11]                ; |VHDL_Lab2|ID[11]~corein         ; combout          ;
+; |VHDL_Lab2|ID[1]                 ; |VHDL_Lab2|ID[1]~corein          ; combout          ;
+; |VHDL_Lab2|ID[16]                ; |VHDL_Lab2|ID[16]~corein         ; combout          ;
+; |VHDL_Lab2|Reg_3[6]~feeder       ; |VHDL_Lab2|Reg_3[6]~feeder       ; combout          ;
+; |VHDL_Lab2|Reg_3[13]~feeder      ; |VHDL_Lab2|Reg_3[13]~feeder      ; combout          ;
+; |VHDL_Lab2|Reg_3[15]~feeder      ; |VHDL_Lab2|Reg_3[15]~feeder      ; combout          ;
+; |VHDL_Lab2|Reg_3[0]~feeder       ; |VHDL_Lab2|Reg_3[0]~feeder       ; combout          ;
++----------------------------------+----------------------------------+------------------+
+
+
++---------------------+
+; Simulator INI Usage ;
++--------+------------+
+; Option ; Usage      ;
++--------+------------+
+
+
++--------------------+
+; Simulator Messages ;
++--------------------+
+Info: *******************************************************************
+Info: Running Quartus II Simulator
+    Info: Version 9.0 Build 235 06/17/2009 Service Pack 2 SJ Web Edition
+    Info: Processing started: Fri May 08 23:45:41 2026
+Info: Command: quartus_sim --read_settings_files=on --write_settings_files=off Lab1 -c Lab1
+Info: Using vector source file "C:/Users/corps/OneDrive/Desktop/VLSI/Lab1/Lab1.vwf"
+Info: Option to preserve fewer signal transitions to reduce memory requirements is enabled
+    Info: Simulation has been partitioned into sub-simulations according to the maximum transition count determined by the engine. Transitions from memory will be flushed out to disk at the end of each sub-simulation to reduce memory requirements.
+Info: Simulation partitioned into 1 sub-simulations
+Info: Simulation coverage is      46.25 %
+Info: Number of transitions in simulation is 184
+Info: Quartus II Simulator was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 186 megabytes
+    Info: Processing ended: Fri May 08 23:45:44 2026
+    Info: Elapsed time: 00:00:03
+    Info: Total CPU time (on all processors): 00:00:02
+
+

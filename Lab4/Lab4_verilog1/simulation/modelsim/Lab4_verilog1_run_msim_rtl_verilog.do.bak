@@ -1,0 +1,10 @@
+transcript on
+if {[file exists rtl_work]} {
+	vdel -lib rtl_work -all
+}
+vlib rtl_work
+vmap work rtl_work
+
+vlog -vlog01compat -work work +incdir+C:/altera/90sp2/quartus/Lab4_verilog1 {C:/altera/90sp2/quartus/Lab4_verilog1/CA.v}
+vlog -vlog01compat -work work +incdir+C:/altera/90sp2/quartus/Lab4_verilog1 {C:/altera/90sp2/quartus/Lab4_verilog1/RNG_64.v}
+

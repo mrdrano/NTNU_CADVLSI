@@ -1,0 +1,56 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\altera\90sp2\quartus\Lab4_verilog1\simulation\modelsim
+vCA
+IG<8O;@SjGj<WSYZU`E_ZA0
+VN=eRfzO[mH1?<?>hFIY353
+Z1 dC:\altera\90sp2\quartus\Lab4_verilog1\simulation\modelsim
+w1780579463
+8C:/altera/90sp2/quartus/Lab4_verilog1/CA.v
+FC:/altera/90sp2/quartus/Lab4_verilog1/CA.v
+L0 1
+Z2 OV;L;6.6d;45
+r1
+31
+Z3 o-vlog01compat -work work -O0
+n@c@a
+Z4 !s92 -vlog01compat -work work +incdir+C:/altera/90sp2/quartus/Lab4_verilog1 -O0
+!s100 B^Jk`QI^f?7;_QV=A_V]e0
+!s85 0
+!s101 -O0
+vRNG_64
+ILT<0hO5GPSYnIFQn2X0CG2
+VTlj@ki5Aia;W0UZiGA2`O1
+R1
+w1780579455
+8C:/altera/90sp2/quartus/Lab4_verilog1/RNG_64.v
+FC:/altera/90sp2/quartus/Lab4_verilog1/RNG_64.v
+L0 1
+R2
+r1
+31
+R3
+R4
+n@r@n@g_64
+!s100 DAkoobCEjl=S]3_>CVEE?0
+!s85 0
+!s101 -O0
+vtb_RNG_64
+!s100 RXjz[hf2hK@MEF[Q7<D202
+I7N8CjOl@IKj0nT8Y7hS:P0
+VV?UJoI]f43SmP50T=l57^0
+R1
+w1780579441
+8C:/altera/90sp2/quartus/Lab4_verilog1/tb_RNG_64.v
+FC:/altera/90sp2/quartus/Lab4_verilog1/tb_RNG_64.v
+L0 3
+R2
+r1
+!s85 0
+31
+!s101 -O0
+R3
+R4
+ntb_@r@n@g_64

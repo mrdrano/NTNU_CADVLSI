@@ -1,0 +1,269 @@
+Simulator report for Lab3
+Fri May 22 14:09:43 2026
+Quartus II Version 9.0 Build 235 06/17/2009 Service Pack 2 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Simulator Summary
+  3. Simulator Settings
+  4. Simulation Waveforms
+  5. |HW3_top|RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ALTSYNCRAM
+  6. Coverage Summary
+  7. Complete 1/0-Value Coverage
+  8. Missing 1-Value Coverage
+  9. Missing 0-Value Coverage
+ 10. Simulator INI Usage
+ 11. Simulator Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2009 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++--------------------------------------------+
+; Simulator Summary                          ;
++-----------------------------+--------------+
+; Type                        ; Value        ;
++-----------------------------+--------------+
+; Simulation Start Time       ; 0 ps         ;
+; Simulation End Time         ; 1.0 us       ;
+; Simulation Netlist Size     ; 78 nodes     ;
+; Simulation Coverage         ;      67.06 % ;
+; Total Number of Transitions ; 447          ;
+; Simulation Breakpoints      ; 0            ;
+; Family                      ; Stratix II   ;
+; Device                      ; EP2S15F484C3 ;
++-----------------------------+--------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------+
+; Simulator Settings                                                                                                      ;
++--------------------------------------------------------------------------------------------+------------+---------------+
+; Option                                                                                     ; Setting    ; Default Value ;
++--------------------------------------------------------------------------------------------+------------+---------------+
+; Simulation mode                                                                            ; Timing     ; Timing        ;
+; Start time                                                                                 ; 0 ns       ; 0 ns          ;
+; Simulation results format                                                                  ; CVWF       ;               ;
+; Add pins automatically to simulation output waveforms                                      ; On         ; On            ;
+; Check outputs                                                                              ; Off        ; Off           ;
+; Report simulation coverage                                                                 ; On         ; On            ;
+; Display complete 1/0 value coverage report                                                 ; On         ; On            ;
+; Display missing 1-value coverage report                                                    ; On         ; On            ;
+; Display missing 0-value coverage report                                                    ; On         ; On            ;
+; Detect setup and hold time violations                                                      ; Off        ; Off           ;
+; Detect glitches                                                                            ; Off        ; Off           ;
+; Disable timing delays in Timing Simulation                                                 ; Off        ; Off           ;
+; Generate Signal Activity File                                                              ; Off        ; Off           ;
+; Generate VCD File for PowerPlay Power Analyzer                                             ; Off        ; Off           ;
+; Group bus channels in simulation results                                                   ; Off        ; Off           ;
+; Preserve fewer signal transitions to reduce memory requirements                            ; On         ; On            ;
+; Trigger vector comparison with the specified mode                                          ; INPUT_EDGE ; INPUT_EDGE    ;
+; Disable setup and hold time violations detection in input registers of bi-directional pins ; Off        ; Off           ;
+; Overwrite Waveform Inputs With Simulation Outputs                                          ; Off        ;               ;
+; Perform Glitch Filtering in Timing Simulation                                              ; Auto       ; Auto          ;
++--------------------------------------------------------------------------------------------+------------+---------------+
+
+
++----------------------+
+; Simulation Waveforms ;
++----------------------+
+Waveform report data cannot be output to ASCII.
+Please use Quartus II to view the waveform report data.
+
+
++-----------------------------------------------------------------------------------------+
+; |HW3_top|RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ALTSYNCRAM ;
++-----------------------------------------------------------------------------------------+
+Memory report data cannot be output to ASCII.
+Please use Quartus II to view the memory report data.
+
+
++--------------------------------------------------------------------+
+; Coverage Summary                                                   ;
++-----------------------------------------------------+--------------+
+; Type                                                ; Value        ;
++-----------------------------------------------------+--------------+
+; Total coverage as a percentage                      ;      67.06 % ;
+; Total nodes checked                                 ; 78           ;
+; Total output ports checked                          ; 85           ;
+; Total output ports with complete 1/0-value coverage ; 57           ;
+; Total output ports with no 1/0-value coverage       ; 15           ;
+; Total output ports with no 1-value coverage         ; 16           ;
+; Total output ports with no 0-value coverage         ; 27           ;
++-----------------------------------------------------+--------------+
+
+
+The following table displays output ports that toggle between 1 and 0 during simulation.
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Complete 1/0-Value Coverage                                                                                                                                                                              ;
++-------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------+------------------+
+; Node Name                                                                                 ; Output Port Name                                                                          ; Output Port Type ;
++-------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------+------------------+
+; |HW3_top|RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0 ; |HW3_top|RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0 ; portbdataout0    ;
+; |HW3_top|RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0 ; |HW3_top|RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a1 ; portbdataout1    ;
+; |HW3_top|RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0 ; |HW3_top|RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a2 ; portbdataout2    ;
+; |HW3_top|RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0 ; |HW3_top|RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a4 ; portbdataout4    ;
+; |HW3_top|RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0 ; |HW3_top|RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a5 ; portbdataout5    ;
+; |HW3_top|RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0 ; |HW3_top|RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a7 ; portbdataout7    ;
+; |HW3_top|Controller_HW3:u_controller|state.RSTATE4                                        ; |HW3_top|Controller_HW3:u_controller|state.RSTATE4                                        ; regout           ;
+; |HW3_top|Controller_HW3:u_controller|state.RSTATE8                                        ; |HW3_top|Controller_HW3:u_controller|state.RSTATE8                                        ; regout           ;
+; |HW3_top|Controller_HW3:u_controller|state.RSTATE2                                        ; |HW3_top|Controller_HW3:u_controller|state.RSTATE2                                        ; regout           ;
+; |HW3_top|Controller_HW3:u_controller|state.RSTATE6                                        ; |HW3_top|Controller_HW3:u_controller|state.RSTATE6                                        ; regout           ;
+; |HW3_top|Controller_HW3:u_controller|WideOr8~1                                            ; |HW3_top|Controller_HW3:u_controller|WideOr8~1                                            ; combout          ;
+; |HW3_top|Controller_HW3:u_controller|state.RSTATE3                                        ; |HW3_top|Controller_HW3:u_controller|state.RSTATE3                                        ; regout           ;
+; |HW3_top|Controller_HW3:u_controller|state.RSTATE7                                        ; |HW3_top|Controller_HW3:u_controller|state.RSTATE7                                        ; regout           ;
+; |HW3_top|Controller_HW3:u_controller|WideOr2~0                                            ; |HW3_top|Controller_HW3:u_controller|WideOr2~0                                            ; combout          ;
+; |HW3_top|Controller_HW3:u_controller|state.RSTATE5                                        ; |HW3_top|Controller_HW3:u_controller|state.RSTATE5                                        ; regout           ;
+; |HW3_top|Controller_HW3:u_controller|WideOr1~0                                            ; |HW3_top|Controller_HW3:u_controller|WideOr1~0                                            ; combout          ;
+; |HW3_top|Controller_HW3:u_controller|state.WSTATE4                                        ; |HW3_top|Controller_HW3:u_controller|state.WSTATE4                                        ; regout           ;
+; |HW3_top|Controller_HW3:u_controller|state.WSTATE8                                        ; |HW3_top|Controller_HW3:u_controller|state.WSTATE8                                        ; regout           ;
+; |HW3_top|Controller_HW3:u_controller|state.WSTATE2                                        ; |HW3_top|Controller_HW3:u_controller|state.WSTATE2                                        ; regout           ;
+; |HW3_top|Controller_HW3:u_controller|state.WSTATE6                                        ; |HW3_top|Controller_HW3:u_controller|state.WSTATE6                                        ; regout           ;
+; |HW3_top|Controller_HW3:u_controller|WideOr7~1                                            ; |HW3_top|Controller_HW3:u_controller|WideOr7~1                                            ; combout          ;
+; |HW3_top|Controller_HW3:u_controller|state.WSTATE3                                        ; |HW3_top|Controller_HW3:u_controller|state.WSTATE3                                        ; regout           ;
+; |HW3_top|Controller_HW3:u_controller|state.WSTATE7                                        ; |HW3_top|Controller_HW3:u_controller|state.WSTATE7                                        ; regout           ;
+; |HW3_top|Controller_HW3:u_controller|WideOr5~0                                            ; |HW3_top|Controller_HW3:u_controller|WideOr5~0                                            ; combout          ;
+; |HW3_top|Controller_HW3:u_controller|state.WSTATE5                                        ; |HW3_top|Controller_HW3:u_controller|state.WSTATE5                                        ; regout           ;
+; |HW3_top|Controller_HW3:u_controller|WideOr4~0                                            ; |HW3_top|Controller_HW3:u_controller|WideOr4~0                                            ; combout          ;
+; |HW3_top|Controller_HW3:u_controller|state.WSTATE1                                        ; |HW3_top|Controller_HW3:u_controller|state.WSTATE1                                        ; regout           ;
+; |HW3_top|Controller_HW3:u_controller|WideOr7                                              ; |HW3_top|Controller_HW3:u_controller|WideOr7                                              ; combout          ;
+; |HW3_top|Controller_HW3:u_controller|state.RSTATE1                                        ; |HW3_top|Controller_HW3:u_controller|state.RSTATE1                                        ; regout           ;
+; |HW3_top|Controller_HW3:u_controller|WideOr8                                              ; |HW3_top|Controller_HW3:u_controller|WideOr8                                              ; combout          ;
+; |HW3_top|Controller_HW3:u_controller|state.IDLE                                           ; |HW3_top|Controller_HW3:u_controller|state.IDLE                                           ; regout           ;
+; |HW3_top|Controller_HW3:u_controller|Selector0~0                                          ; |HW3_top|Controller_HW3:u_controller|Selector0~0                                          ; combout          ;
+; |HW3_top|Controller_HW3:u_controller|next_state.RSTATE1~1                                 ; |HW3_top|Controller_HW3:u_controller|next_state.RSTATE1~1                                 ; combout          ;
+; |HW3_top|Controller_HW3:u_controller|next_state.WSTATE1~0                                 ; |HW3_top|Controller_HW3:u_controller|next_state.WSTATE1~0                                 ; combout          ;
+; |HW3_top|Data_Output[0]                                                                   ; |HW3_top|Data_Output[0]                                                                   ; padio            ;
+; |HW3_top|Data_Output[1]                                                                   ; |HW3_top|Data_Output[1]                                                                   ; padio            ;
+; |HW3_top|Data_Output[2]                                                                   ; |HW3_top|Data_Output[2]                                                                   ; padio            ;
+; |HW3_top|Data_Output[4]                                                                   ; |HW3_top|Data_Output[4]                                                                   ; padio            ;
+; |HW3_top|Data_Output[5]                                                                   ; |HW3_top|Data_Output[5]                                                                   ; padio            ;
+; |HW3_top|Data_Output[7]                                                                   ; |HW3_top|Data_Output[7]                                                                   ; padio            ;
+; |HW3_top|R_Addr_dbg[0]                                                                    ; |HW3_top|R_Addr_dbg[0]                                                                    ; padio            ;
+; |HW3_top|R_Addr_dbg[1]                                                                    ; |HW3_top|R_Addr_dbg[1]                                                                    ; padio            ;
+; |HW3_top|R_Addr_dbg[2]                                                                    ; |HW3_top|R_Addr_dbg[2]                                                                    ; padio            ;
+; |HW3_top|W_Addr_dbg[0]                                                                    ; |HW3_top|W_Addr_dbg[0]                                                                    ; padio            ;
+; |HW3_top|W_Addr_dbg[1]                                                                    ; |HW3_top|W_Addr_dbg[1]                                                                    ; padio            ;
+; |HW3_top|W_Addr_dbg[2]                                                                    ; |HW3_top|W_Addr_dbg[2]                                                                    ; padio            ;
+; |HW3_top|W_En_dbg                                                                         ; |HW3_top|W_En_dbg                                                                         ; padio            ;
+; |HW3_top|R_En_dbg                                                                         ; |HW3_top|R_En_dbg                                                                         ; padio            ;
+; |HW3_top|clk                                                                              ; |HW3_top|clk~corein                                                                       ; combout          ;
+; |HW3_top|Data_Input[0]                                                                    ; |HW3_top|Data_Input[0]~corein                                                             ; combout          ;
+; |HW3_top|Data_Input[1]                                                                    ; |HW3_top|Data_Input[1]~corein                                                             ; combout          ;
+; |HW3_top|Data_Input[2]                                                                    ; |HW3_top|Data_Input[2]~corein                                                             ; combout          ;
+; |HW3_top|Data_Input[3]                                                                    ; |HW3_top|Data_Input[3]~corein                                                             ; combout          ;
+; |HW3_top|Data_Input[4]                                                                    ; |HW3_top|Data_Input[4]~corein                                                             ; combout          ;
+; |HW3_top|Data_Input[5]                                                                    ; |HW3_top|Data_Input[5]~corein                                                             ; combout          ;
+; |HW3_top|Data_Input[7]                                                                    ; |HW3_top|Data_Input[7]~corein                                                             ; combout          ;
+; |HW3_top|clk~clkctrl                                                                      ; |HW3_top|clk~clkctrl                                                                      ; outclk           ;
++-------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------+------------------+
+
+
+The following table displays output ports that do not toggle to 1 during simulation.
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Missing 1-Value Coverage                                                                                                                                                                                 ;
++-------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------+------------------+
+; Node Name                                                                                 ; Output Port Name                                                                          ; Output Port Type ;
++-------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------+------------------+
+; |HW3_top|RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0 ; |HW3_top|RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a6 ; portbdataout6    ;
+; |HW3_top|Data_Output[6]                                                                   ; |HW3_top|Data_Output[6]                                                                   ; padio            ;
+; |HW3_top|Data_Input[6]                                                                    ; |HW3_top|Data_Input[6]~corein                                                             ; combout          ;
+; |HW3_top|Write                                                                            ; |HW3_top|Write~corein                                                                     ; combout          ;
+; |HW3_top|ID[0]                                                                            ; |HW3_top|ID[0]~corein                                                                     ; combout          ;
+; |HW3_top|ID[4]                                                                            ; |HW3_top|ID[4]~corein                                                                     ; combout          ;
+; |HW3_top|ID[3]                                                                            ; |HW3_top|ID[3]~corein                                                                     ; combout          ;
+; |HW3_top|ID[15]                                                                           ; |HW3_top|ID[15]~corein                                                                    ; combout          ;
+; |HW3_top|ID[1]                                                                            ; |HW3_top|ID[1]~corein                                                                     ; combout          ;
+; |HW3_top|ID[5]                                                                            ; |HW3_top|ID[5]~corein                                                                     ; combout          ;
+; |HW3_top|ID[16]                                                                           ; |HW3_top|ID[16]~corein                                                                    ; combout          ;
+; |HW3_top|ID[2]                                                                            ; |HW3_top|ID[2]~corein                                                                     ; combout          ;
+; |HW3_top|ID[10]                                                                           ; |HW3_top|ID[10]~corein                                                                    ; combout          ;
+; |HW3_top|ID[8]                                                                            ; |HW3_top|ID[8]~corein                                                                     ; combout          ;
+; |HW3_top|ID[14]                                                                           ; |HW3_top|ID[14]~corein                                                                    ; combout          ;
+; |HW3_top|Read                                                                             ; |HW3_top|Read~corein                                                                      ; combout          ;
++-------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------+------------------+
+
+
+The following table displays output ports that do not toggle to 0 during simulation.
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Missing 0-Value Coverage                                                                                                                                                                                 ;
++-------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------+------------------+
+; Node Name                                                                                 ; Output Port Name                                                                          ; Output Port Type ;
++-------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------+------------------+
+; |HW3_top|RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0 ; |HW3_top|RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a3 ; portbdataout3    ;
+; |HW3_top|RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a0 ; |HW3_top|RAM_2port:u_ram|altsyncram:mem_rtl_0|altsyncram_9sj1:auto_generated|ram_block1a6 ; portbdataout6    ;
+; |HW3_top|Controller_HW3:u_controller|Equal0~0                                             ; |HW3_top|Controller_HW3:u_controller|Equal0~0                                             ; combout          ;
+; |HW3_top|Controller_HW3:u_controller|Equal0~1                                             ; |HW3_top|Controller_HW3:u_controller|Equal0~1                                             ; combout          ;
+; |HW3_top|Controller_HW3:u_controller|Equal0~2                                             ; |HW3_top|Controller_HW3:u_controller|Equal0~2                                             ; combout          ;
+; |HW3_top|Controller_HW3:u_controller|Equal0~3                                             ; |HW3_top|Controller_HW3:u_controller|Equal0~3                                             ; combout          ;
+; |HW3_top|Data_Output[3]                                                                   ; |HW3_top|Data_Output[3]                                                                   ; padio            ;
+; |HW3_top|Data_Output[6]                                                                   ; |HW3_top|Data_Output[6]                                                                   ; padio            ;
+; |HW3_top|Data_Input[6]                                                                    ; |HW3_top|Data_Input[6]~corein                                                             ; combout          ;
+; |HW3_top|ID[0]                                                                            ; |HW3_top|ID[0]~corein                                                                     ; combout          ;
+; |HW3_top|ID[4]                                                                            ; |HW3_top|ID[4]~corein                                                                     ; combout          ;
+; |HW3_top|ID[3]                                                                            ; |HW3_top|ID[3]~corein                                                                     ; combout          ;
+; |HW3_top|ID[9]                                                                            ; |HW3_top|ID[9]~corein                                                                     ; combout          ;
+; |HW3_top|ID[15]                                                                           ; |HW3_top|ID[15]~corein                                                                    ; combout          ;
+; |HW3_top|ID[1]                                                                            ; |HW3_top|ID[1]~corein                                                                     ; combout          ;
+; |HW3_top|ID[5]                                                                            ; |HW3_top|ID[5]~corein                                                                     ; combout          ;
+; |HW3_top|ID[6]                                                                            ; |HW3_top|ID[6]~corein                                                                     ; combout          ;
+; |HW3_top|ID[16]                                                                           ; |HW3_top|ID[16]~corein                                                                    ; combout          ;
+; |HW3_top|ID[12]                                                                           ; |HW3_top|ID[12]~corein                                                                    ; combout          ;
+; |HW3_top|ID[2]                                                                            ; |HW3_top|ID[2]~corein                                                                     ; combout          ;
+; |HW3_top|ID[10]                                                                           ; |HW3_top|ID[10]~corein                                                                    ; combout          ;
+; |HW3_top|ID[8]                                                                            ; |HW3_top|ID[8]~corein                                                                     ; combout          ;
+; |HW3_top|ID[13]                                                                           ; |HW3_top|ID[13]~corein                                                                    ; combout          ;
+; |HW3_top|ID[7]                                                                            ; |HW3_top|ID[7]~corein                                                                     ; combout          ;
+; |HW3_top|ID[11]                                                                           ; |HW3_top|ID[11]~corein                                                                    ; combout          ;
+; |HW3_top|ID[14]                                                                           ; |HW3_top|ID[14]~corein                                                                    ; combout          ;
+; |HW3_top|Read                                                                             ; |HW3_top|Read~corein                                                                      ; combout          ;
++-------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------+------------------+
+
+
++---------------------+
+; Simulator INI Usage ;
++--------+------------+
+; Option ; Usage      ;
++--------+------------+
+
+
++--------------------+
+; Simulator Messages ;
++--------------------+
+Info: *******************************************************************
+Info: Running Quartus II Simulator
+    Info: Version 9.0 Build 235 06/17/2009 Service Pack 2 SJ Web Edition
+    Info: Processing started: Fri May 22 14:09:41 2026
+Info: Command: quartus_sim --read_settings_files=on --write_settings_files=off Lab3 -c Lab3
+Info: Using vector source file "C:/Users/corps/OneDrive/Desktop/電腦輔助VLSI設計/VLSI_Lab/Lab3/Lab3.vwf"
+Info: Option to preserve fewer signal transitions to reduce memory requirements is enabled
+    Info: Simulation has been partitioned into sub-simulations according to the maximum transition count determined by the engine. Transitions from memory will be flushed out to disk at the end of each sub-simulation to reduce memory requirements.
+Info: Simulation partitioned into 1 sub-simulations
+Info: Simulation coverage is      67.06 %
+Info: Number of transitions in simulation is 447
+Info: Quartus II Simulator was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 186 megabytes
+    Info: Processing ended: Fri May 22 14:09:44 2026
+    Info: Elapsed time: 00:00:03
+    Info: Total CPU time (on all processors): 00:00:02
+
+

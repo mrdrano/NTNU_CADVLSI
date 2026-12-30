@@ -19,7 +19,7 @@ This repository covers Lab 1 through Lab 4, progressing from combinational datap
 ## Repository Structure
 
 ```text
-ntnu_CADVLSI/
+NTNU_CADVLSI/
 ├── Lab1/                      # Combinational ALU with ID verification
 │   └── Lab1/                  # Quartus project & VHDL source (Lab1_VHDL.vhd)
 ├── Lab2/                      # Sequential shift-register frontend + Lab1 ALU
@@ -75,8 +75,8 @@ ntnu_CADVLSI/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/mrdrano/ntnu_CADVLSI.git
-cd ntnu_CADVLSI
+git clone https://github.com/mrdrano/NTNU_CADVLSI.git
+cd NTNU_CADVLSI
 ```
 
 ### 2. Open & Compile in Quartus II (Lab 1 – Lab 4)
